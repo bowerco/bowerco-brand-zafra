@@ -5,11 +5,12 @@
 # STATUS (2026-11-18): logos (6 versions x SVG/PDF/EPS/PNG), Rubik fonts, palette sheet,
 # 97 photos, 42 videos, 39 past Instagram posts, 1 stock reference.
 # Photos are web copies (long edge 2048 px); videos are H.264, 1080p, 30 fps.
-# Full-res originals: `original` (Drive link where the file is in the Drive folder).
+# Full-res originals: `original` (Drive link where the file is in the Drive folder); `original_tif` where a TIF master exists.
+# 2026-12-03: added studio set photo 101 to 164 and video 047 to 054 (studio clips and tennis reels).
 # Rights: Zafra owns the rights to all people in its photos and videos.
 # `brand_book_fit` = Bower's read against brand book v1.2 photography rules.
 # Shoots: studio | factory-italy | denim-iphone | beach-iphone | pool-iphone |
-#         hands-iphone | instagram-archive | stock
+#         hands-iphone | tennis-reels | instagram-archive | stock
 # pillar = slug from brand/pillars.md (quiet-saffron-luxury | modern-ritual | saffron-explained |
 #          where-to-find-us | heritage-not-hype)
 # Clip moments, camera check and postcard picks: assets/video-clips.yaml. Crop recipes: assets/reuse-ideas.md.
@@ -453,6 +454,7 @@ assets:
   - 2048
   source_file: Zafra0012.jpg
   original: https://drive.google.com/file/d/137iwh-D0BAsnbB90-wa4NjZH44XB1LPn/view
+  original_tif: https://drive.google.com/file/d/1LSgodq5okT_Gw1j2e-moVC-sopP98omv/view
   product: zafra-saffron
   pillar: quiet-saffron-luxury
   master: photos/masters/zaf-photo-002-full.jpg
@@ -477,6 +479,7 @@ assets:
   - 2048
   source_file: Zafra0029.jpg
   original: https://drive.google.com/file/d/1nZLZXoDt1K46a9c9W2ufbmKdWAkW7ANw/view
+  original_tif: https://drive.google.com/file/d/1urTSEZNcJeMyVAv_Jf53_FTgqqkjkg-h/view
   product: zafra-saffron
   pillar: quiet-saffron-luxury
   master: photos/masters/zaf-photo-003-full.jpg
@@ -502,6 +505,7 @@ assets:
   - 2048
   source_file: Zafra0037.jpg
   original: https://drive.google.com/file/d/1J2YqSlQAlQWDvusNnhIg4IDenkhojKgB/view
+  original_tif: https://drive.google.com/file/d/1uX8hihEdywiMCoh0sS85vhVCa82sM6O3/view
   product: zafra-saffron
   pillar: quiet-saffron-luxury
   master: photos/masters/zaf-photo-004-full.jpg
@@ -526,6 +530,7 @@ assets:
   - 2048
   source_file: Zafra0069.jpg
   original: https://drive.google.com/file/d/14-rFp6FfuiVREDpKOWdYVduOmaJaG3q4/view
+  original_tif: https://drive.google.com/file/d/14X_CqGetNnxdBx-iGSuW0YGKlzzMCaHA/view
   product: zafra-saffron
   pillar: quiet-saffron-luxury
   master: photos/masters/zaf-photo-005-full.jpg
@@ -4467,10 +4472,1257 @@ assets:
   size_px: [720, 1280]
   duration_s: 5.8
   description: 'Top-down on a blue court: hands lift a white net bag of lemons, tennis balls and a bottle of Zafra out of frame. Camera locked.'
-  usage_rule: 'Reuse OK (Emi, 2026-11-24). Locked camera, movement from the hands: carousel ritual or lifestyle slide, story frame. Use 0 to 3 s (bottle in frame). 720 px source: hold crops wide; no tight label crops. Sport cue: no performance claims.'
+  usage_rule: 'Reuse OK (Emi, 2026-11-24). Locked camera, movement from the hands: carousel ritual or lifestyle slide, story frame. Use 0 to 3 s (bottle in frame). 720 px source: hold crops wide; no tight label crops. Sport cue: no performance claims. Higher-resolution copy: zaf-video-052 (from the 4K original).'
   tags: [instagram, past-post, hands, net-bag, lemons, tennis, top-down, locked]
   source_file: drinkzafra_1794924077_4032437733699713919_76285868847.mp4
   original: Emi upload 2026-11-24 (from @drinkzafra)
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-101
+  file: photos/zaf-photo-101.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1639, 2048]
+  source_file: Zafra0023.tif
+  original: 'https://drive.google.com/file/d/1csQka605kHCCoqtqvtF6t0z8V2KC8ySS/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Cool palette; the label carries the colour.'
+  description: 'Bottle lying diagonally on a bed of crushed ice, lavender light through the ice, label large and readable.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Summer, chilled, serving-cold stories.'
+  tags: [studio, hero, product, ice, chilled, lavender]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-102
+  file: photos/zaf-photo-102.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1638, 2048]
+  source_file: Zafra0041.tif
+  original: 'https://drive.google.com/file/d/1DnanX3kks-JEoZFhbJmNQjrD1g7SpECv/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'Two bottles stacked upright on a third lying on its side, a lemon wedge balanced on top, peach backdrop on a white ledge.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Still of the set in zaf-video-047.'
+  tags: [studio, hero, product, stack, lemon, peach]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-103
+  file: photos/zaf-photo-103.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1638, 2048]
+  source_file: Zafra0076.tif
+  original: 'https://drive.google.com/file/d/1zGW4wa0OjgzjiP9Zy7msg-9ntYj5_0k-/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. No label: pair with a bottle frame in the same piece.'
+  description: 'Tall ribbed glass of Zafra over ice, a lemon slice and a light foam head, coral backdrop, white ledge. No bottle.'
+  usage_rule: 'Serve shot: carousel ritual slide, story payoff, R1 liquid cut. Chilled, over ice, on its own: fits the serving rule. Still of zaf-video-048.'
+  tags: [studio, serve, glass, ice, lemon, coral, no-label]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-104
+  file: photos/zaf-photo-104.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0095.jpg
+  original: 'https://drive.google.com/file/d/1cIzlqIzgaGfeYhJgbgkrFyn9Z8BJek7G/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'Bottle leaning on a whole lemon with a curl of lemon peel, warm coral seamless. Tighter framing than 105 to 107: bottle larger in frame.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only.'
+  tags: [studio, hero, product, lemon, peel, coral]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-105
+  file: photos/zaf-photo-105.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0096.jpg
+  original: 'https://drive.google.com/file/d/1Nx9lo2MmjJQT9tooEdHuxCEa3XCV9aEH/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'Bottle leaning on a whole lemon with a curl of lemon peel, warm coral seamless.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only.'
+  tags: [studio, hero, product, lemon, peel, coral]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-106
+  file: photos/zaf-photo-106.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0097.jpg
+  original: 'https://drive.google.com/file/d/13ibVgZd-U9sKy_kuf2gDabKstRfCMKVZ/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'Bottle leaning on a whole lemon with a curl of lemon peel, warm coral seamless.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only.'
+  tags: [studio, hero, product, lemon, peel, coral]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-107
+  file: photos/zaf-photo-107.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0098.jpg
+  original: 'https://drive.google.com/file/d/1a1NxM7iB7OAEXArrwZN9iE0d4SStHc-O/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'Bottle leaning on a whole lemon with a curl of lemon peel, warm coral seamless.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only.'
+  tags: [studio, hero, product, lemon, peel, coral]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-108
+  file: photos/zaf-photo-108.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0099.jpg
+  original: 'https://drive.google.com/file/d/1AY_TrCarh2sk0svxsmf4mVsb9mtQY2ij/view'
+  original_tif: https://drive.google.com/file/d/1jojNLo7PPnUMbromdulii5SRxrVn1wdH/view
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'Bottle leaning on a whole lemon with a curl of peel and a pink rose at its base, warm coral seamless: all three ingredients in one frame.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Best of the coral set (lemon, rose and bottle together). TIF master in Drive for tight crops.'
+  tags: [studio, hero, product, lemon, rose, peel, coral, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-109
+  file: photos/zaf-photo-109.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0100.jpg
+  original: 'https://drive.google.com/file/d/1k4IN-gkPr2EssFSg2FEIxOuGHJX09PCw/view'
+  brand_book_fit: 'Good. Studio, cooler grey palette; the balancing glasses add play. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Grey gradient seamless: opened bottle with its red cap on the floor, a tumbler tipped and balanced on a second tumbler, a little Zafra in the top glass.'
+  usage_rule: 'Product still and carousel slides. Crop out the floor (tape) and the black edge at the bottom.'
+  tags: [studio, product, glass, balance, grey, cap]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-110
+  file: photos/zaf-photo-110.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0101.jpg
+  original: 'https://drive.google.com/file/d/1MnEockIUaCwfhD1gQ-x6ZLBxiysyQJoe/view'
+  brand_book_fit: 'Good. Studio, cooler grey palette; the balancing glasses add play. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Grey gradient seamless: opened bottle with its red cap on the floor, a tumbler tipped and balanced on a second tumbler, a little Zafra in the top glass.'
+  usage_rule: 'Product still and carousel slides. Crop out the floor (tape) and the black edge at the bottom.'
+  tags: [studio, product, glass, balance, grey, cap]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-111
+  file: photos/zaf-photo-111.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0102.jpg
+  original: 'https://drive.google.com/file/d/1OfipLJ5V1EuqVMR-lkCwfNvAbGOGrY3w/view'
+  brand_book_fit: 'Good. Studio, cooler grey palette; the balancing glasses add play. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Grey gradient seamless: opened bottle with its red cap on the floor, a tumbler tipped and balanced on a second tumbler, a little Zafra in the top glass. Darker, moodier exposure than its neighbours.'
+  usage_rule: 'Product still and carousel slides. Crop out the floor (tape) and the black edge at the bottom.'
+  tags: [studio, product, glass, balance, grey, cap]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-112
+  file: photos/zaf-photo-112.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0103.jpg
+  original: 'https://drive.google.com/file/d/1J-H5yufoivMqjx8uzMTJBPWb_Z1okoVU/view'
+  brand_book_fit: 'Good. Studio, cooler grey palette; the balancing glasses add play. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Grey gradient seamless: opened bottle with its red cap on the floor, a tumbler tipped and balanced on a second tumbler, a little Zafra in the top glass.'
+  usage_rule: 'Product still and carousel slides. Crop out the floor (tape) and the black edge at the bottom.'
+  tags: [studio, product, glass, balance, grey, cap]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-113
+  file: photos/zaf-photo-113.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0104.jpg
+  original: 'https://drive.google.com/file/d/1XlmH9hvUzVIw3_nItCWb3qLMj4q5JntM/view'
+  brand_book_fit: 'Good. Studio, cooler grey palette; the balancing glasses add play. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Grey gradient seamless: opened bottle with its red cap on the floor, a tumbler tipped and balanced on a second tumbler, a little Zafra in the top glass.'
+  usage_rule: 'Product still and carousel slides. Crop out the floor (tape) and the black edge at the bottom.'
+  tags: [studio, product, glass, balance, grey, cap]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-114
+  file: photos/zaf-photo-114.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0105.jpg
+  original: 'https://drive.google.com/file/d/13UhnN-S1VQyFiErx8qOh3R47rJbIP088/view'
+  original_tif: https://drive.google.com/file/d/1FGs7fKjdQ2xy27xdZ0ZHjvjIRMFlxjtP/view
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Grey gradient seamless: opened bottle, red cap on the floor, a tumbler of Zafra tipped onto a second tumbler filled with pink roses.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Best of the grey glass set (the rose glass). Crop out the floor tape. TIF master in Drive. Still of zaf-video-049.'
+  tags: [studio, hero, product, glass, roses, grey, balance]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-115
+  file: photos/zaf-photo-115.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0106.jpg
+  original: 'https://drive.google.com/file/d/1P4gCmItDDZuDBoTPXDKRZE42ncCn_p2d/view'
+  brand_book_fit: 'Fair. Wide set-up frame. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Wide set on a white sweep: bottle, two stacked lemons, the four-pack carton and two pink roses. Black studio edges and tape visible.'
+  usage_rule: 'Supporting: crop well in (carton and bottle) for where-to-buy stories and the four-pack. The carton reads 4 X 180 ML (repo says 190 ml): state no size in copy over this frame until Zafra confirms (_gaps.md 18).'
+  tags: [studio, product, carton, four-pack, lemon, roses, white]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-116
+  file: photos/zaf-photo-116.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0107.jpg
+  original: 'https://drive.google.com/file/d/1FA3e3xYbb11e4jXP_TSrH9z6TluzYwZ5/view'
+  brand_book_fit: 'Fair. Wide set-up frame. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Wide set on a white sweep: bottle, two stacked lemons, the four-pack carton and two pink roses. Black studio edges and tape visible.'
+  usage_rule: 'Supporting: crop well in (carton and bottle) for where-to-buy stories and the four-pack. The carton reads 4 X 180 ML (repo says 190 ml): state no size in copy over this frame until Zafra confirms (_gaps.md 18).'
+  tags: [studio, product, carton, four-pack, lemon, roses, white]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-117
+  file: photos/zaf-photo-117.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0108.jpg
+  original: 'https://drive.google.com/file/d/1EcRQowtH6A3CDRZgTvAG23HGsyYuyXZF/view'
+  original_tif: https://drive.google.com/file/d/1x2KkLpD3274BWZYDkTOWUfmPBQYaPeHz/view
+  brand_book_fit: 'Fair. Wide set-up frame. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Wide set on a white sweep: bottle, two stacked lemons, the four-pack carton topped with a glass of Zafra and a lemon wheel, pink roses in front. Black studio edges and tape visible.'
+  usage_rule: 'Supporting: crop in on the carton and glass for where-to-buy and four-pack stories. The carton reads 4 X 180 ML (repo says 190 ml): state no size in copy over this frame until Zafra confirms (_gaps.md 18). TIF master in Drive.'
+  tags: [studio, product, carton, four-pack, glass, lemon, roses, white]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-118
+  file: photos/zaf-photo-118.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0109.jpg
+  original: 'https://drive.google.com/file/d/1BBao98WRRufLaV2qep4PnVHHk-zrFF9m/view'
+  brand_book_fit: 'Fair. Wide set-up frame. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Wide set on a white sweep: bottle, two stacked lemons, the four-pack carton topped with a glass of Zafra and a lemon wheel, pink roses in front. Black studio edges and tape visible.'
+  usage_rule: 'Supporting: crop in on the carton and glass for where-to-buy and four-pack stories. The carton reads 4 X 180 ML (repo says 190 ml): state no size in copy over this frame until Zafra confirms (_gaps.md 18).'
+  tags: [studio, product, carton, four-pack, glass, lemon, roses, white]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-119
+  file: photos/zaf-photo-119.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0110.jpg
+  original: 'https://drive.google.com/file/d/19C0WX5q48AWaCrHjYTb0hmlrPtUTckgE/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Rose-water story in one frame.'
+  description: 'Bottle with a long rose stem behind it, pink roses at its feet and a large soft-focus rose in the foreground, grey-to-white gradient.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only.'
+  tags: [studio, hero, product, roses, grey, depth]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-120
+  file: photos/zaf-photo-120.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0111.jpg
+  original: 'https://drive.google.com/file/d/1qGIeML-zn0kIrSzSQlDbiic2ivz0D1fr/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Rose-water story in one frame.'
+  description: 'Bottle with a long rose stem behind it, pink roses at its feet and a large soft-focus rose in the foreground, grey-to-white gradient.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only.'
+  tags: [studio, hero, product, roses, grey, depth]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-121
+  file: photos/zaf-photo-121.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0112.jpg
+  original: 'https://drive.google.com/file/d/12aL19iJIRUVP0ZtFaGTFkBBNvAOSX5Wx/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Rose-water story in one frame.'
+  description: 'Bottle with a rose stem, pink roses and a bed of scattered rose petals, soft-focus rose in the foreground, grey gradient.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. The petal bed matches the end of zaf-video-050.'
+  tags: [studio, hero, product, roses, petals, grey, depth]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-122
+  file: photos/zaf-photo-122.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0113.jpg
+  original: 'https://drive.google.com/file/d/1OA9vlnjljR3UDnDMRrv1yWprSU4TYtd9/view'
+  original_tif: https://drive.google.com/file/d/1_aRp6rCfr797qn0sORFnCfbwsu8GsDFI/view
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Rose-water story in one frame.'
+  description: 'Bottle with a rose stem, pink roses and a bed of scattered rose petals, soft-focus rose in the foreground, grey gradient.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. The petal bed matches the end of zaf-video-050. TIF master in Drive.'
+  tags: [studio, hero, product, roses, petals, grey, depth]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-123
+  file: photos/zaf-photo-123.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0114.jpg
+  original: 'https://drive.google.com/file/d/1U_JPd32zJ0lu4xJ_iRpgZhVTndLcUsPd/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Rose-water story in one frame.'
+  description: 'Bottle with a rose stem, pink roses and a bed of scattered rose petals, soft-focus rose in the foreground, grey gradient.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. The petal bed matches the end of zaf-video-050.'
+  tags: [studio, hero, product, roses, petals, grey, depth]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-124
+  file: photos/zaf-photo-124.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0115.JPG
+  original: 'Emi''s local folder (Zafra Content, WeTransfer zafra0095-jpg); camera JPG only, not in the Drive folder'
+  brand_book_fit: 'Good composition, ungraded.'
+  description: 'The four-pack carton with four bottles beside it on a cream sweep, brown gradient behind.'
+  usage_rule: 'Four-pack and where-to-buy. Ungraded camera JPG (the photographer did not deliver an edit of this frame): colour is flat. Ask before using; prefer the graded neighbours. The carton reads 4 X 180 ML (repo says 190 ml): state no size in copy over this frame until Zafra confirms (_gaps.md 18).'
+  tags: [studio, product, carton, four-pack, cream, ungraded]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-125
+  file: photos/zaf-photo-125.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0116.JPG
+  original: 'Emi''s local folder (Zafra Content, WeTransfer zafra0095-jpg); camera JPG only, not in the Drive folder'
+  brand_book_fit: 'Outtake.'
+  description: 'The four-pack carton with four bottles, a hand reaching in from the top left to adjust a bottle.'
+  usage_rule: 'Outtake: a hand is setting up the shot. Reference only, do not post as a still. A hand-in frame can work as a single cut in a reel sequence with the clean frame either side. Ungraded camera JPG (the photographer did not deliver an edit of this frame): colour is flat. Ask before using; prefer the graded neighbours.'
+  tags: [studio, outtake, hand, carton, four-pack, ungraded]
+  product: zafra-saffron
+  pillar: null
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-126
+  file: photos/zaf-photo-126.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0117.jpg
+  original: 'https://drive.google.com/file/d/13I4oaNg6gJjM_dhHBCTWfLDVta1LS2Vp/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'The four-pack carton with four bottles beside it on a cream sweep, brown gradient behind. Clean graded frame.'
+  usage_rule: 'Hero for the four-pack: where-to-buy stories, giveaway, retailer slides. The carton reads 4 X 180 ML (repo says 190 ml): state no size in copy over this frame until Zafra confirms (_gaps.md 18).'
+  tags: [studio, hero, product, carton, four-pack, cream]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-127
+  file: photos/zaf-photo-127.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0118.jpg
+  original: 'https://drive.google.com/file/d/15HJ5TLIpzyRTNw0NML6-wdDJxvN4OCZN/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'One bottle lying across the top of the four-pack carton, a second standing behind, cream sweep, brown gradient. Close framing, carton front large.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Four-pack and where-to-buy.'
+  tags: [studio, hero, product, carton, four-pack, stack, cream]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-128
+  file: photos/zaf-photo-128.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0119.jpg
+  original: 'https://drive.google.com/file/d/10QLCJYVkS7MnOvvNtbZSk6oZ4BDRT5vQ/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable.'
+  description: 'One bottle lying across the top of the four-pack carton, a second standing behind, cream sweep, brown gradient. Close framing, carton front large.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Four-pack and where-to-buy.'
+  tags: [studio, hero, product, carton, four-pack, stack, cream]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-129
+  file: photos/zaf-photo-129.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0120.jpg
+  original: 'https://drive.google.com/file/d/130Is5Zp-hSNmN7jBQqNv_Ob51qozW-OB/view'
+  brand_book_fit: 'Outtake.'
+  description: 'Bottle lying on the four-pack carton, second bottle behind; a hand just leaving frame at the left edge.'
+  usage_rule: 'Outtake: a hand is setting up the shot. Reference only, do not post as a still. A hand-in frame can work as a single cut in a reel sequence with the clean frame either side.'
+  tags: [studio, outtake, hand, carton]
+  product: zafra-saffron
+  pillar: null
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-130
+  file: photos/zaf-photo-130.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0121.jpg
+  original: 'https://drive.google.com/file/d/15HLSaaXsHaEy3ca-YXzuMbrNM7CK0vWj/view'
+  brand_book_fit: 'Outtake.'
+  description: 'Bottle lying on the four-pack carton, second bottle behind; a hand reaches over to set the standing bottle.'
+  usage_rule: 'Outtake: a hand is setting up the shot. Reference only, do not post as a still. A hand-in frame can work as a single cut in a reel sequence with the clean frame either side.'
+  tags: [studio, outtake, hand, carton]
+  product: zafra-saffron
+  pillar: null
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-131
+  file: photos/zaf-photo-131.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0122.jpg
+  original: 'https://drive.google.com/file/d/1HyHfCrNllFfyKGNh5nt4e6Q6lTmf8PN6/view'
+  brand_book_fit: 'Outtake.'
+  description: 'Bottle lying on the four-pack carton, second bottle behind; a hand reaches over to set the standing bottle.'
+  usage_rule: 'Outtake: a hand is setting up the shot. Reference only, do not post as a still. A hand-in frame can work as a single cut in a reel sequence with the clean frame either side.'
+  tags: [studio, outtake, hand, carton]
+  product: zafra-saffron
+  pillar: null
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-132
+  file: photos/zaf-photo-132.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0123.jpg
+  original: 'https://drive.google.com/file/d/165RhUXOy7Cm8LrmDwSnwKi4wcQPbrrP9/view'
+  brand_book_fit: 'Outtake.'
+  description: 'Bottle lying on the four-pack carton, second bottle behind; a hand reaches over to set the standing bottle.'
+  usage_rule: 'Outtake: a hand is setting up the shot. Reference only, do not post as a still. A hand-in frame can work as a single cut in a reel sequence with the clean frame either side.'
+  tags: [studio, outtake, hand, carton]
+  product: zafra-saffron
+  pillar: null
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-133
+  file: photos/zaf-photo-133.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0124.jpg
+  original: 'https://drive.google.com/file/d/1W8Lk_QUq3RTA0BXDQ1xjnraa16yWf4z9/view'
+  brand_book_fit: 'Good. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Bottle lying on the four-pack carton, second bottle behind, wider framing with space above. Light stands and tape at the top edge.'
+  usage_rule: 'Four-pack and where-to-buy; the space above takes a title once the top edge is cropped.'
+  tags: [studio, product, carton, four-pack, stack, cream, negative-space]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-134
+  file: photos/zaf-photo-134.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0125.jpg
+  original: 'https://drive.google.com/file/d/1Wadd6H_VIrKgQAkA8SCbjRKwrSACG8cc/view'
+  brand_book_fit: 'Good. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Bottle lying on the four-pack carton, second bottle behind, wider framing with space above. Light stands and tape at the top edge.'
+  usage_rule: 'Four-pack and where-to-buy; the space above takes a title once the top edge is cropped.'
+  tags: [studio, product, carton, four-pack, stack, cream, negative-space]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-135
+  file: photos/zaf-photo-135.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0126.jpg
+  original: 'https://drive.google.com/file/d/1Is7DGwn1bA7EAF7QExvw7OjeH3Peu4Bd/view'
+  original_tif: https://drive.google.com/file/d/14lFtkcj9lTY9_Z0QG2hR2-wlwRyaxuEB/view
+  brand_book_fit: 'Good. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Bottle lying on the four-pack carton, second bottle behind, wider framing with space above. Light stands and tape at the top edge.'
+  usage_rule: 'Four-pack and where-to-buy; the space above takes a title once the top edge is cropped. TIF master in Drive.'
+  tags: [studio, product, carton, four-pack, stack, cream, negative-space]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-136
+  file: photos/zaf-photo-136.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0127.jpg
+  original: 'https://drive.google.com/file/d/1xsri7V_dkq7YUDfCjyAIwdOBOFUmINZR/view'
+  brand_book_fit: 'Good. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Bottle lying on the four-pack carton, second bottle behind, wider framing with space above. Light stands and tape at the top edge.'
+  usage_rule: 'Four-pack and where-to-buy; the space above takes a title once the top edge is cropped.'
+  tags: [studio, product, carton, four-pack, stack, cream, negative-space]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-137
+  file: photos/zaf-photo-137.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0128.jpg
+  original: 'https://drive.google.com/file/d/1yq2cxbNOElQ_PTUkO4LFUaZR62aTAEwf/view'
+  brand_book_fit: 'Good: quiet, minimal. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Two bottles small in the lower third of a warm cream sweep, lots of empty space above. Light stands and tape at the top edge.'
+  usage_rule: 'Carousel cover or story background with the title in the space. Crop out the top edge.'
+  tags: [studio, product, two-bottles, cream, negative-space]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-138
+  file: photos/zaf-photo-138.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0129.jpg
+  original: 'https://drive.google.com/file/d/14uDDilKdZA4UWesNSx9IKU8Iv3xe1j7e/view'
+  brand_book_fit: 'Good: quiet, minimal. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Two bottles small in the lower third of a warm cream sweep, lots of empty space above. Light stands and tape at the top edge.'
+  usage_rule: 'Carousel cover or story background with the title in the space. Crop out the top edge.'
+  tags: [studio, product, two-bottles, cream, negative-space]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-139
+  file: photos/zaf-photo-139.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0130.jpg
+  original: 'https://drive.google.com/file/d/1U4v0Tb60ETxt630jHxN-5vXQBwaJ6wqN/view'
+  brand_book_fit: 'Good: quiet, minimal. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'Two bottles small in the lower third of a warm cream sweep, lots of empty space above. Light stands and tape at the top edge.'
+  usage_rule: 'Carousel cover or story background with the title in the space. Crop out the top edge. Ungraded camera JPG (the photographer did not deliver an edit of this frame): colour is flat. Ask before using; prefer the graded neighbours.'
+  tags: [studio, product, two-bottles, cream, negative-space, ungraded]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-140
+  file: photos/zaf-photo-140.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0131.jpg
+  original: 'https://drive.google.com/file/d/1BGfqodKY_1oE1y1IEEt3Ot_EhW5xxWeJ/view'
+  brand_book_fit: 'Strong as an ingredient still. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'A sculpture of whole and halved lemons skewered into a tower on a cream sweep. No bottle.'
+  usage_rule: 'Ingredient slide (lemon), colour field, R1 ingredient cut. Crop out the top edge.'
+  tags: [studio, ingredient, lemon, sculpture, cream, no-product]
+  product: null
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-141
+  file: photos/zaf-photo-141.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0132.jpg
+  original: 'https://drive.google.com/file/d/1CDXWSKzFq_KDFTwgY44Z7_EVUXkOeYKl/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle beside it, warm cream sweep.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Crop out the light stands at the top.'
+  tags: [studio, hero, product, lemon, sculpture, cream]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-142
+  file: photos/zaf-photo-142.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0133.jpg
+  original: 'https://drive.google.com/file/d/1xxWD9B8emC6oY3M8m8wU-uPLHOTkb3p1/view'
+  brand_book_fit: 'Outtake.'
+  description: 'The lemon tower with a bottle beside it; a hand reaches in to set the cap.'
+  usage_rule: 'Outtake: a hand is setting up the shot. Reference only, do not post as a still. A hand-in frame can work as a single cut in a reel sequence with the clean frame either side.'
+  tags: [studio, outtake, hand, lemon]
+  product: zafra-saffron
+  pillar: null
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-143
+  file: photos/zaf-photo-143.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0134.jpg
+  original: 'https://drive.google.com/file/d/1UDheYofUsGyIULV2T65g08hNiXc54dwk/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle beside it, warm cream sweep.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Crop out the light stands at the top.'
+  tags: [studio, hero, product, lemon, sculpture, cream]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-144
+  file: photos/zaf-photo-144.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0136.jpg
+  original: 'https://drive.google.com/file/d/1j1EvaJ0HTkWjo40ZW1JgRkCX0pYduSKN/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle beside it and loose saffron threads scattered on the floor in front, warm cream sweep, white floor at the bottom.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. The saffron-threads set: ingredient and why-saffron carousels. Crop above the white floor.'
+  tags: [studio, hero, product, lemon, saffron-threads, sculpture, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-145
+  file: photos/zaf-photo-145.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0137.jpg
+  original: 'https://drive.google.com/file/d/1d7stTjLgIVMK5yySftc9r5bB9KywRwp6/view'
+  original_tif: https://drive.google.com/file/d/1NAUqq38Xl_kh94KXCAnYwgTtXIx7lB4c/view
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle beside it and loose saffron threads scattered on the floor in front, warm cream sweep, white floor at the bottom.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. The saffron-threads set: ingredient and why-saffron carousels. Crop above the white floor. TIF master in Drive.'
+  tags: [studio, hero, product, lemon, saffron-threads, sculpture, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-146
+  file: photos/zaf-photo-146.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0138.jpg
+  original: 'https://drive.google.com/file/d/1UQbfOyjx1ei_U4oUARw0SpQAXUiRZhIU/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle beside it and loose saffron threads scattered on the floor in front, warm cream sweep, white floor at the bottom.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. The saffron-threads set: ingredient and why-saffron carousels. Crop above the white floor.'
+  tags: [studio, hero, product, lemon, saffron-threads, sculpture, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-147
+  file: photos/zaf-photo-147.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0139.JPG
+  original: 'Emi''s local folder (Zafra Content, WeTransfer zafra0095-jpg); camera JPG only, not in the Drive folder'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle beside it and loose saffron threads scattered on the floor in front, warm cream sweep, white floor at the bottom.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. The saffron-threads set: ingredient and why-saffron carousels. Crop above the white floor. Ungraded camera JPG (the photographer did not deliver an edit of this frame): colour is flat. Ask before using; prefer the graded neighbours.'
+  tags: [studio, hero, product, lemon, saffron-threads, sculpture, cream, ingredients, ungraded]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-148
+  file: photos/zaf-photo-148.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0140.jpg
+  original: 'https://drive.google.com/file/d/1E1gX5xx7SK6yozNmJEEe9NlC6xKT3i9F/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle beside it and loose saffron threads scattered on the floor in front, warm cream sweep, white floor at the bottom.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. The saffron-threads set: ingredient and why-saffron carousels. Crop above the white floor.'
+  tags: [studio, hero, product, lemon, saffron-threads, sculpture, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-149
+  file: photos/zaf-photo-149.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0141.jpg
+  original: 'https://drive.google.com/file/d/1akShKVfDRW2h6ZINlAwEBFlOWYLH0qvN/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle and a pink rose at its base, a few saffron threads on the floor, warm cream sweep.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Lemon, rose and saffron together. Crop above the white floor.'
+  tags: [studio, hero, product, lemon, rose, saffron-threads, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-150
+  file: photos/zaf-photo-150.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0142.jpg
+  original: 'https://drive.google.com/file/d/1vWXevbrCkwuTKIJ7NCZC4fwJkFhpMlSr/view'
+  original_tif: https://drive.google.com/file/d/1N9gYrNV5Uj94mtAn4qBTQLpjbXH6jNP9/view
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle and a pink rose at its base, a few saffron threads on the floor, warm cream sweep.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Lemon, rose and saffron together. Crop above the white floor. TIF master in Drive.'
+  tags: [studio, hero, product, lemon, rose, saffron-threads, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-151
+  file: photos/zaf-photo-151.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0143.jpg
+  original: 'https://drive.google.com/file/d/1KRVsV-83I2CmoZh9nKMEuR9neIcZsR7F/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle between two pink roses, a few saffron threads on the floor, warm cream sweep.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Lemon, rose and saffron together. Crop above the white floor.'
+  tags: [studio, hero, product, lemon, roses, saffron-threads, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-152
+  file: photos/zaf-photo-152.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0144.jpg
+  original: 'https://drive.google.com/file/d/1F9CT-jfolHx-pc6QMvuuD043O2lbjPnW/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle between two pink roses, a few saffron threads on the floor, warm cream sweep.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Lemon, rose and saffron together. Crop above the white floor.'
+  tags: [studio, hero, product, lemon, roses, saffron-threads, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-153
+  file: photos/zaf-photo-153.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0145.jpg
+  original: 'https://drive.google.com/file/d/1CEapbWhPrXyZuoGOD4hiJAUh46-WppZr/view'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'The lemon tower with a bottle between two pink roses, a few saffron threads on the floor, warm cream sweep. Warmer light, longer shadow than 151 and 152.'
+  usage_rule: 'Hero asset: feed, website, ads, decks. Crop in and hold. Cream or yellow logo only. Lemon, rose and saffron together. Crop above the white floor.'
+  tags: [studio, hero, product, lemon, roses, saffron-threads, cream, ingredients]
+  product: zafra-saffron
+  pillar: saffron-explained
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-154
+  file: photos/zaf-photo-154.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0146.JPG
+  original: 'Emi''s local folder (Zafra Content, WeTransfer zafra0095-jpg); camera JPG only, not in the Drive folder'
+  brand_book_fit: 'Fair, ungraded.'
+  description: 'An empty tumbler with ice and a red-and-white striped straw on a cream sweep, a stripe of sunlight across the ledge.'
+  usage_rule: 'Ritual sequence opener (before the pour). Ungraded camera JPG (the photographer did not deliver an edit of this frame): colour is flat. Ask before using; prefer the graded neighbours. Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, glass, ice, straw, cream, ungraded, no-label]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-155
+  file: photos/zaf-photo-155.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0147.JPG
+  original: 'Emi''s local folder (Zafra Content, WeTransfer zafra0095-jpg); camera JPG only, not in the Drive folder'
+  brand_book_fit: 'Good: gracious hand, warm light.'
+  description: 'A hand with a silver chain bracelet pours Zafra from the bottle into a tumbler over ice with a striped straw, cream sweep, sunlight stripe.'
+  usage_rule: 'The pour: carousel ritual slide, story frame, R1 still cut. The label is upside down mid-pour: pair with a label frame. Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra. Ungraded camera JPG (the photographer did not deliver an edit of this frame): colour is flat. Ask before using; prefer the graded neighbours.'
+  tags: [studio, serve, pour, hand, glass, ice, straw, cream, ungraded]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-156
+  file: photos/zaf-photo-156.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0148.jpg
+  original: 'https://drive.google.com/file/d/1eggDND3DkhBfIjrxfudWR1_5WVpXttG0/view'
+  brand_book_fit: 'Good: gracious hand, warm light.'
+  description: 'A hand with a silver chain bracelet pours Zafra from the bottle into a tumbler over ice with a striped straw, cream sweep, sunlight stripe.'
+  usage_rule: 'The pour: carousel ritual slide, story frame, R1 still cut. The label is upside down mid-pour: pair with a label frame. Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, pour, hand, glass, ice, straw, cream]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-157
+  file: photos/zaf-photo-157.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0149.jpg
+  original: 'https://drive.google.com/file/d/1k2WRN23tGfkU0rtFX6kRej1HjQfsN0qc/view'
+  brand_book_fit: 'Fair: glass small in frame. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'A hand sets a striped straw into a full glass of Zafra over ice, glass small in frame, cream sweep, white floor at the bottom.'
+  usage_rule: 'Supporting: ritual sequence cut. Crop above the white floor. Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, hand, glass, ice, straw, cream, no-label]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-158
+  file: photos/zaf-photo-158.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0150.jpg
+  original: 'https://drive.google.com/file/d/1wDh4MN85C94tx860GYVFZHfPDExSbJOz/view'
+  brand_book_fit: 'Fair: glass small in frame. Studio edges in frame (tape, sweep end, light stands): always crop them out.'
+  description: 'A hand sets a striped straw into a full glass of Zafra over ice, glass small in frame, cream sweep, white floor at the bottom.'
+  usage_rule: 'Supporting: ritual sequence cut. Crop above the white floor. Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, hand, glass, ice, straw, cream, no-label]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-159
+  file: photos/zaf-photo-159.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0151.jpg
+  original: 'https://drive.google.com/file/d/1CwXmhmrnjhtIg7HU5rCxGdCXssv8EkO6/view'
+  brand_book_fit: 'Good: the bubbles read, warm and clean.'
+  description: 'Close-up of a glass of Zafra over ice with a striped straw, fine bubbles visible, warm cream backdrop.'
+  usage_rule: 'Serve close-up: carousel ritual slide, story payoff, R1 liquid cut. Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, glass, ice, straw, bubbles, cream, no-label]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-160
+  file: photos/zaf-photo-160.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0152.jpg
+  original: 'https://drive.google.com/file/d/1X8hGfbkQCUOE7LEsGZXlmyp-UvaHtyfD/view'
+  brand_book_fit: 'Good: the bubbles read, warm and clean.'
+  description: 'Close-up of a glass of Zafra over ice with a striped straw, fine bubbles visible, warm cream backdrop.'
+  usage_rule: 'Serve close-up: carousel ritual slide, story payoff, R1 liquid cut. Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, glass, ice, straw, bubbles, cream, no-label]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-161
+  file: photos/zaf-photo-161.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0153.jpg
+  original: 'https://drive.google.com/file/d/1kvO8m3A_zkQ1GFErJi1A7Dw4uJtv8CeB/view'
+  brand_book_fit: 'Good: the bubbles read, warm and clean.'
+  description: 'Close-up of a glass of Zafra over ice with a striped straw, fine bubbles visible, warm cream backdrop.'
+  usage_rule: 'Serve close-up: carousel ritual slide, story payoff, R1 liquid cut. Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, glass, ice, straw, bubbles, cream, no-label]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-162
+  file: photos/zaf-photo-162.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0154.jpg
+  original: 'https://drive.google.com/file/d/1k5rGARshDn5sDZ5VKm6vGUnLLvK74xNh/view'
+  brand_book_fit: 'Strong: the golden glow is the most on-brief light in the set.'
+  description: 'Close-up of a glass of Zafra over ice with a striped straw on a near-black backdrop, low raking sunlight making the liquid glow gold.'
+  usage_rule: 'Serve close-up with mood: R1 liquid cut, story payoff, carousel cover (evening mood). Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, glass, ice, straw, bubbles, dark, golden, no-label]
+  product: null
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-163
+  file: photos/zaf-photo-163.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0155.jpg
+  original: 'https://drive.google.com/file/d/1fU6zM5G5QzOpfmDAnvWLkSmMzrxkneOO/view'
+  brand_book_fit: 'Strong: the golden glow is the most on-brief light in the set.'
+  description: 'Close-up of a glass of Zafra over ice with a striped straw on a near-black backdrop, low raking sunlight making the liquid glow gold.'
+  usage_rule: 'Serve close-up with mood: R1 liquid cut, story payoff, carousel cover (evening mood). Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, glass, ice, straw, bubbles, dark, golden, no-label]
+  product: null
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-164
+  file: photos/zaf-photo-164.jpg
+  type: photo
+  shoot: studio
+  orientation: portrait
+  size_px: [1366, 2048]
+  source_file: Zafra0156.jpg
+  original: 'https://drive.google.com/file/d/1bX9R2yf3rcbVONUR-hx-5Op4XiOBT8Kp/view'
+  brand_book_fit: 'Strong: the golden glow is the most on-brief light in the set.'
+  description: 'Close-up of a glass of Zafra over ice with a striped straw on a near-black backdrop, low raking sunlight making the liquid glow gold.'
+  usage_rule: 'Serve close-up with mood: R1 liquid cut, story payoff, carousel cover (evening mood). Red-and-white striped straw reads casual: fine for summer social and stories; for hero and ads prefer crops without it or check with Zafra.'
+  tags: [studio, serve, glass, ice, straw, bubbles, dark, golden, no-label]
+  product: null
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-047
+  file: video/zaf-video-047.mp4
+  type: video
+  shoot: studio
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 9.8
+  source_file: A_0001C039A240222_170028EJ_CANON.MP4
+  original: 'https://drive.google.com/file/d/12zG01vIbNnnIMeKqX_Bx7KOkxWl3tps8/view'
+  source_spec: 'Canon, 1920x1080 recorded sideways, 25 fps'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Shot with the camera on its side: this copy is rotated upright.'
+  description: 'Two bottles standing on a third lying on its side, peach backdrop on a white ledge. A hand lifts the top bottle away at about 5.5 s. Locked camera.'
+  usage_rule: 'Product reel (R1) bottle cut: 0 to 5 s holds as a still with the labels large; 5 to 7.5 s the lift. Same set as zaf-photo-102.'
+  tags: [studio, product, stack, peach, hand, locked]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-048
+  file: video/zaf-video-048.mp4
+  type: video
+  shoot: studio
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 9.4
+  source_file: A_0001C041A240222_172428EJ_CANON.MP4
+  original: 'Emi''s local folder (Zafra Content, WeTransfer canon-mp4); not in the Drive folder'
+  source_spec: 'Canon, 1920x1080 recorded sideways, 100 fps'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Shot with the camera on its side: this copy is rotated upright.'
+  description: 'Tall ribbed glass with ice and lemon on a coral backdrop; from about 3.5 s a bottle tips in from the top and pours a thin stream into the glass. Locked camera.'
+  usage_rule: 'Product reel (R1) liquid cut, the pour. Original is 100 fps: conform it for a 4x slow-motion pour. Same set as zaf-photo-103.'
+  tags: [studio, serve, pour, glass, lemon, coral, slow-motion-source, locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-049
+  file: video/zaf-video-049.mp4
+  type: video
+  shoot: studio
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 7.3
+  source_file: A_0001C043A240222_181148FE_CANON.MP4
+  original: 'https://drive.google.com/file/d/1KdfQM-wsQSJFxMWJt9rWsbuDzhzTGvGG/view'
+  source_spec: 'Canon, 1920x1080 recorded sideways, 100 fps'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Shot with the camera on its side: this copy is rotated upright. Crop the floor tape.'
+  description: 'Grey gradient: a hand pops the cap off the bottle with an opener (0 to 3 s), next to a tumbler tipped onto a glass of pink roses. Then still. Locked camera.'
+  usage_rule: 'R1 opening cut (the cap pop), then a held frame of the set. 100 fps original: slow the cap pop. Same set as zaf-photo-109 to 114.'
+  tags: [studio, product, cap, opener, hand, roses, grey, slow-motion-source, locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-050
+  file: video/zaf-video-050.mp4
+  type: video
+  shoot: studio
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 30.0
+  source_file: A_0001C045A240222_182446EJ_CANON.MP4
+  original: 'https://drive.google.com/file/d/1Qv9u_1Q2fC5O-tifa_S_e2GO-k3KA8O1/view'
+  source_spec: 'Canon, 1920x1080 recorded sideways, 100 fps'
+  brand_book_fit: 'Strong. Professional studio shoot (delivered Jan 2026), bold colour field, label large and readable. Shot with the camera on its side: this copy is rotated upright.'
+  description: 'Bottle with a rose stem and pink roses on a grey gradient, soft-focus rose in front. Held for about 23 s, then rose petals fall through the frame (about 23.5 to 25.5 s) and settle into a petal bed.'
+  usage_rule: 'The rose-water moment: R1 product reel, petals falling around the bottle with the label large. 100 fps original: conform for slow-motion petals. Same set as zaf-photo-119 to 123.'
+  tags: [studio, hero, product, roses, petals, grey, slow-motion-source, locked]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-051
+  file: video/zaf-video-051.mp4
+  type: video
+  shoot: tennis-reels
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 4.3
+  source_file: 1.mp4
+  original: 'Emi''s local folder (Zafra Content/REELS), 4K 2160x3840 25 fps'
+  source_spec: '4K 2160x3840, 25 fps (edited reel)'
+  brand_book_fit: 'Fair. Clean daylight, off-white wall; styling is sporty rather than gracious.'
+  description: 'Edited reel cut: a woman in a fitted, sleeveless plum outfit carries a net bag of lemons, tennis balls and a bottle against a white wall, walks out of frame, fade to black from about 2.5 s.'
+  usage_rule: 'Reference and repost only (already edited, ends on a fade). If cutting from it, use 0 to 1.8 s. Modesty: fitted outfit and bare arms, check against the GCC rule before paid or partner use.'
+  tags: [reel, edited, net-bag, lemons, tennis, person, modesty-check]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-052
+  file: video/zaf-video-052.mp4
+  type: video
+  shoot: tennis-reels
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 5.7
+  source_file: 2.mp4
+  original: 'Emi''s local folder (Zafra Content/REELS), 4K 2160x3840 25 fps'
+  source_spec: '4K 2160x3840, 25 fps (edited reel)'
+  brand_book_fit: 'Good. Locked top-down, daylight.'
+  description: 'Edited reel cut, top-down on a blue court: hands lift a white net bag of lemons, tennis balls and a bottle out of frame, fade to black at the end. The 4K original of zaf-ig-042.'
+  usage_rule: 'Same rules as zaf-ig-042: carousel ritual or lifestyle slide, story frame, 0 to 3 s. Use this 1080p copy (or the 4K original) instead of the 720p Instagram file for crops. Sport cue: no performance claims.'
+  tags: [reel, edited, net-bag, lemons, tennis, top-down, hands, locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-053
+  file: video/zaf-video-053.mp4
+  type: video
+  shoot: tennis-reels
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 5.7
+  source_file: 3.mp4
+  original: 'Emi''s local folder (Zafra Content/REELS), 4K 2160x3840 25 fps'
+  source_spec: '4K 2160x3840, 25 fps (edited reel)'
+  brand_book_fit: 'Good. Hard daylight, bold court colour.'
+  description: 'Edited reel cut on a blue tennis court by the net: the four-pack carton, a bottle, tennis balls and a lemon; a hand lifts the bottle out of frame (about 2.4 to 4.3 s). Locked camera.'
+  usage_rule: 'Story frame or carousel lifestyle slide; where-to-buy with the carton. Sport cue: no performance claims. The carton reads 4 X 180 ML (repo says 190 ml): state no size in copy over this frame until Zafra confirms (_gaps.md 18).'
+  tags: [reel, edited, tennis, court, carton, four-pack, hand, locked]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-054
+  file: video/zaf-video-054.mp4
+  type: video
+  shoot: tennis-reels
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.6
+  source_file: 4.mp4
+  original: 'Emi''s local folder (Zafra Content/REELS), 4K 2160x3840 25 fps'
+  source_spec: '4K 2160x3840, 25 fps (edited reel)'
+  brand_book_fit: 'Fair. Strong sun and shadows suit the brand light; sporty styling.'
+  description: 'Edited multi-cut reel on a green court: crouching to tie a sneaker with a bottle beside her, picking up the bottle, her shadow drinking on the court, a close-up drinking in sunglasses under a palm.'
+  usage_rule: 'Reference and repost only (edited sequence). Branded third-party sneakers (New Balance) in the first cuts: social only, no paid ads or partner use without Zafra''s OK. Drinking from the bottle on its own is fine (no cocktail cue). Sport cue: no performance claims.'
+  tags: [reel, edited, tennis, court, sneakers, drinking, shadow, palm, third-party-brand]
   product: zafra-saffron
   pillar: modern-ritual
   used_in: []

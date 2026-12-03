@@ -60,3 +60,21 @@ The camera tilts before 4.7 s and after 8 s: not a world reel.
 | zaf-ig-040 label macro with condensation | Whole frame: C cover or product still (title on the yellow at left). Crops: the script with drops (R1 cut), NATURALLY UPLIFTING (S detail), SAFFRON ROSE WATER & LEMON (C label slide) |
 | zaf-ig-041 stacked bottles | Whole frame only (label text is distorted): C product still, G how to enter (space at left) |
 | zaf-ig-042 net bag on the court (video) | 9:16 hold 0 to 3 s: S frame. 4:5 crop 720:900:0:190: C ritual or lifestyle slide |
+
+## Studio set, delivered Jan 2026 (added 2026-12-03, crops not yet tested)
+Web copies are 1366x2048. For tight crops, render from the Drive original (`original` or `original_tif` in the index). Always crop out studio edges: tape, sweep ends, light stands.
+
+| Asset | Ideas |
+|---|---|
+| zaf-photo-101 bottle on ice | Label diagonal across the frame (R1 still cut, C cover); ice texture alone (C colour field, S background) |
+| zaf-photo-108 coral: lemon, peel, rose | The rose at the base (C ingredient, rose water); peel curl (C ingredient, lemon); full frame (C cover) |
+| zaf-photo-114 glass of roses | Tipped glass meeting the roses (R1 still cut, S payoff); label upright (C product still) |
+| zaf-photo-120, 122 roses and petals | Label with the rose stem (R1 hero); petal bed alone (C colour field, S background) |
+| zaf-photo-126, 127 four-pack | Carton front (S where to buy, G how to enter); bottle across the carton (C product still) |
+| zaf-photo-137 to 139 two bottles, space above | 4:5 with the title in the cream space (C cover); 9:16 bottles low (S background) |
+| zaf-photo-140 lemon tower | C ingredient (lemon), colour field |
+| zaf-photo-144 to 148 saffron threads | Threads on the floor in front of the label (C why saffron, ingredient); tight on the threads (C colour field) |
+| zaf-photo-162 to 164 glass on dark | The gold glow (R1 liquid cut, S payoff, C cover at night) |
+| zaf-video-050 rose petals | Petals falling around the label, slow motion (R1 hero moment), then the held petal bed |
+| zaf-video-048 the pour | Slow-motion stream into the ribbed glass (R1 liquid cut) |
+| zaf-video-049 cap pop | R1 opening cut, slowed |

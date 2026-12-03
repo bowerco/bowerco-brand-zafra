@@ -1,6 +1,6 @@
 # Gaps: open questions for Zafra
 
-Last updated: 2026-11-24 (v1.0: fresh rebuild with the format system). PRIORITY = blocks the first content.
+Last updated: 2026-12-03 (v1.0: fresh rebuild with the format system). PRIORITY = blocks the first content.
 
 ## Logos
 1. PRIORITY The **butterfly-petal marque** file (SVG). The brand book names it as the companion graphic; we don't have it. Also: anything for a favicon?
@@ -29,7 +29,7 @@ Last updated: 2026-11-24 (v1.0: fresh rebuild with the format system). PRIORITY 
 
 ## Product
 35. PRIORITY **Zafra Zero Sugar**: the brand book mentions it. Is it on sale? Size, packs, ingredients, nutrition, price, and its own photos.
-18. ~~Sizes and packs~~ 190ml single and four-pack. Talabat single: AED 24.64 (2026-11-17). Still open: PRIORITY recommended retail prices (UAE, Oman) and the four-pack price. Flavour name on the label: Saffron, Rose Water & Lemon.
+18. ~~Sizes and packs~~ 190ml single and four-pack. NEW (2026-12-03): the four-pack carton in the Jan 2026 studio shoot reads **4 X 180 ML** (photo 124 to 136, video 053). Which is right, 180 or 190 ml? Was the carton reprinted? Talabat single: AED 24.64 (2026-11-17). Still open: PRIORITY recommended retail prices (UAE, Oman) and the four-pack price. Flavour name on the label: Saffron, Rose Water & Lemon.
 19. ~~Ingredients~~ Received. Still open: where the saffron comes from. ~~Saffron amount~~ Locked at 36 mg (Emi, 2026-11-17); worth checking the printed label doesn't say 38.
 20. Nutrition: per 100ml received. Still open: sugars and fat (not listed), and any dietary claims we can make (vegan, gluten-free, caffeine-free, no artificial colours?).
 21. ~~Taste~~ Received.

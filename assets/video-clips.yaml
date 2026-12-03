@@ -232,3 +232,53 @@ videos:
     postcard: false
     clips:
       - { in: "00:00", out: "00:03", content: "top-down: hands lift a net bag of lemons, tennis balls and a bottle off a blue court", pillar: modern-ritual, note: "720p: keep crops wide (at least 560 px). Carousel ritual or lifestyle slide, story frame." }
+
+  # ------------------------------------------------------------ studio clips (added 2026-12-03)
+  # Shot with the camera on its side; the repo copies are rotated upright (1080x1920, 30 fps).
+  # C041, C043, C045 were recorded at 100 fps: conform the original for 4x slow motion.
+  - id: zaf-video-047
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:05", content: "two bottles standing on a third lying down, peach backdrop, labels large", pillar: quiet-saffron-luxury, note: "Nothing moves: a held still, not a postcard on its own. Pair with the lift." }
+      - { in: "00:05", out: "00:07.5", content: "a hand lifts the top bottle away", pillar: quiet-saffron-luxury }
+  - id: zaf-video-048
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:03.5", out: "00:08.5", content: "bottle tips in from the top and pours a thin stream into a ribbed glass with ice and lemon, coral backdrop", pillar: modern-ritual, note: "The pour. Best in slow motion from the 100 fps original." }
+  - id: zaf-video-049
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:03", content: "a hand pops the cap with an opener, tumbler tipped onto a glass of roses beside it", pillar: modern-ritual, note: "Opening cut. Crop the floor tape. Slow the pop from the 100 fps original." }
+      - { in: "00:03.5", out: "00:07", content: "the set held still: open bottle, tumbler on the rose glass", pillar: quiet-saffron-luxury }
+  - id: zaf-video-050
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:23", content: "bottle with a rose stem and pink roses, soft rose in front, grey gradient, held", pillar: quiet-saffron-luxury, note: "Very still: hold 2 to 3 s before the petals." }
+      - { in: "00:23.5", out: "00:26", content: "rose petals fall through the frame around the bottle and settle", pillar: quiet-saffron-luxury, note: "The rose-water moment. Slow motion from the 100 fps original." }
+
+  # ------------------------------------------------------------ tennis reels (edited, added 2026-12-03)
+  # Finished reel cuts from Emi's REELS folder (4K originals). Each ends on a fade to black: never use the fade.
+  - id: zaf-video-051
+    camera: locked
+    postcard: false
+    clips: [{ in: "00:00", out: "00:01.8", content: "woman in plum carries a net bag of lemons, tennis balls and a bottle against a white wall", pillar: modern-ritual, note: "Modesty check before paid use." }]
+  - id: zaf-video-052
+    camera: locked
+    postcard: false
+    clips: [{ in: "00:00", out: "00:03", content: "top-down on a blue court: hands lift a net bag of lemons, tennis balls and a bottle", pillar: modern-ritual, note: "Same as zaf-ig-042, higher resolution." }]
+  - id: zaf-video-053
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:02.3", content: "carton, bottle, tennis balls and a lemon by the net on a blue court", pillar: where-to-find-us }
+      - { in: "00:02.4", out: "00:04.3", content: "a hand lifts the bottle out of frame", pillar: where-to-find-us }
+  - id: zaf-video-054
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:03", out: "00:05.5", content: "her shadow drinking from the bottle on the green court", pillar: modern-ritual, note: "The cleanest cut: no third-party brand in frame." }
+      - { in: "00:06", out: "00:07", content: "close-up drinking from the bottle in sunglasses, palm behind", pillar: modern-ritual }

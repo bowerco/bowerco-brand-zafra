@@ -6,9 +6,9 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 |---|---|---|
 | `logos/` | Wordmark in 6 versions (SVG, PDF, EPS, PNG) | 23 files |
 | `fonts/` | Euclid Flex TRIAL (drafts only), Rubik (Arabic body, web fallback, OFL) | 5 + 4 |
-| `photos/` | Web copies, long edge 2048 px (ids run to 100, no 090) | 99 |
+| `photos/` | Web copies, long edge 2048 px (ids run to 164, no 090) | 163 |
 | `photos/masters/` | Full-resolution studio stills for tight crops (002 to 005) | 4 |
-| `video/` | H.264, 1080p, 30 fps, sound kept | 46 |
+| `video/` | H.264, 1080p, 30 fps, sound kept | 54 |
 | `video/masters/` | Full-resolution copies for tight crops (zaf-video-007 and 045, 4K) | 2 |
 | `instagram/` | Past @drinkzafra posts and reels, as posted | 42 |
 | `reference/` | Brand book v1.2 and Brand Facts (the sources), palette sheet, one stock photo (not for publishing) | 4 |
@@ -17,18 +17,23 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 
 | Shoot | IDs | What it's good for | Brand-book fit |
 |---|---|---|---|
-| **Studio** | photo 001 to 005 | Hero: feed, website, ads, decks | Strongest set. Professional, bold colour fields |
+| **Studio** | photo 001 to 005, 101 to 164; video 047 to 050 | Hero: feed, website, ads, decks. Sets: ice, peach stack, coral lemon, grey glasses, grey roses, four-pack carton, lemon tower with saffron threads, the pour, glass on dark | Strongest set. Professional, bold colour fields. Many frames show studio edges: always crop. Several outtakes with hands (marked) |
 | **Factory, Italy** | photo 006 to 022, video 008 to 029, 036 to 040 | "Produced in Italy" craft stories, behind the scenes | Cool industrial light: supporting only, never hero |
 | **Denim (iPhone)** | photo 023 to 089, video 001 to 004 | Social and stories | Mostly off-brief: casual light, designer bags, some midriff (GCC modesty) |
 | **Beach (iPhone)** | photo 091 to 098, video 005 to 007, 035 | Summer social, texture | Good: sun-led, natural. Photo 096 is the best golden-hour frame |
 | **Pool (iPhone)** | video 030 to 032 | Summer reels | Good light; confirm the yellow item in frame |
 | **Hands (iPhone)** | video 033 to 034 | Reels, transitions | Good: linen, gracious |
+| **Tennis reels** | video 051 to 054 | Finished reel cuts (4K originals with Emi), reference and reposts | Good light, sporty styling. 052 is the 4K original of ig 042. Third-party sneakers in 054 |
 | **Emi's world clips** | video 041 to 046, photo 099, 100 | World reels: sea, shoreline, desert, camels, saffron fields, water light | Good. Cleared by Emi |
 | **Instagram archive** | ig 001 to 039 | Reference and reposts | Several marked "do not reuse" (health claim, modesty, barware) |
 
 ## Best picks right now
 
-- **Hero stills:** photo 001 (lemons and rose), 003 (glass over ice, sun stripes), 005 (pour), 002 (flat lay), 004 (packshot-style).
+- **Hero stills:** photo 001 (lemons and rose), 003 (glass over ice, sun stripes), 005 (pour), 002 (flat lay), 004 (packshot-style), 101 (bottle on ice), 102 (peach stack), 108 (coral: lemon, peel and rose), 114 (glass of roses), 120 and 122 (roses and petals).
+- **Ingredients and saffron:** photo 140 (lemon tower), 144 to 148 (saffron threads on the floor), 149 to 153 (lemon, rose and threads together).
+- **Four-pack:** photo 126 (carton and four bottles), 127 (bottle across the carton).
+- **Serve and pour:** photo 103 (ribbed glass), 156 (the pour), 159 to 161 (glass close-up), 162 to 164 (glass glowing gold on dark).
+- **Studio motion:** video 050 (rose petals fall, 23.5 s), 048 (the pour), 049 (cap pop). 100 fps originals: slow motion.
 - **Quiet-luxury lifestyle:** photo 026, 062, 069, 077 (tote of bottles on a cream chair, window light).
 - **Golden hour:** photo 096 (low sun, long shadow), video 005 to 007.
 - **Saffron story:** ig 029 to 032 (the "Meet saffron" carousel), ig 004, ig 033.
@@ -38,6 +43,9 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 
 - **Designer bags** (orange leather tote, purple knotted bag) are third-party products: social only, no paid ads or partner use without Zafra's OK.
 - **Midriff and bikini** shots conflict with the brand book's GCC modesty rule: check before use; ig 006 and ig 012 are out.
+- **Carton size:** the four-pack carton reads 4 X 180 ML; the repo says 190 ml. State no size over carton frames until Zafra confirms (`_gaps.md` 18).
+- **Outtakes:** studio frames with a hand setting up (photo 125, 129 to 132, 142) are reference only.
+- **Ungraded:** photo 124, 125, 139, 147, 154, 155 are camera JPGs with no edit from the photographer.
 - **Health claim** in ig 015 ("mood booster"): never reuse.
 - **"World's first" signage** in ig 001: claim not cleared for copy.
 - **Stemmed barware** in ig 039: implies alcohol, out.
@@ -45,4 +53,4 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 
 ## Originals
 
-Full-res originals stay with Emi and in the Zafra Drive folder (raw CR3, TIF, 4K MOV). Each index entry's `original` links to the Drive file when it's there.
+Full-res originals stay with Emi and in the Zafra Drive folder (raw CR3, TIF, 4K MOV). Each index entry's `original` links to the Drive file when it's there; `original_tif` links the TIF master where one exists (photo 002 to 005, 108, 114, 117, 122, 135, 145, 150; 101 to 103 come from TIFs). The Jan 2026 studio delivery (Zafra0095 to 0156, TIFs, Canon clips) sits in Drive under Zafra Brand assets, uploaded more than once: the index links one copy of each file.

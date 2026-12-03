@@ -1,6 +1,6 @@
 # Asset audit: what we have, what's missing
 
-Audited 2026-11-24 against the format templates (`templates/`). Library: 99 photos, 46 videos, 42 past Instagram posts (`assets/index.yaml`).
+Audited 2026-11-24 against the format templates (`templates/`). Updated 2026-12-03 for the Jan 2026 studio delivery (photo 101 to 164, video 047 to 054). Library: 163 photos, 54 videos, 42 past Instagram posts (`assets/index.yaml`).
 
 **Have** = ready to use as held crops. **Partial** = works, with a compromise (noted). **Missing** = goes on the shoot list (`shoots/next-brief.md`).
 
@@ -11,8 +11,8 @@ Audited 2026-11-24 against the format templates (`templates/`). Library: 99 phot
 | World reel | **Yes:** beach, desert, saffron fields | No held city shot. Pool clips need the yellow item cleared. |
 | Carousel | **Partly:** explainer and where-to-buy recipes work | No real-person video, no ritual loops, no rose water |
 | Story set | **Yes**, for retailer and lifestyle sets | No cold, wet "straight from the fridge" bottle |
-| Giveaway | **Partly** | No styled four-pack hero (only past Instagram shots at 1080 px) |
-| Product reel | **Only a stills version** | No moving macros at all: bubbles, pour, threads falling, lemon cut, rose water |
+| Giveaway | **Yes** | Studio four-pack now in: zaf-photo-126, 127 |
+| Product reel | **Yes**, with studio motion | Pour (video 048), cap pop (049), rose petals falling (050), 100 fps for slow motion. Still missing: bubbles rising, threads falling, lemon cut, rose water drops |
 
 The single biggest gap: **moving macros on a plain seamless.** One studio day fixes the product reel and fills most carousel slides at the same time.
 
@@ -35,14 +35,14 @@ The single biggest gap: **moving macros on a plain seamless.** One studio day fi
 | Cover: bottle in a hand | Partial | zaf-video-033, 034 (hands on linen), zaf-ig-027 (three bottles against purple), zaf-ig-008 | Need: bottle held against coloured fabric or skin, studio light |
 | Cover: colour field | Have | zaf-photo-003 (glass from above, sun stripes), zaf-photo-002 (flat lay on violet) | |
 | Lifestyle moment | Have | Beach and desert clips above, zaf-photo-096, 097 | |
-| Real person drinking | **Missing** | zaf-ig-026 (still, casual cap: use with care) | Need: someone drinking Zafra, fixed camera, 5 to 20 s |
+| Real person drinking | Partial | zaf-video-054 (6 to 7 s close-up drinking, shadow drinking 3 to 5.5 s; edited reel, third-party sneakers in other cuts), zaf-ig-026 | Need: someone drinking Zafra, fixed camera, 5 to 20 s |
 | Colour field | Partial | zaf-photo-003, 099, zaf-video-041, zaf-ig-004 (thread bed) | Need: glow through glass, bubbles, threads bleeding into water |
-| Ritual loop | Partial | zaf-ig-042 (hands lift a net bag, locked, 720p), factory filling 012 to 014 (supporting only), zaf-photo-005 (pour, still) | Need: pour over ice, bubbles rising, lemon cut, 2 to 3 s each |
+| Ritual loop | Partial | zaf-video-048 (pour, locked), 049 (cap pop), 052 (net bag, 1080p), zaf-photo-005, 155, 156 (pour stills) | Still need: bubbles rising, lemon cut, 2 to 3 s each |
 | Ingredient: saffron | Have | zaf-ig-004, 014, 029 to 033, zaf-video-043, 044, zaf-photo-001 crop | Instagram copies are 1080 px: crop gently |
 | Ingredient: lemon | Have | zaf-photo-001 (full lemon bed), zaf-ig-016 | |
 | Ingredient: rose water | **Missing** | zaf-photo-001 has a rose, not rose water | Need: drops, a small glass bottle, a ripple in a dish |
 | Product still | Have | zaf-ig-040 (label macro), zaf-photo-004 (full-res), 002, zaf-ig-013 (fridge), zaf-ig-041 (stack, whole frame only), zaf-ig-030 | A front-on packshot on a plain field is still missing |
-| Four-pack | Partial | zaf-ig-008, 010, 011 (1080 px), zaf-video-029 (carton on the line) | Need: four-pack styled in studio |
+| Four-pack | Have | zaf-photo-126 (carton and four bottles), 127, 128 (bottle across the carton), 133 to 136, zaf-video-053 (court) | Carton reads 4 X 180 ML: see `_gaps.md` 18 |
 | Heritage: produced in Italy | Have | Factory photos 006 to 022, videos 008 to 029 | Supporting frames, crop on red caps and glass |
 | Heritage: born in Dubai | **Missing** | | Need: a held Dubai shot (skyline at golden hour, a majlis setting, a doorway) |
 
@@ -59,7 +59,7 @@ The single biggest gap: **moving macros on a plain seamless.** One studio day fi
 
 | Slide | Status | Assets | Note |
 |---|---|---|---|
-| Cover: four-pack in a setting | Partial | zaf-ig-011 (four-pack in a net bag by the sea, 1080 px) | Fine for a phone; a studio four-pack would be stronger |
+| Cover: four-pack in a setting | Have | zaf-photo-126, 127 (studio), zaf-ig-011 (by the sea), zaf-video-053 (tennis court) | |
 | The product | Have | zaf-photo-001, 003, zaf-ig-004 | |
 | How to enter | Have | zaf-photo-004 (space top left) | |
 | Fine print | Have | zaf-photo-096, beach crops | |
@@ -70,8 +70,8 @@ The single biggest gap: **moving macros on a plain seamless.** One studio day fi
 |---|---|---|---|
 | Ingredient, moving | **Missing** | Stills only: zaf-photo-001, zaf-ig-004 | Need: threads falling, colour bleeding into water, lemon cut, rose water drops |
 | Bottle, extreme close | Have | zaf-ig-040 (label with condensation), zaf-photo-002, 004 (full-res), zaf-video-007 master (label), factory caps 006 to 010 | Crops: label script, flower, cap |
-| Liquid | Partial | zaf-photo-005 (pour, full-res still), zaf-photo-003 | Need: bubbles rising, pour on seamless, ice dropping |
-| Hero on a plain field | Partial | zaf-photo-004 (peach to red, white table edge) | Need: single bottle upright, centred, seamless coral and cream |
+| Liquid | Have | zaf-video-048 (pour on coral seamless), zaf-photo-159 to 164 (glass close-ups, bubbles visible), 005, 003 | Still need: bubbles rising in motion, ice dropping |
+| Hero on a plain field | Partial | zaf-photo-119, 120 (single bottle upright, grey gradient, roses), 101 (on ice), 004 | Still need: a lone bottle upright and centred on plain coral and cream |
 
 **What we can make now:** a stills version of R1 (held crops of 001, 002, 003, 004, 005, 0.6 s each, hero on 004). It works, but it lacks the life of the Erewhon reels. Treat it as a stopgap.
 
