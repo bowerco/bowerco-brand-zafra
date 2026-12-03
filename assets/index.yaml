@@ -18,6 +18,8 @@
 #
 # Schema per asset:
 #   id: zaf-<type>-<nnn>
+#   tier: hero | ready-to-use | supporting | check-before-use | reference-only | do-not-use
+#         (mirrors the ZAFRA Drive folder; change the tier here first, then move the file in Drive)
 #   file: path relative to assets/ (e.g. photos/zaf-photo-001.jpg)
 #   type, shoot, orientation, size_px, duration_s, source_file, original, brand_book_fit
 #   description: short, plain description of what the asset is
@@ -414,6 +416,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-001
+  tier: hero
   file: photos/zaf-photo-001.jpg
   type: photo
   shoot: studio
@@ -437,6 +440,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-002
+  tier: hero
   file: photos/zaf-photo-002.jpg
   type: photo
   shoot: studio
@@ -462,6 +466,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-003
+  tier: hero
   file: photos/zaf-photo-003.jpg
   type: photo
   shoot: studio
@@ -488,6 +493,7 @@ assets:
   times_used: 1
   last_used: "2026-11-24"
 - id: zaf-photo-004
+  tier: hero
   file: photos/zaf-photo-004.jpg
   type: photo
   shoot: studio
@@ -513,6 +519,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-005
+  tier: hero
   file: photos/zaf-photo-005.jpg
   type: photo
   shoot: studio
@@ -539,6 +546,7 @@ assets:
   times_used: 1
   last_used: "2026-11-24"
 - id: zaf-photo-006
+  tier: supporting
   file: photos/zaf-photo-006.jpg
   type: photo
   shoot: factory-italy
@@ -562,6 +570,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-007
+  tier: supporting
   file: photos/zaf-photo-007.jpg
   type: photo
   shoot: factory-italy
@@ -585,6 +594,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-008
+  tier: supporting
   file: photos/zaf-photo-008.jpg
   type: photo
   shoot: factory-italy
@@ -608,6 +618,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-009
+  tier: supporting
   file: photos/zaf-photo-009.jpg
   type: photo
   shoot: factory-italy
@@ -631,6 +642,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-010
+  tier: supporting
   file: photos/zaf-photo-010.jpg
   type: photo
   shoot: factory-italy
@@ -654,6 +666,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-011
+  tier: supporting
   file: photos/zaf-photo-011.jpg
   type: photo
   shoot: factory-italy
@@ -676,6 +689,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-012
+  tier: supporting
   file: photos/zaf-photo-012.jpg
   type: photo
   shoot: factory-italy
@@ -698,6 +712,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-013
+  tier: supporting
   file: photos/zaf-photo-013.jpg
   type: photo
   shoot: factory-italy
@@ -720,6 +735,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-014
+  tier: supporting
   file: photos/zaf-photo-014.jpg
   type: photo
   shoot: factory-italy
@@ -742,6 +758,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-015
+  tier: supporting
   file: photos/zaf-photo-015.jpg
   type: photo
   shoot: factory-italy
@@ -764,6 +781,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-016
+  tier: supporting
   file: photos/zaf-photo-016.jpg
   type: photo
   shoot: factory-italy
@@ -786,6 +804,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-017
+  tier: supporting
   file: photos/zaf-photo-017.jpg
   type: photo
   shoot: factory-italy
@@ -808,6 +827,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-018
+  tier: supporting
   file: photos/zaf-photo-018.jpg
   type: photo
   shoot: factory-italy
@@ -830,6 +850,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-019
+  tier: supporting
   file: photos/zaf-photo-019.jpg
   type: photo
   shoot: factory-italy
@@ -852,6 +873,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-020
+  tier: supporting
   file: photos/zaf-photo-020.jpg
   type: photo
   shoot: factory-italy
@@ -874,6 +896,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-021
+  tier: supporting
   file: photos/zaf-photo-021.jpg
   type: photo
   shoot: factory-italy
@@ -896,6 +919,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-022
+  tier: supporting
   file: photos/zaf-photo-022.jpg
   type: photo
   shoot: factory-italy
@@ -918,6 +942,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-023
+  tier: check-before-use
   file: photos/zaf-photo-023.jpg
   type: photo
   shoot: denim-iphone
@@ -942,6 +967,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-024
+  tier: check-before-use
   file: photos/zaf-photo-024.jpg
   type: photo
   shoot: denim-iphone
@@ -966,6 +992,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-025
+  tier: check-before-use
   file: photos/zaf-photo-025.jpg
   type: photo
   shoot: denim-iphone
@@ -990,6 +1017,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-026
+  tier: check-before-use
   file: photos/zaf-photo-026.jpg
   type: photo
   shoot: denim-iphone
@@ -1013,6 +1041,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-027
+  tier: check-before-use
   file: photos/zaf-photo-027.jpg
   type: photo
   shoot: denim-iphone
@@ -1036,6 +1065,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-028
+  tier: check-before-use
   file: photos/zaf-photo-028.jpg
   type: photo
   shoot: denim-iphone
@@ -1060,6 +1090,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-029
+  tier: check-before-use
   file: photos/zaf-photo-029.jpg
   type: photo
   shoot: denim-iphone
@@ -1084,6 +1115,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-030
+  tier: check-before-use
   file: photos/zaf-photo-030.jpg
   type: photo
   shoot: denim-iphone
@@ -1107,6 +1139,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-031
+  tier: check-before-use
   file: photos/zaf-photo-031.jpg
   type: photo
   shoot: denim-iphone
@@ -1130,6 +1163,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-032
+  tier: check-before-use
   file: photos/zaf-photo-032.jpg
   type: photo
   shoot: denim-iphone
@@ -1154,6 +1188,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-033
+  tier: check-before-use
   file: photos/zaf-photo-033.jpg
   type: photo
   shoot: denim-iphone
@@ -1178,6 +1213,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-034
+  tier: check-before-use
   file: photos/zaf-photo-034.jpg
   type: photo
   shoot: denim-iphone
@@ -1202,6 +1238,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-035
+  tier: check-before-use
   file: photos/zaf-photo-035.jpg
   type: photo
   shoot: denim-iphone
@@ -1226,6 +1263,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-036
+  tier: check-before-use
   file: photos/zaf-photo-036.jpg
   type: photo
   shoot: denim-iphone
@@ -1250,6 +1288,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-037
+  tier: check-before-use
   file: photos/zaf-photo-037.jpg
   type: photo
   shoot: denim-iphone
@@ -1274,6 +1313,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-038
+  tier: check-before-use
   file: photos/zaf-photo-038.jpg
   type: photo
   shoot: denim-iphone
@@ -1298,6 +1338,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-039
+  tier: check-before-use
   file: photos/zaf-photo-039.jpg
   type: photo
   shoot: denim-iphone
@@ -1322,6 +1363,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-040
+  tier: check-before-use
   file: photos/zaf-photo-040.jpg
   type: photo
   shoot: denim-iphone
@@ -1346,6 +1388,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-041
+  tier: check-before-use
   file: photos/zaf-photo-041.jpg
   type: photo
   shoot: denim-iphone
@@ -1370,6 +1413,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-042
+  tier: check-before-use
   file: photos/zaf-photo-042.jpg
   type: photo
   shoot: denim-iphone
@@ -1393,6 +1437,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-043
+  tier: check-before-use
   file: photos/zaf-photo-043.jpg
   type: photo
   shoot: denim-iphone
@@ -1417,6 +1462,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-044
+  tier: check-before-use
   file: photos/zaf-photo-044.jpg
   type: photo
   shoot: denim-iphone
@@ -1441,6 +1487,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-045
+  tier: check-before-use
   file: photos/zaf-photo-045.jpg
   type: photo
   shoot: denim-iphone
@@ -1465,6 +1512,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-046
+  tier: check-before-use
   file: photos/zaf-photo-046.jpg
   type: photo
   shoot: denim-iphone
@@ -1489,6 +1537,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-047
+  tier: check-before-use
   file: photos/zaf-photo-047.jpg
   type: photo
   shoot: denim-iphone
@@ -1513,6 +1562,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-048
+  tier: check-before-use
   file: photos/zaf-photo-048.jpg
   type: photo
   shoot: denim-iphone
@@ -1537,6 +1587,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-049
+  tier: check-before-use
   file: photos/zaf-photo-049.jpg
   type: photo
   shoot: denim-iphone
@@ -1560,6 +1611,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-050
+  tier: check-before-use
   file: photos/zaf-photo-050.jpg
   type: photo
   shoot: denim-iphone
@@ -1582,6 +1634,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-051
+  tier: check-before-use
   file: photos/zaf-photo-051.jpg
   type: photo
   shoot: denim-iphone
@@ -1605,6 +1658,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-052
+  tier: check-before-use
   file: photos/zaf-photo-052.jpg
   type: photo
   shoot: denim-iphone
@@ -1629,6 +1683,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-053
+  tier: check-before-use
   file: photos/zaf-photo-053.jpg
   type: photo
   shoot: denim-iphone
@@ -1653,6 +1708,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-054
+  tier: check-before-use
   file: photos/zaf-photo-054.jpg
   type: photo
   shoot: denim-iphone
@@ -1676,6 +1732,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-055
+  tier: check-before-use
   file: photos/zaf-photo-055.jpg
   type: photo
   shoot: denim-iphone
@@ -1699,6 +1756,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-056
+  tier: check-before-use
   file: photos/zaf-photo-056.jpg
   type: photo
   shoot: denim-iphone
@@ -1723,6 +1781,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-057
+  tier: check-before-use
   file: photos/zaf-photo-057.jpg
   type: photo
   shoot: denim-iphone
@@ -1747,6 +1806,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-058
+  tier: check-before-use
   file: photos/zaf-photo-058.jpg
   type: photo
   shoot: denim-iphone
@@ -1771,6 +1831,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-059
+  tier: check-before-use
   file: photos/zaf-photo-059.jpg
   type: photo
   shoot: denim-iphone
@@ -1795,6 +1856,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-060
+  tier: check-before-use
   file: photos/zaf-photo-060.jpg
   type: photo
   shoot: denim-iphone
@@ -1819,6 +1881,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-061
+  tier: check-before-use
   file: photos/zaf-photo-061.jpg
   type: photo
   shoot: denim-iphone
@@ -1843,6 +1906,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-062
+  tier: check-before-use
   file: photos/zaf-photo-062.jpg
   type: photo
   shoot: denim-iphone
@@ -1866,6 +1930,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-063
+  tier: check-before-use
   file: photos/zaf-photo-063.jpg
   type: photo
   shoot: denim-iphone
@@ -1889,6 +1954,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-064
+  tier: check-before-use
   file: photos/zaf-photo-064.jpg
   type: photo
   shoot: denim-iphone
@@ -1912,6 +1978,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-065
+  tier: check-before-use
   file: photos/zaf-photo-065.jpg
   type: photo
   shoot: denim-iphone
@@ -1936,6 +2003,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-066
+  tier: check-before-use
   file: photos/zaf-photo-066.jpg
   type: photo
   shoot: denim-iphone
@@ -1959,6 +2027,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-067
+  tier: check-before-use
   file: photos/zaf-photo-067.jpg
   type: photo
   shoot: denim-iphone
@@ -1983,6 +2052,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-068
+  tier: check-before-use
   file: photos/zaf-photo-068.jpg
   type: photo
   shoot: denim-iphone
@@ -2007,6 +2077,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-069
+  tier: check-before-use
   file: photos/zaf-photo-069.jpg
   type: photo
   shoot: denim-iphone
@@ -2030,6 +2101,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-070
+  tier: check-before-use
   file: photos/zaf-photo-070.jpg
   type: photo
   shoot: denim-iphone
@@ -2053,6 +2125,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-071
+  tier: check-before-use
   file: photos/zaf-photo-071.jpg
   type: photo
   shoot: denim-iphone
@@ -2077,6 +2150,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-072
+  tier: check-before-use
   file: photos/zaf-photo-072.jpg
   type: photo
   shoot: denim-iphone
@@ -2101,6 +2175,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-073
+  tier: check-before-use
   file: photos/zaf-photo-073.jpg
   type: photo
   shoot: denim-iphone
@@ -2125,6 +2200,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-074
+  tier: check-before-use
   file: photos/zaf-photo-074.jpg
   type: photo
   shoot: denim-iphone
@@ -2149,6 +2225,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-075
+  tier: check-before-use
   file: photos/zaf-photo-075.jpg
   type: photo
   shoot: denim-iphone
@@ -2173,6 +2250,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-076
+  tier: check-before-use
   file: photos/zaf-photo-076.jpg
   type: photo
   shoot: denim-iphone
@@ -2197,6 +2275,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-077
+  tier: check-before-use
   file: photos/zaf-photo-077.jpg
   type: photo
   shoot: denim-iphone
@@ -2220,6 +2299,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-078
+  tier: check-before-use
   file: photos/zaf-photo-078.jpg
   type: photo
   shoot: denim-iphone
@@ -2244,6 +2324,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-079
+  tier: check-before-use
   file: photos/zaf-photo-079.jpg
   type: photo
   shoot: denim-iphone
@@ -2268,6 +2349,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-080
+  tier: check-before-use
   file: photos/zaf-photo-080.jpg
   type: photo
   shoot: denim-iphone
@@ -2292,6 +2374,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-081
+  tier: check-before-use
   file: photos/zaf-photo-081.jpg
   type: photo
   shoot: denim-iphone
@@ -2315,6 +2398,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-082
+  tier: check-before-use
   file: photos/zaf-photo-082.jpg
   type: photo
   shoot: denim-iphone
@@ -2339,6 +2423,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-083
+  tier: check-before-use
   file: photos/zaf-photo-083.jpg
   type: photo
   shoot: denim-iphone
@@ -2363,6 +2448,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-084
+  tier: check-before-use
   file: photos/zaf-photo-084.jpg
   type: photo
   shoot: denim-iphone
@@ -2387,6 +2473,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-085
+  tier: check-before-use
   file: photos/zaf-photo-085.jpg
   type: photo
   shoot: denim-iphone
@@ -2410,6 +2497,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-086
+  tier: check-before-use
   file: photos/zaf-photo-086.jpg
   type: photo
   shoot: denim-iphone
@@ -2434,6 +2522,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-087
+  tier: check-before-use
   file: photos/zaf-photo-087.jpg
   type: photo
   shoot: denim-iphone
@@ -2458,6 +2547,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-088
+  tier: check-before-use
   file: photos/zaf-photo-088.jpg
   type: photo
   shoot: denim-iphone
@@ -2482,6 +2572,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-089
+  tier: check-before-use
   file: photos/zaf-photo-089.jpg
   type: photo
   shoot: denim-iphone
@@ -2505,6 +2596,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-091
+  tier: ready-to-use
   file: photos/zaf-photo-091.jpg
   type: photo
   shoot: beach-iphone
@@ -2528,6 +2620,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-092
+  tier: ready-to-use
   file: photos/zaf-photo-092.jpg
   type: photo
   shoot: beach-iphone
@@ -2551,6 +2644,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-093
+  tier: ready-to-use
   file: photos/zaf-photo-093.jpg
   type: photo
   shoot: beach-iphone
@@ -2574,6 +2668,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-094
+  tier: ready-to-use
   file: photos/zaf-photo-094.jpg
   type: photo
   shoot: beach-iphone
@@ -2597,6 +2692,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-095
+  tier: ready-to-use
   file: photos/zaf-photo-095.jpg
   type: photo
   shoot: beach-iphone
@@ -2620,6 +2716,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-096
+  tier: ready-to-use
   file: photos/zaf-photo-096.jpg
   type: photo
   shoot: beach-iphone
@@ -2643,6 +2740,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-097
+  tier: ready-to-use
   file: photos/zaf-photo-097.jpg
   type: photo
   shoot: beach-iphone
@@ -2666,6 +2764,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-098
+  tier: ready-to-use
   file: photos/zaf-photo-098.jpg
   type: photo
   shoot: beach-iphone
@@ -2689,6 +2788,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-001
+  tier: check-before-use
   file: video/zaf-video-001.mp4
   type: video
   shoot: denim-iphone
@@ -2713,6 +2813,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-002
+  tier: check-before-use
   file: video/zaf-video-002.mp4
   type: video
   shoot: denim-iphone
@@ -2737,6 +2838,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-003
+  tier: check-before-use
   file: video/zaf-video-003.mp4
   type: video
   shoot: denim-iphone
@@ -2761,6 +2863,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-004
+  tier: check-before-use
   file: video/zaf-video-004.mp4
   type: video
   shoot: denim-iphone
@@ -2785,6 +2888,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-005
+  tier: ready-to-use
   file: video/zaf-video-005.mp4
   type: video
   shoot: beach-iphone
@@ -2809,6 +2913,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-006
+  tier: ready-to-use
   file: video/zaf-video-006.mp4
   type: video
   shoot: beach-iphone
@@ -2833,6 +2938,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-007
+  tier: ready-to-use
   file: video/zaf-video-007.mp4
   type: video
   shoot: beach-iphone
@@ -2859,6 +2965,7 @@ assets:
   times_used: 1
   last_used: "2026-11-24"
 - id: zaf-video-008
+  tier: supporting
   file: video/zaf-video-008.mp4
   type: video
   shoot: factory-italy
@@ -2882,6 +2989,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-009
+  tier: supporting
   file: video/zaf-video-009.mp4
   type: video
   shoot: factory-italy
@@ -2905,6 +3013,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-010
+  tier: supporting
   file: video/zaf-video-010.mp4
   type: video
   shoot: factory-italy
@@ -2928,6 +3037,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-011
+  tier: supporting
   file: video/zaf-video-011.mp4
   type: video
   shoot: factory-italy
@@ -2951,6 +3061,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-012
+  tier: supporting
   file: video/zaf-video-012.mp4
   type: video
   shoot: factory-italy
@@ -2974,6 +3085,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-013
+  tier: supporting
   file: video/zaf-video-013.mp4
   type: video
   shoot: factory-italy
@@ -2997,6 +3109,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-014
+  tier: supporting
   file: video/zaf-video-014.mp4
   type: video
   shoot: factory-italy
@@ -3020,6 +3133,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-015
+  tier: supporting
   file: video/zaf-video-015.mp4
   type: video
   shoot: factory-italy
@@ -3043,6 +3157,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-016
+  tier: supporting
   file: video/zaf-video-016.mp4
   type: video
   shoot: factory-italy
@@ -3066,6 +3181,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-017
+  tier: supporting
   file: video/zaf-video-017.mp4
   type: video
   shoot: factory-italy
@@ -3089,6 +3205,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-018
+  tier: supporting
   file: video/zaf-video-018.mp4
   type: video
   shoot: factory-italy
@@ -3112,6 +3229,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-019
+  tier: supporting
   file: video/zaf-video-019.mp4
   type: video
   shoot: factory-italy
@@ -3135,6 +3253,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-020
+  tier: supporting
   file: video/zaf-video-020.mp4
   type: video
   shoot: factory-italy
@@ -3158,6 +3277,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-021
+  tier: supporting
   file: video/zaf-video-021.mp4
   type: video
   shoot: factory-italy
@@ -3181,6 +3301,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-022
+  tier: supporting
   file: video/zaf-video-022.mp4
   type: video
   shoot: factory-italy
@@ -3204,6 +3325,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-023
+  tier: supporting
   file: video/zaf-video-023.mp4
   type: video
   shoot: factory-italy
@@ -3227,6 +3349,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-024
+  tier: supporting
   file: video/zaf-video-024.mp4
   type: video
   shoot: factory-italy
@@ -3250,6 +3373,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-025
+  tier: supporting
   file: video/zaf-video-025.mp4
   type: video
   shoot: factory-italy
@@ -3273,6 +3397,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-026
+  tier: supporting
   file: video/zaf-video-026.mp4
   type: video
   shoot: factory-italy
@@ -3296,6 +3421,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-027
+  tier: supporting
   file: video/zaf-video-027.mp4
   type: video
   shoot: factory-italy
@@ -3319,6 +3445,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-028
+  tier: supporting
   file: video/zaf-video-028.mp4
   type: video
   shoot: factory-italy
@@ -3342,6 +3469,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-029
+  tier: supporting
   file: video/zaf-video-029.mp4
   type: video
   shoot: factory-italy
@@ -3365,6 +3493,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-030
+  tier: check-before-use
   file: video/zaf-video-030.mp4
   type: video
   shoot: pool-iphone
@@ -3389,6 +3518,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-031
+  tier: check-before-use
   file: video/zaf-video-031.mp4
   type: video
   shoot: pool-iphone
@@ -3413,6 +3543,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-032
+  tier: check-before-use
   file: video/zaf-video-032.mp4
   type: video
   shoot: pool-iphone
@@ -3437,6 +3568,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-033
+  tier: ready-to-use
   file: video/zaf-video-033.mp4
   type: video
   shoot: hands-iphone
@@ -3461,6 +3593,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-034
+  tier: ready-to-use
   file: video/zaf-video-034.mp4
   type: video
   shoot: hands-iphone
@@ -3485,6 +3618,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-035
+  tier: supporting
   file: video/zaf-video-035.mp4
   type: video
   shoot: beach-iphone
@@ -3508,6 +3642,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-036
+  tier: supporting
   file: video/zaf-video-036.mp4
   type: video
   shoot: factory-italy
@@ -3531,6 +3666,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-037
+  tier: supporting
   file: video/zaf-video-037.mp4
   type: video
   shoot: factory-italy
@@ -3554,6 +3690,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-038
+  tier: supporting
   file: video/zaf-video-038.mp4
   type: video
   shoot: factory-italy
@@ -3577,6 +3714,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-039
+  tier: supporting
   file: video/zaf-video-039.mp4
   type: video
   shoot: factory-italy
@@ -3600,6 +3738,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-040
+  tier: supporting
   file: video/zaf-video-040.mp4
   type: video
   shoot: factory-italy
@@ -3623,6 +3762,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-001
+  tier: reference-only
   file: instagram/zaf-ig-001.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3639,6 +3779,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-002
+  tier: ready-to-use
   file: instagram/zaf-ig-002.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3655,6 +3796,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-003
+  tier: ready-to-use
   file: instagram/zaf-ig-003.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3671,6 +3813,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-004
+  tier: ready-to-use
   file: instagram/zaf-ig-004.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3688,6 +3831,7 @@ assets:
   times_used: 1
   last_used: "2026-11-24"
 - id: zaf-ig-005
+  tier: reference-only
   file: instagram/zaf-ig-005.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3704,6 +3848,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-006
+  tier: do-not-use
   file: instagram/zaf-ig-006.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3720,6 +3865,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-007
+  tier: ready-to-use
   file: instagram/zaf-ig-007.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3736,6 +3882,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-008
+  tier: ready-to-use
   file: instagram/zaf-ig-008.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3752,6 +3899,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-009
+  tier: ready-to-use
   file: instagram/zaf-ig-009.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3768,6 +3916,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-010
+  tier: ready-to-use
   file: instagram/zaf-ig-010.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3784,6 +3933,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-011
+  tier: ready-to-use
   file: instagram/zaf-ig-011.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3800,6 +3950,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-012
+  tier: do-not-use
   file: instagram/zaf-ig-012.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3816,6 +3967,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-013
+  tier: ready-to-use
   file: instagram/zaf-ig-013.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3832,6 +3984,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-014
+  tier: ready-to-use
   file: instagram/zaf-ig-014.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3848,6 +4001,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-015
+  tier: do-not-use
   file: instagram/zaf-ig-015.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3864,6 +4018,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-016
+  tier: ready-to-use
   file: instagram/zaf-ig-016.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3880,6 +4035,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-017
+  tier: ready-to-use
   file: instagram/zaf-ig-017.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3896,6 +4052,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-018
+  tier: do-not-use
   file: instagram/zaf-ig-018.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3912,6 +4069,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-019
+  tier: do-not-use
   file: instagram/zaf-ig-019.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3928,6 +4086,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-020
+  tier: check-before-use
   file: instagram/zaf-ig-020.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3944,6 +4103,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-021
+  tier: reference-only
   file: instagram/zaf-ig-021.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3960,6 +4120,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-022
+  tier: reference-only
   file: instagram/zaf-ig-022.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3976,6 +4137,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-023
+  tier: reference-only
   file: instagram/zaf-ig-023.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -3992,6 +4154,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-024
+  tier: reference-only
   file: instagram/zaf-ig-024.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4008,6 +4171,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-025
+  tier: reference-only
   file: instagram/zaf-ig-025.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4024,6 +4188,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-026
+  tier: check-before-use
   file: instagram/zaf-ig-026.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4040,6 +4205,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-027
+  tier: ready-to-use
   file: instagram/zaf-ig-027.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4056,6 +4222,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-028
+  tier: ready-to-use
   file: instagram/zaf-ig-028.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4072,6 +4239,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-029
+  tier: ready-to-use
   file: instagram/zaf-ig-029.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4088,6 +4256,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-030
+  tier: ready-to-use
   file: instagram/zaf-ig-030.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4104,6 +4273,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-031
+  tier: ready-to-use
   file: instagram/zaf-ig-031.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4120,6 +4290,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-032
+  tier: ready-to-use
   file: instagram/zaf-ig-032.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4136,6 +4307,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-033
+  tier: ready-to-use
   file: instagram/zaf-ig-033.mp4
   type: instagram-video
   shoot: instagram-archive
@@ -4153,6 +4325,7 @@ assets:
   times_used: 1
   last_used: "2026-11-24"
 - id: zaf-ig-034
+  tier: ready-to-use
   file: instagram/zaf-ig-034.mp4
   type: instagram-video
   shoot: instagram-archive
@@ -4169,6 +4342,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-035
+  tier: ready-to-use
   file: instagram/zaf-ig-035.mp4
   type: instagram-video
   shoot: instagram-archive
@@ -4185,6 +4359,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-036
+  tier: ready-to-use
   file: instagram/zaf-ig-036.mp4
   type: instagram-video
   shoot: instagram-archive
@@ -4201,6 +4376,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-037
+  tier: ready-to-use
   file: instagram/zaf-ig-037.mp4
   type: instagram-video
   shoot: instagram-archive
@@ -4217,6 +4393,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-038
+  tier: ready-to-use
   file: instagram/zaf-ig-038.mp4
   type: instagram-video
   shoot: instagram-archive
@@ -4233,6 +4410,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-039
+  tier: do-not-use
   file: instagram/zaf-ig-039.mp4
   type: instagram-video
   shoot: instagram-archive
@@ -4265,6 +4443,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-041
+  tier: ready-to-use
   file: video/zaf-video-041.mp4
   type: video
   shoot: stock
@@ -4289,6 +4468,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-042
+  tier: ready-to-use
   file: video/zaf-video-042.mp4
   type: video
   shoot: stock
@@ -4314,6 +4494,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-043
+  tier: ready-to-use
   file: video/zaf-video-043.mp4
   type: video
   shoot: stock
@@ -4340,6 +4521,7 @@ assets:
   times_used: 1
   last_used: "2026-11-24"
 - id: zaf-video-044
+  tier: ready-to-use
   file: video/zaf-video-044.mov
   type: video
   shoot: stock
@@ -4364,6 +4546,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-045
+  tier: ready-to-use
   file: video/zaf-video-045.mp4
   master: video/masters/zaf-video-045-4k.mp4
   type: video
@@ -4384,6 +4567,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-046
+  tier: ready-to-use
   file: video/zaf-video-046.mp4
   type: video
   shoot: stock
@@ -4402,6 +4586,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-099
+  tier: ready-to-use
   file: photos/zaf-photo-099.jpg
   type: photo
   shoot: stock
@@ -4419,6 +4604,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-100
+  tier: ready-to-use
   file: photos/zaf-photo-100.jpg
   type: photo
   shoot: stock
@@ -4436,6 +4622,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-040
+  tier: hero
   file: instagram/zaf-ig-040.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4451,6 +4638,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-041
+  tier: check-before-use
   file: instagram/zaf-ig-041.jpg
   type: instagram-photo
   shoot: instagram-archive
@@ -4466,6 +4654,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-ig-042
+  tier: ready-to-use
   file: instagram/zaf-ig-042.mp4
   type: instagram-video
   shoot: instagram-archive
@@ -4482,6 +4671,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-101
+  tier: hero
   file: photos/zaf-photo-101.jpg
   type: photo
   shoot: studio
@@ -4499,6 +4689,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-102
+  tier: hero
   file: photos/zaf-photo-102.jpg
   type: photo
   shoot: studio
@@ -4516,6 +4707,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-103
+  tier: ready-to-use
   file: photos/zaf-photo-103.jpg
   type: photo
   shoot: studio
@@ -4533,6 +4725,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-104
+  tier: hero
   file: photos/zaf-photo-104.jpg
   type: photo
   shoot: studio
@@ -4550,6 +4743,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-105
+  tier: hero
   file: photos/zaf-photo-105.jpg
   type: photo
   shoot: studio
@@ -4567,6 +4761,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-106
+  tier: hero
   file: photos/zaf-photo-106.jpg
   type: photo
   shoot: studio
@@ -4584,6 +4779,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-107
+  tier: hero
   file: photos/zaf-photo-107.jpg
   type: photo
   shoot: studio
@@ -4601,6 +4797,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-108
+  tier: hero
   file: photos/zaf-photo-108.jpg
   type: photo
   shoot: studio
@@ -4619,6 +4816,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-109
+  tier: ready-to-use
   file: photos/zaf-photo-109.jpg
   type: photo
   shoot: studio
@@ -4636,6 +4834,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-110
+  tier: ready-to-use
   file: photos/zaf-photo-110.jpg
   type: photo
   shoot: studio
@@ -4653,6 +4852,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-111
+  tier: ready-to-use
   file: photos/zaf-photo-111.jpg
   type: photo
   shoot: studio
@@ -4670,6 +4870,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-112
+  tier: ready-to-use
   file: photos/zaf-photo-112.jpg
   type: photo
   shoot: studio
@@ -4687,6 +4888,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-113
+  tier: ready-to-use
   file: photos/zaf-photo-113.jpg
   type: photo
   shoot: studio
@@ -4704,6 +4906,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-114
+  tier: hero
   file: photos/zaf-photo-114.jpg
   type: photo
   shoot: studio
@@ -4722,6 +4925,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-115
+  tier: supporting
   file: photos/zaf-photo-115.jpg
   type: photo
   shoot: studio
@@ -4739,6 +4943,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-116
+  tier: supporting
   file: photos/zaf-photo-116.jpg
   type: photo
   shoot: studio
@@ -4756,6 +4961,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-117
+  tier: supporting
   file: photos/zaf-photo-117.jpg
   type: photo
   shoot: studio
@@ -4774,6 +4980,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-118
+  tier: supporting
   file: photos/zaf-photo-118.jpg
   type: photo
   shoot: studio
@@ -4791,6 +4998,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-119
+  tier: hero
   file: photos/zaf-photo-119.jpg
   type: photo
   shoot: studio
@@ -4808,6 +5016,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-120
+  tier: hero
   file: photos/zaf-photo-120.jpg
   type: photo
   shoot: studio
@@ -4825,6 +5034,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-121
+  tier: hero
   file: photos/zaf-photo-121.jpg
   type: photo
   shoot: studio
@@ -4842,6 +5052,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-122
+  tier: hero
   file: photos/zaf-photo-122.jpg
   type: photo
   shoot: studio
@@ -4860,6 +5071,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-123
+  tier: hero
   file: photos/zaf-photo-123.jpg
   type: photo
   shoot: studio
@@ -4877,6 +5089,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-124
+  tier: check-before-use
   file: photos/zaf-photo-124.jpg
   type: photo
   shoot: studio
@@ -4894,6 +5107,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-125
+  tier: check-before-use
   file: photos/zaf-photo-125.jpg
   type: photo
   shoot: studio
@@ -4911,6 +5125,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-126
+  tier: hero
   file: photos/zaf-photo-126.jpg
   type: photo
   shoot: studio
@@ -4928,6 +5143,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-127
+  tier: hero
   file: photos/zaf-photo-127.jpg
   type: photo
   shoot: studio
@@ -4945,6 +5161,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-128
+  tier: hero
   file: photos/zaf-photo-128.jpg
   type: photo
   shoot: studio
@@ -4962,6 +5179,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-129
+  tier: reference-only
   file: photos/zaf-photo-129.jpg
   type: photo
   shoot: studio
@@ -4979,6 +5197,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-130
+  tier: reference-only
   file: photos/zaf-photo-130.jpg
   type: photo
   shoot: studio
@@ -4996,6 +5215,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-131
+  tier: reference-only
   file: photos/zaf-photo-131.jpg
   type: photo
   shoot: studio
@@ -5013,6 +5233,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-132
+  tier: reference-only
   file: photos/zaf-photo-132.jpg
   type: photo
   shoot: studio
@@ -5030,6 +5251,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-133
+  tier: ready-to-use
   file: photos/zaf-photo-133.jpg
   type: photo
   shoot: studio
@@ -5047,6 +5269,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-134
+  tier: ready-to-use
   file: photos/zaf-photo-134.jpg
   type: photo
   shoot: studio
@@ -5064,6 +5287,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-135
+  tier: ready-to-use
   file: photos/zaf-photo-135.jpg
   type: photo
   shoot: studio
@@ -5082,6 +5306,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-136
+  tier: ready-to-use
   file: photos/zaf-photo-136.jpg
   type: photo
   shoot: studio
@@ -5099,6 +5324,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-137
+  tier: ready-to-use
   file: photos/zaf-photo-137.jpg
   type: photo
   shoot: studio
@@ -5116,6 +5342,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-138
+  tier: ready-to-use
   file: photos/zaf-photo-138.jpg
   type: photo
   shoot: studio
@@ -5133,6 +5360,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-139
+  tier: check-before-use
   file: photos/zaf-photo-139.jpg
   type: photo
   shoot: studio
@@ -5150,6 +5378,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-140
+  tier: ready-to-use
   file: photos/zaf-photo-140.jpg
   type: photo
   shoot: studio
@@ -5167,6 +5396,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-141
+  tier: hero
   file: photos/zaf-photo-141.jpg
   type: photo
   shoot: studio
@@ -5184,6 +5414,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-142
+  tier: reference-only
   file: photos/zaf-photo-142.jpg
   type: photo
   shoot: studio
@@ -5201,6 +5432,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-143
+  tier: hero
   file: photos/zaf-photo-143.jpg
   type: photo
   shoot: studio
@@ -5218,6 +5450,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-144
+  tier: hero
   file: photos/zaf-photo-144.jpg
   type: photo
   shoot: studio
@@ -5235,6 +5468,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-145
+  tier: hero
   file: photos/zaf-photo-145.jpg
   type: photo
   shoot: studio
@@ -5253,6 +5487,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-146
+  tier: hero
   file: photos/zaf-photo-146.jpg
   type: photo
   shoot: studio
@@ -5270,6 +5505,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-147
+  tier: check-before-use
   file: photos/zaf-photo-147.jpg
   type: photo
   shoot: studio
@@ -5287,6 +5523,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-148
+  tier: hero
   file: photos/zaf-photo-148.jpg
   type: photo
   shoot: studio
@@ -5304,6 +5541,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-149
+  tier: hero
   file: photos/zaf-photo-149.jpg
   type: photo
   shoot: studio
@@ -5321,6 +5559,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-150
+  tier: hero
   file: photos/zaf-photo-150.jpg
   type: photo
   shoot: studio
@@ -5339,6 +5578,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-151
+  tier: hero
   file: photos/zaf-photo-151.jpg
   type: photo
   shoot: studio
@@ -5356,6 +5596,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-152
+  tier: hero
   file: photos/zaf-photo-152.jpg
   type: photo
   shoot: studio
@@ -5373,6 +5614,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-153
+  tier: hero
   file: photos/zaf-photo-153.jpg
   type: photo
   shoot: studio
@@ -5390,6 +5632,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-154
+  tier: check-before-use
   file: photos/zaf-photo-154.jpg
   type: photo
   shoot: studio
@@ -5407,6 +5650,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-155
+  tier: check-before-use
   file: photos/zaf-photo-155.jpg
   type: photo
   shoot: studio
@@ -5424,6 +5668,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-156
+  tier: ready-to-use
   file: photos/zaf-photo-156.jpg
   type: photo
   shoot: studio
@@ -5441,6 +5686,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-157
+  tier: supporting
   file: photos/zaf-photo-157.jpg
   type: photo
   shoot: studio
@@ -5458,6 +5704,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-158
+  tier: supporting
   file: photos/zaf-photo-158.jpg
   type: photo
   shoot: studio
@@ -5475,6 +5722,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-159
+  tier: ready-to-use
   file: photos/zaf-photo-159.jpg
   type: photo
   shoot: studio
@@ -5492,6 +5740,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-160
+  tier: ready-to-use
   file: photos/zaf-photo-160.jpg
   type: photo
   shoot: studio
@@ -5509,6 +5758,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-161
+  tier: ready-to-use
   file: photos/zaf-photo-161.jpg
   type: photo
   shoot: studio
@@ -5526,6 +5776,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-162
+  tier: ready-to-use
   file: photos/zaf-photo-162.jpg
   type: photo
   shoot: studio
@@ -5543,6 +5794,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-163
+  tier: ready-to-use
   file: photos/zaf-photo-163.jpg
   type: photo
   shoot: studio
@@ -5560,6 +5812,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-photo-164
+  tier: ready-to-use
   file: photos/zaf-photo-164.jpg
   type: photo
   shoot: studio
@@ -5577,6 +5830,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-047
+  tier: hero
   file: video/zaf-video-047.mp4
   type: video
   shoot: studio
@@ -5596,6 +5850,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-048
+  tier: hero
   file: video/zaf-video-048.mp4
   type: video
   shoot: studio
@@ -5615,6 +5870,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-049
+  tier: hero
   file: video/zaf-video-049.mp4
   type: video
   shoot: studio
@@ -5634,6 +5890,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-050
+  tier: hero
   file: video/zaf-video-050.mp4
   type: video
   shoot: studio
@@ -5653,6 +5910,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-051
+  tier: reference-only
   file: video/zaf-video-051.mp4
   type: video
   shoot: tennis-reels
@@ -5672,6 +5930,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-052
+  tier: ready-to-use
   file: video/zaf-video-052.mp4
   type: video
   shoot: tennis-reels
@@ -5691,6 +5950,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-053
+  tier: ready-to-use
   file: video/zaf-video-053.mp4
   type: video
   shoot: tennis-reels
@@ -5710,6 +5970,7 @@ assets:
   times_used: 0
   last_used: null
 - id: zaf-video-054
+  tier: reference-only
   file: video/zaf-video-054.mp4
   type: video
   shoot: tennis-reels

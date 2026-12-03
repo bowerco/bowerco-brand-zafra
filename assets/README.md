@@ -51,6 +51,21 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 - **Stemmed barware** in ig 039: implies alcohol, out.
 - What's missing per format, and the shoot to fix it: `shoots/gaps.md` and `shoots/next-brief.md`.
 
+## Where the files live (ZAFRA Drive)
+
+Full-res files sit in Emi's ZAFRA folder in Google Drive: https://drive.google.com/drive/folders/1mUt6mnAjrjzQuLp2TKACktoihsTqOJCF
+
+| Tier (`tier` in the index) | Drive folder | Meaning |
+|---|---|---|
+| hero | 01 Hero | Best of the library: feed, website, ads, decks |
+| ready-to-use | 02 Ready to use | Clean, no restrictions beyond the usage rule |
+| supporting | 03 Supporting | Factory, behind the scenes, b-roll, wide set-ups |
+| check-before-use | 04 Check before use | Designer bags, midriff, ungraded, unconfirmed items, third-party brands |
+| reference-only | 05 Reference only | Outtakes, past campaigns and giveaways |
+| do-not-use | 06 Do not use | Health claims, modesty, barware |
+
+Each tier has Photos and Video subfolders; files are named by asset id. The ZAFRA triage sheet (top of the folder) lists every asset. The repo is the master: change a tier here first, then move the file in Drive and update the sheet.
+
 ## Originals
 
 Full-res originals stay with Emi and in the Zafra Drive folder (raw CR3, TIF, 4K MOV). Each index entry's `original` links to the Drive file when it's there; `original_tif` links the TIF master where one exists (photo 002 to 005, 108, 114, 117, 122, 135, 145, 150; 101 to 103 come from TIFs). The Jan 2026 studio delivery (Zafra0095 to 0156, TIFs, Canon clips) sits in Drive under Zafra Brand assets, uploaded more than once: the index links one copy of each file.
