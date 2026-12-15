@@ -4261,7 +4261,7 @@ assets:
   type: instagram-photo
   shoot: instagram-archive
   description: 'Carousel slide 2: bottle on deep red, "Saffron, served neatly" with brand copy.'
-  usage_rule: 'Reuse OK: on-voice series.'
+  usage_rule: 'Reuse OK: on-voice series. Past post with copy baked in below y 950: crop above it. Best real bottle-on-dark shot (used as the Now in Oman cover, 2026-12-14). 1080 px export: ask Zafra for the original for tight crops.'
   tags:
   - instagram
   - past-post
@@ -4269,9 +4269,10 @@ assets:
   original: Downloaded from @drinkzafra (Drive folder)
   product: zafra-saffron
   pillar: saffron-explained
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"
 - id: zaf-ig-031
   tier: ready-to-use
   file: instagram/zaf-ig-031.jpg
@@ -5159,10 +5160,9 @@ assets:
   tags: [studio, hero, product, carton, four-pack, stack, cream]
   product: zafra-saffron
   pillar: where-to-find-us
-  used_in:
-  - content/drafts/carousel-now-in-oman.md
-  times_used: 1
-  last_used: "2026-12-14"
+  used_in: []
+  times_used: 0
+  last_used: null
 - id: zaf-photo-128
   tier: hero
   file: photos/zaf-photo-128.jpg

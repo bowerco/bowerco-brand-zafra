@@ -138,27 +138,38 @@ def mixed_len(d, text, font):
     return sum(d.textlength(ch, font=fb if ch in TRIAL_MISSING else font) for ch in text)   # on-screen text is always cream or white (Emi, 2026-11-20)
 
 
-def text_png(t, size, tmp):
+def text_png(t, size, tmp, name='text.png'):
+    """One text block. Options: lines, weight, size, y (centre of the block), align, color,
+    tracking (letter spacing as a share of the size, e.g. 0.2 for wide caps), margin (share of width)."""
     if t.get('color', '#FFF9DA').upper() not in TEXT_COLOURS:
         sys.exit('On-screen text is always cream (#FFF9DA) or white (#FFFFFF).')
     font = euclid(t.get('weight', 'Medium'), t.get('size', 64))
     canvas = Image.new('RGBA', tuple(size), (0, 0, 0, 0))
     d = ImageDraw.Draw(canvas)
     lines = [l.upper() for l in t['lines']]
-    lh = int(t.get('size', 64) * 1.25)
+    lh = int(t.get('size', 64) * t.get('leading', 1.25))
     y0 = int(size[1] * t.get('y', 0.5)) - lh * len(lines) // 2
-    margin = int(size[0] * 0.08)
+    margin = int(size[0] * t.get('margin', 0.08))
     align = t.get('align', 'center')          # center | left | right
+    track = t.get('size', 64) * t.get('tracking', 0)
     boxes = []
     for i, l in enumerate(lines):
         if '\u2014' in l:
             sys.exit('No em dashes.')
-        w = mixed_len(d, l, font)
+        w = sum(d.textlength(ch, font=font) for ch in l) + track * (len(l) - 1) if track else mixed_len(d, l, font)
         x = margin if align == 'left' else (size[0] - margin - w if align == 'right' else (size[0] - w) / 2)
-        draw_mixed(d, (x, y0 + i * lh), l, font, t.get('color', '#FFF9DA'))
+        if align == 'left':
+            x -= font.getbbox(l[0])[0]   # align the ink, not the side bearing, so stacked lines sit flush
+        if track:
+            cx = x
+            for ch in l:
+                d.text((cx, y0 + i * lh), ch, font=font, fill=t.get('color', '#FFF9DA'))
+                cx += d.textlength(ch, font=font) + track
+        else:
+            draw_mixed(d, (x, y0 + i * lh), l, font, t.get('color', '#FFF9DA'))
         boxes.append((int(x), y0 + i * lh, int(x + w), y0 + (i + 1) * lh))
     t['_boxes'] = boxes
-    out = os.path.join(tmp, 'text.png')
+    out = os.path.join(tmp, name)
     canvas.save(out)
     return out
 
@@ -221,7 +232,21 @@ def render(recipe_path, log=False):
     parts = []
     for n, seg in enumerate(r['segments']):
         src = source_path(seg, index)
-        if seg.get('bg'):
+        if seg.get('plate'):
+            # Cut-out packshot on a real photographed backdrop: {"plate": {"asset": "zaf-photo-164", "crop": "w:h:x:y"}, "pad": 0.6}
+            pl = seg['plate']
+            pw, ph, px_, py_ = [int(v) for v in pl['crop'].split(':')]
+            im = Image.open(src).convert('RGBA')
+            pad = int(max(im.size) * seg.get('pad', 0))
+            W, H = im.width + 2 * pad, im.height + 2 * pad
+            from PIL import ImageFilter
+            back = Image.open(source_path(pl, index)).convert('RGB').crop((px_, py_, px_ + pw, py_ + ph))
+            back = back.filter(ImageFilter.GaussianBlur(pl.get('blur', 12))).resize((W, H), Image.LANCZOS)   # smooth the backdrop before upscaling
+            flat = back.convert('RGBA')
+            flat.alpha_composite(im, (pad, pad))
+            src = os.path.join(tmp, f'plate{n}.png')
+            flat.convert('RGB').save(src)
+        elif seg.get('bg'):
             # Cut-out packshots (assets/packshots, transparent PNG) placed on a flat brand colour: {"bg": "#b50029"}
             if seg['bg'].lower() not in BG_COLOURS:
                 sys.exit(f"bg must be a brand colour from brand/tokens.json: {sorted(BG_COLOURS)}")
@@ -285,10 +310,13 @@ def render(recipe_path, log=False):
         if lg.get('on') == 'last' and len(parts) > 1:
             start = sum(probe(p)[2] for p in parts[:-1])
         overlays.append((png, f"(W-w)/2:H*{lg.get('y', 0.5)}-h/2", start))
-    if r.get('text'):
-        overlays.append((text_png(r['text'], size, tmp), '0:0', 0))
+    texts = ([r['text']] if r.get('text') else []) + r.get('texts', [])   # "texts": several blocks (cover lockups)
+    if len({t.get('size', 64) for t in texts}) > 2:
+        sys.exit('One headline size and one text size per layout (brand/visual.md).')
+    for k, t in enumerate(texts):
+        overlays.append((text_png(t, size, tmp, f'text{k}.png'), '0:0', 0))
         if not r.get('scrim'):
-            warn_contrast(base, r['text'], still, tmp)
+            warn_contrast(base, t, still, tmp)
     if r.get('editorial'):
         overlays.append((editorial_png(r['editorial'], size, tmp), '0:0', 0))
         warn_contrast(base, r['editorial'], still, tmp)
