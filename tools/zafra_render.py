@@ -231,7 +231,15 @@ def render(recipe_path, log=False):
     tmp = tempfile.mkdtemp()
     parts = []
     for n, seg in enumerate(r['segments']):
-        src = source_path(seg, index)
+        if seg.get('color'):
+            # A flat brand-colour slide: {"color": "#94167e"} (no image, so no crop needed)
+            if seg['color'].lower() not in BG_COLOURS:
+                sys.exit(f"color must be a brand colour from brand/tokens.json: {sorted(BG_COLOURS)}")
+            src = os.path.join(tmp, f'flat{n}.png')
+            Image.new('RGB', tuple(size), seg['color']).save(src)
+            seg = dict(seg, crop=f'{size[0]}:{size[1]}:0:0')
+        else:
+            src = source_path(seg, index)
         if seg.get('plate'):
             # Cut-out packshot on a real photographed backdrop: {"plate": {"asset": "zaf-photo-164", "crop": "w:h:x:y"}, "pad": 0.6}
             pl = seg['plate']
@@ -263,7 +271,7 @@ def render(recipe_path, log=False):
             trf = os.path.join(tmp, f's{n}.trf')
             run('-i', src, '-vf', f'vidstabdetect=shakiness=6:accuracy=15:result={trf}', '-f', 'null', '-')
             chain.append(f'vidstabtransform=input={trf}:tripod=1:zoom=0:optzoom=0:interpol=bicubic')
-        chain += [f"crop={seg['crop']}", f'scale={size[0]}:{size[1]}:flags=lanczos', GRADE]
+        chain += [f"crop={seg['crop']}", f'scale={size[0]}:{size[1]}:flags=lanczos'] + ([] if seg.get('color') else [GRADE])   # flat brand colours stay exact
         p = os.path.join(tmp, f'p{n}' + ('.png' if still else '.mp4'))
         if still:
             at = ['-ss', str(seg['at'])] if 'at' in seg else []

@@ -4491,10 +4491,9 @@ assets:
   original: Sent by Emi in chat (2026-11-18)
   product: null
   pillar: heritage-not-hype
-  used_in:
-  - content/drafts/carousel-now-in-oman.md
-  times_used: 1
-  last_used: "2026-12-14"
+  used_in: []
+  times_used: 0
+  last_used: null
 - id: zaf-video-043
   tier: ready-to-use
   file: video/zaf-video-043.mp4
@@ -5811,9 +5810,10 @@ assets:
   tags: [studio, serve, glass, ice, straw, bubbles, dark, golden, no-label]
   product: null
   pillar: quiet-saffron-luxury
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"
 - id: zaf-photo-164
   tier: ready-to-use
   file: photos/zaf-photo-164.jpg
@@ -5970,10 +5970,9 @@ assets:
   tags: [reel, edited, tennis, court, carton, four-pack, hand, locked]
   product: zafra-saffron
   pillar: where-to-find-us
-  used_in:
-  - content/drafts/carousel-now-in-oman.md
-  times_used: 1
-  last_used: "2026-12-14"
+  used_in: []
+  times_used: 0
+  last_used: null
 - id: zaf-video-054
   tier: reference-only
   file: video/zaf-video-054.mp4
@@ -6113,9 +6112,10 @@ assets:
   tags: [packshot, four-pack, carton, bottle, cut-out]
   product: zafra-saffron
   pillar: where-to-find-us
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"
 
 # Retailer logos (third-party marks). Use only on where-to-buy slides and stories, unaltered, white on imagery or the red tile as supplied.
 - id: zaf-logo-snoonu
