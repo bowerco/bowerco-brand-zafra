@@ -4271,7 +4271,8 @@ assets:
   pillar: saffron-explained
   used_in:
   - content/drafts/carousel-now-in-oman.md
-  times_used: 1
+  - content/drafts/story-now-in-oman.md
+  times_used: 2
   last_used: "2026-12-14"
 - id: zaf-ig-031
   tier: ready-to-use
