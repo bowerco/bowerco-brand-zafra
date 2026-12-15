@@ -6,10 +6,10 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 |---|---|---|
 | `logos/` | Wordmark in 6 versions (SVG, PDF, EPS, PNG); `retailers/` holds stockist logos (Snoonu) | 23 + 2 files |
 | `fonts/` | Euclid Flex (licensed, 10 incl. italics), Acumin Variable Concept, 29LT Bukra (Arabic headlines), Rubik (Arabic body, OFL) | 10 + 1 + 6 + 4 |
-| `photos/` | Web copies, long edge 2048 px (ids run to 164, no 090) | 163 |
+| `photos/` | Web copies, long edge 2048 px (ids run to 299, no 090) | 298 |
 | `photos/masters/` | Full-resolution studio stills for tight crops (002 to 005) | 4 |
 | `packshots/` | Rendered front-on packshots, 4000 px (bottle, four-pack, 24-case), mostly cut out. From Emi 2026-12-14 | 7 |
-| `video/` | H.264, 1080p, 30 fps, sound kept | 54 |
+| `video/` | H.264, 1080p, 30 fps, sound kept (Christmas clips 055 to 104: 25 fps, mostly landscape) | 104 |
 | `video/masters/` | Full-resolution copies for tight crops (zaf-video-007 and 045, 4K) | 2 |
 | `instagram/` | Past @drinkzafra posts and reels, as posted | 42 |
 | `reference/` | Brand book v1.2 and Brand Facts (the sources), palette sheet, one stock photo (not for publishing) | 4 |
@@ -26,6 +26,9 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 | **Hands (iPhone)** | video 033 to 034 | Reels, transitions | Good: linen, gracious |
 | **Tennis reels** | video 051 to 054 | Finished reel cuts (4K originals with Emi), reference and reposts | Good light, sporty styling. 052 is the 4K original of ig 042. Third-party sneakers in 054 |
 | **Emi's world clips** | video 041 to 046, photo 099, 100 | World reels: sea, shoreline, desert, camels, saffron fields, water light | Good. Cleared by Emi |
+| **Christmas: fireside** | photo 165 to 197, video 055 to 069 | Festive product and serve: bottle, poured glass with a candy cane, cookies, brass tray, fire behind; framed Zafra ornaments on the tree | Good mood, low warm light. The fire is a TV screen: always crop inside its edges. Camera JPGs, no grade |
+| **Christmas: tree and gifting** | photo 198 to 242, video 070 to 087 | Gifting: the carton with a red ribbon under the tree, the gift-wrap reveal, carton and bottles in fairy lights, baubles b-roll | Good. One gift has a cartoon-dog print (possible licensed design): crop it out |
+| **Christmas: hosting table** | photo 243 to 299, video 088 to 104 | Hosted table: chocolate panettone, berries, gummies, cookies, snacks on red, gold foil backdrop | Fair. Stemmed coupes, flutes and wine glasses break the glassware rule: overhead crops only until Zafra decides (`_gaps.md` 50) |
 | **Instagram archive** | ig 001 to 039 | Reference and reposts | Several marked "do not reuse" (health claim, modesty, barware) |
 
 ## Best picks right now
@@ -38,6 +41,7 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 - **Quiet-luxury lifestyle:** photo 026, 062, 069, 077 (tote of bottles on a cream chair, window light).
 - **Golden hour:** photo 096 (low sun, long shadow), video 005 to 007.
 - **Saffron story:** ig 029 to 032 (the "Meet saffron" carousel), ig 004, ig 033.
+- **Christmas (December only):** photo 168, 169, 171, 182, 186 (fireside; 182 and 186 are the poured glass), 198, 201, 208, 216, 229, 230, 241, 242 (carton under the tree, gift reveal, fairy lights on red), 271, 298 (overhead hosting and snack tables); video 057 (locked fireside postcard), 060 (vertical fireside serve, from 00:08), 063 (Zafra ornaments), 084 (NATURALLY UPLIFTING under fairy lights).
 - **Craft:** photo 016 (rows of red caps), video 029 (four-pack carton being packed).
 
 ## Watch-outs (all in each asset's `usage_rule`)
@@ -50,6 +54,7 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 - **Health claim** in ig 015 ("mood booster"): never reuse.
 - **"World's first" signage** in ig 001: claim not cleared for copy.
 - **Stemmed barware** in ig 039: implies alcohol, out.
+- **Christmas shoot:** stemmed coupes, champagne flutes and wine glasses on the hosting table (brand book: no stemmed glassware), the photographer reflected in the gold backdrop (photo 258, 259 reference only), the TV-screen fire (crop inside the edges), a cartoon-print gift by the tree. Christmas imagery is festive-season only. All in each `usage_rule`; open questions in `_gaps.md` 50.
 - What's missing per format, and the shoot to fix it: `shoots/gaps.md` and `shoots/next-brief.md`.
 
 ## Where the files live (ZAFRA Drive)
@@ -69,4 +74,4 @@ Each tier has Photos and Video subfolders; files are named by asset id. The ZAFR
 
 ## Originals
 
-Full-res originals stay with Emi and in the Zafra Drive folder (raw CR3, TIF, 4K MOV). Each index entry's `original` links to the Drive file when it's there; `original_tif` links the TIF master where one exists (photo 002 to 005, 108, 114, 117, 122, 135, 145, 150; 101 to 103 come from TIFs). The Jan 2026 studio delivery (Zafra0095 to 0156, TIFs, Canon clips) sits in Drive under Zafra Brand assets, uploaded more than once: the index links one copy of each file.
+Full-res originals stay with Emi and in the Zafra Drive folder (raw CR3, TIF, 4K MOV). The Christmas creator shoot (Dec 2026) is on Emi's computer only so far (camera JPGs, raw CR3 for most frames, 1080p MP4): `original` gives the file name; move it to Drive and swap in the links. Raw-only frames the creator didn't export as JPG are not indexed. Each index entry's `original` links to the Drive file when it's there; `original_tif` links the TIF master where one exists (photo 002 to 005, 108, 114, 117, 122, 135, 145, 150; 101 to 103 come from TIFs). The Jan 2026 studio delivery (Zafra0095 to 0156, TIFs, Canon clips) sits in Drive under Zafra Brand assets, uploaded more than once: the index links one copy of each file.

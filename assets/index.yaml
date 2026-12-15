@@ -7,10 +7,12 @@
 # Photos are web copies (long edge 2048 px); videos are H.264, 1080p, 30 fps.
 # Full-res originals: `original` (Drive link where the file is in the Drive folder); `original_tif` where a TIF master exists.
 # 2026-12-03: added studio set photo 101 to 164 and video 047 to 054 (studio clips and tennis reels).
+# 2026-12-15: added the Christmas creator shoot: photo 165 to 299 and video 055 to 104 (fireside, tree and gifting, hosting table).
 # Rights: Zafra owns the rights to all people in its photos and videos.
 # `brand_book_fit` = Bower's read against brand book v1.2 photography rules.
 # Shoots: studio | factory-italy | denim-iphone | beach-iphone | pool-iphone |
-#         hands-iphone | tennis-reels | instagram-archive | stock
+#         hands-iphone | tennis-reels | instagram-archive | stock |
+#         christmas-fireside | christmas-tree | christmas-hosting
 # pillar = slug from brand/pillars.md (quiet-saffron-luxury | modern-ritual | saffron-explained |
 #          where-to-find-us | heritage-not-hype)
 # Clip moments, camera check and postcard picks: assets/video-clips.yaml. Crop recipes: assets/reuse-ideas.md.
@@ -6131,3 +6133,3438 @@ assets:
   - content/drafts/carousel-now-in-oman.md
   times_used: 1
   last_used: "2026-12-14"
+
+# Christmas creator shoot (Dec 2026, from Emi 2026-12-15). Three sets: fireside (photo 165 to 197, video 055 to 069),
+# tree and gifting (photo 198 to 242, video 070 to 087), hosting table (photo 243 to 299, video 088 to 104).
+# Camera JPGs (Canon) and 1080p 25 fps clips, no grade. Originals stay on Emi's computer (JPG, raw CR3, MP4); not yet in Drive.
+# Festive-season content only. See _gaps.md 50 (stemmed glassware, Christmas imagery for GCC feeds, creator credit).
+- id: zaf-photo-165
+  tier: check-before-use
+  file: photos/zaf-photo-165.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6555.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6555.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Wide: bottle on a scalloped brass tray beside a silver footed cup of cookies and a glass with a candy cane, a fireplace on a TV screen behind. The screen edge shows at the bottom.'
+  usage_rule: 'Crop tight to the tray. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, wide, tray, cookies, candy-cane]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-166
+  tier: reference-only
+  file: photos/zaf-photo-166.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6556.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6556.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Darker variant of the wide tray frame, bottle in shadow.'
+  usage_rule: 'Reference only (underexposed). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, wide, tray, dark]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-167
+  tier: ready-to-use
+  file: photos/zaf-photo-167.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6557.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6557.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Bottle with the label lit, silver cup of cookies and a candy-cane glass on the brass tray, fire filling the back.'
+  usage_rule: 'Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tray, cookies, candy-cane]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-168
+  tier: hero
+  file: photos/zaf-photo-168.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6558.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6558.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Close vertical: bottle with the label large and readable, silver cup of cookies and a candy-cane glass, fire glowing behind.'
+  usage_rule: 'Festive hero, story and carousel cover. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, close, label, cookies, candy-cane]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-169
+  tier: hero
+  file: photos/zaf-photo-169.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6563.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6563.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Close vertical: bottle with the label large and readable, silver cup of cookies and a candy-cane glass, fire glowing behind.'
+  usage_rule: 'Festive hero, story and carousel cover. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, close, label, cookies, candy-cane]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-170
+  tier: reference-only
+  file: photos/zaf-photo-170.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6564.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6564.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Underexposed close vertical of the tray set.'
+  usage_rule: 'Reference only (underexposed). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, dark]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-171
+  tier: hero
+  file: photos/zaf-photo-171.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6572.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6572.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Bottle front-on with the label large, a stack of cookies and a glass with a candy cane on the brass tray, fire behind.'
+  usage_rule: 'Festive hero, carousel slide, story frame. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, label, cookies, candy-cane]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-172
+  tier: ready-to-use
+  file: photos/zaf-photo-172.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6573.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6573.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Landscape: bottle, cookie stacks and a candy-cane glass on the brass tray, soft fire and bokeh behind.'
+  usage_rule: 'Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, landscape, cookies, bokeh]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-173
+  tier: ready-to-use
+  file: photos/zaf-photo-173.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6578.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6578.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Landscape: bottle, cookie stacks and a candy-cane glass on the brass tray, soft fire and bokeh behind.'
+  usage_rule: 'Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, landscape, cookies, bokeh]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-174
+  tier: ready-to-use
+  file: photos/zaf-photo-174.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6582.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6582.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Landscape: bottle, cookie stacks and a candy-cane glass on the brass tray, soft fire and bokeh behind.'
+  usage_rule: 'Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, landscape, cookies, bokeh]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-175
+  tier: ready-to-use
+  file: photos/zaf-photo-175.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6585.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6585.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Closer landscape of the tray: bottle, cookie stack, candy-cane glass, fire behind.'
+  usage_rule: 'Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, landscape, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-176
+  tier: ready-to-use
+  file: photos/zaf-photo-176.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6587.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6587.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Vertical: bottle, cookie stack and glass on the tray under a tall fire.'
+  usage_rule: 'Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, vertical, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-177
+  tier: ready-to-use
+  file: photos/zaf-photo-177.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6588.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6588.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Vertical: bottle, cookie stack and glass on the tray under a tall fire.'
+  usage_rule: 'Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, vertical, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-178
+  tier: supporting
+  file: photos/zaf-photo-178.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6592.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6592.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'A "For Santa" card propped by the bottle; the bottle is soft.'
+  usage_rule: 'Supporting only (soft focus). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, santa-card, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-179
+  tier: ready-to-use
+  file: photos/zaf-photo-179.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6593.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6593.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Handwritten "For Santa" card beside the bottle, cookies and glass on the tray, fire behind.'
+  usage_rule: 'The card makes it explicitly Christmas. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, santa-card, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-180
+  tier: ready-to-use
+  file: photos/zaf-photo-180.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6594.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6594.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Handwritten "For Santa" card beside the bottle, cookies and glass on the tray, fire behind.'
+  usage_rule: 'The card makes it explicitly Christmas. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, santa-card, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-181
+  tier: reference-only
+  file: photos/zaf-photo-181.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6596.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6596.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Soft-focus variant of the "For Santa" frame.'
+  usage_rule: 'Reference only (soft). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, santa-card, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-182
+  tier: hero
+  file: photos/zaf-photo-182.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6602.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6602.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured: Zafra in a clear tumbler with a candy cane, the open bottle, its red cap and cookie stacks on the brass tray, fire behind.'
+  usage_rule: 'The serve shot of the set. The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies, candy-cane]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-183
+  tier: ready-to-use
+  file: photos/zaf-photo-183.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6603.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6603.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-184
+  tier: ready-to-use
+  file: photos/zaf-photo-184.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6605.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6605.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-185
+  tier: ready-to-use
+  file: photos/zaf-photo-185.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6607.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6607.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-186
+  tier: hero
+  file: photos/zaf-photo-186.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6612.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6612.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured: Zafra in a clear tumbler with a candy cane, the open bottle, its red cap and cookie stacks on the brass tray, fire behind.'
+  usage_rule: 'The serve shot of the set. The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies, candy-cane]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-187
+  tier: ready-to-use
+  file: photos/zaf-photo-187.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6613.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6613.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-188
+  tier: ready-to-use
+  file: photos/zaf-photo-188.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6614.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6614.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-189
+  tier: ready-to-use
+  file: photos/zaf-photo-189.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6616.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6616.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-190
+  tier: ready-to-use
+  file: photos/zaf-photo-190.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6617.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6617.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-191
+  tier: ready-to-use
+  file: photos/zaf-photo-191.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6618.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6618.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-192
+  tier: ready-to-use
+  file: photos/zaf-photo-192.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6619.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6619.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-193
+  tier: ready-to-use
+  file: photos/zaf-photo-193.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6621.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6621.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-194
+  tier: supporting
+  file: photos/zaf-photo-194.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6622.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6622.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured set with the fire blown out to white, bottle partly in shadow.'
+  usage_rule: 'Supporting. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, overexposed]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-195
+  tier: ready-to-use
+  file: photos/zaf-photo-195.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6624.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6624.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Poured glass with a candy cane, open bottle, red cap and cookie stacks on the brass tray, fire behind (variant).'
+  usage_rule: 'The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, glass, cap, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-196
+  tier: supporting
+  file: photos/zaf-photo-196.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6629.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6629.JPG'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera JPG, no grade.'
+  description: 'Dark, side-lit variant of the poured set, fire to the right.'
+  usage_rule: 'Supporting (mood, dark). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, dark]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-197
+  tier: ready-to-use
+  file: photos/zaf-photo-197.jpg
+  type: photo
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6637.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/IMG_6637.JPG'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Tree branches with fairy lights and small framed Zafra photo ornaments.'
+  usage_rule: 'Christmas b-roll and story backgrounds. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tree, ornaments, lights]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-198
+  tier: hero
+  file: photos/zaf-photo-198.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6650.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6650.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Zafra four-pack carton tied with a big red ribbon, tucked under the tree on cream faux fur among wrapped gifts.'
+  usage_rule: 'Gifting hero: carousel cover, story frame. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, gift, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-199
+  tier: ready-to-use
+  file: photos/zaf-photo-199.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6651.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6651.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon under the tree on faux fur, branches and baubles above.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, gift, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-200
+  tier: ready-to-use
+  file: photos/zaf-photo-200.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6652.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6652.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon under the tree on faux fur, branches and baubles above.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, gift, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-201
+  tier: hero
+  file: photos/zaf-photo-201.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6653.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6653.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon under the tree, label large and readable, faux fur around it.'
+  usage_rule: 'Gifting hero. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, gift, label]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-202
+  tier: ready-to-use
+  file: photos/zaf-photo-202.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6654.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6654.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon under the tree on faux fur, branches and baubles above.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, gift, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-203
+  tier: ready-to-use
+  file: photos/zaf-photo-203.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6655.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6655.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon under the tree on faux fur, branches and baubles above.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, gift, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-204
+  tier: ready-to-use
+  file: photos/zaf-photo-204.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6656.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6656.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon under the tree on faux fur, branches and baubles above.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, gift, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-205
+  tier: ready-to-use
+  file: photos/zaf-photo-205.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6658.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6658.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon on wrapped presents (bauble-print paper), a white gift with a red bow beside it, tree lights behind.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, presents, lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-206
+  tier: ready-to-use
+  file: photos/zaf-photo-206.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6659.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6659.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon on wrapped presents (bauble-print paper), a white gift with a red bow beside it, tree lights behind.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, presents, lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-207
+  tier: ready-to-use
+  file: photos/zaf-photo-207.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6660.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6660.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon on wrapped presents (bauble-print paper), a white gift with a red bow beside it, tree lights behind.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, presents, lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-208
+  tier: hero
+  file: photos/zaf-photo-208.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6661.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6661.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon standing on wrapped presents, tree lights and baubles behind.'
+  usage_rule: 'Gifting hero. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, presents, lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-209
+  tier: ready-to-use
+  file: photos/zaf-photo-209.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6662.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6662.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon on wrapped presents (bauble-print paper), a white gift with a red bow beside it, tree lights behind.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, presents, lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-210
+  tier: ready-to-use
+  file: photos/zaf-photo-210.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6663.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6663.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon on wrapped presents (bauble-print paper), a white gift with a red bow beside it, tree lights behind.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, presents, lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-211
+  tier: ready-to-use
+  file: photos/zaf-photo-211.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6664.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6664.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with a red ribbon on wrapped presents (bauble-print paper), a white gift with a red bow beside it, tree lights behind.'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, ribbon, presents, lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-212
+  tier: ready-to-use
+  file: photos/zaf-photo-212.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6668.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6668.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down: the Zafra carton revealed through torn wrapping paper on a wooden floor, a person''s shadow across the boards.'
+  usage_rule: 'Gift reveal. Crop the shadow edge away from the paper. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, floor]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-213
+  tier: ready-to-use
+  file: photos/zaf-photo-213.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6669.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6669.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down: the Zafra carton revealed through torn wrapping paper on a wooden floor, a person''s shadow across the boards.'
+  usage_rule: 'Gift reveal. Crop the shadow edge away from the paper. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, floor]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-214
+  tier: ready-to-use
+  file: photos/zaf-photo-214.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6670.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6670.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down: the Zafra carton revealed through torn wrapping paper on a wooden floor, a person''s shadow across the boards.'
+  usage_rule: 'Gift reveal. Crop the shadow edge away from the paper. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, floor]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-215
+  tier: ready-to-use
+  file: photos/zaf-photo-215.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6671.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6671.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down: the Zafra carton revealed through torn wrapping paper on a wooden floor, a person''s shadow across the boards.'
+  usage_rule: 'Gift reveal. Crop the shadow edge away from the paper. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, floor]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-216
+  tier: hero
+  file: photos/zaf-photo-216.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6672.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6672.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down: the Zafra carton revealed through torn wrapping paper on a wooden floor, the cleanest frame of the reveal.'
+  usage_rule: 'Gift-reveal hero: carousel or story opener. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, floor]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-217
+  tier: ready-to-use
+  file: photos/zaf-photo-217.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6673.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6673.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down: the Zafra carton revealed through torn wrapping paper on a wooden floor, a person''s shadow across the boards.'
+  usage_rule: 'Gift reveal. Crop the shadow edge away from the paper. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, floor]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-218
+  tier: ready-to-use
+  file: photos/zaf-photo-218.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6674.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6674.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down: the Zafra carton revealed through torn wrapping paper on a wooden floor, a person''s shadow across the boards.'
+  usage_rule: 'Gift reveal. Crop the shadow edge away from the paper. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, floor]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-219
+  tier: check-before-use
+  file: photos/zaf-photo-219.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6675.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6675.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Half-unwrapped gift showing the Zafra carton through torn paper on faux fur under the tree, a cream gift with a cartoon-dog print behind.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, unwrapping, carton, third-party-print]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-220
+  tier: check-before-use
+  file: photos/zaf-photo-220.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6676.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6676.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Half-unwrapped gift showing the Zafra carton through torn paper on faux fur under the tree, a cream gift with a cartoon-dog print behind.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, unwrapping, carton, third-party-print]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-221
+  tier: check-before-use
+  file: photos/zaf-photo-221.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6677.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6677.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Half-unwrapped gift showing the Zafra carton through torn paper on faux fur under the tree, a cream gift with a cartoon-dog print behind.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, unwrapping, carton, third-party-print]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-222
+  tier: check-before-use
+  file: photos/zaf-photo-222.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6678.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6678.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Half-unwrapped gift showing the Zafra carton through torn paper on faux fur under the tree, a cream gift with a cartoon-dog print behind.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, unwrapping, carton, third-party-print]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-223
+  tier: check-before-use
+  file: photos/zaf-photo-223.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6679.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6679.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Wider: the tree with lights and ornaments, the opened gift small at the bottom, the cartoon-print gift beside it.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, wide, third-party-print]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-224
+  tier: supporting
+  file: photos/zaf-photo-224.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6680.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6680.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Wide tree with lights and ornaments, the ribboned carton small at the bottom left.'
+  usage_rule: 'Scene-setter, story background. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, wide, lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-225
+  tier: ready-to-use
+  file: photos/zaf-photo-225.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6692.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6692.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with two bottles lying on cream faux fur, fairy lights draped over them, under the tree.'
+  usage_rule: 'Gifting. The cartoon-print gift is soft behind: keep it out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, bottles, fairy-lights, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-226
+  tier: ready-to-use
+  file: photos/zaf-photo-226.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6693.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6693.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with two bottles lying on cream faux fur, fairy lights draped over them, under the tree.'
+  usage_rule: 'Gifting. The cartoon-print gift is soft behind: keep it out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, bottles, fairy-lights, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-227
+  tier: ready-to-use
+  file: photos/zaf-photo-227.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6694.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6694.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with two bottles lying on cream faux fur, fairy lights draped over them, under the tree.'
+  usage_rule: 'Gifting. The cartoon-print gift is soft behind: keep it out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, bottles, fairy-lights, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-228
+  tier: ready-to-use
+  file: photos/zaf-photo-228.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6695.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6695.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with two bottles lying on cream faux fur, fairy lights draped over them, under the tree.'
+  usage_rule: 'Gifting. The cartoon-print gift is soft behind: keep it out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, bottles, fairy-lights, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-229
+  tier: hero
+  file: photos/zaf-photo-229.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6697.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6697.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton flanked by two standing bottles, fairy lights over them, faux fur, tree and gifts behind.'
+  usage_rule: 'Gifting hero: carousel cover, giveaway visual. Keep the cartoon-print gift behind out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, bottles, fairy-lights, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-230
+  tier: hero
+  file: photos/zaf-photo-230.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6698.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6698.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton flanked by two standing bottles, fairy lights over them, faux fur, tree and gifts behind.'
+  usage_rule: 'Gifting hero: carousel cover, giveaway visual. Keep the cartoon-print gift behind out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, bottles, fairy-lights, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-231
+  tier: ready-to-use
+  file: photos/zaf-photo-231.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6699.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6699.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Carton with two bottles lying on cream faux fur, fairy lights draped over them, under the tree.'
+  usage_rule: 'Gifting. The cartoon-print gift is soft behind: keep it out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, bottles, fairy-lights, faux-fur]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-232
+  tier: ready-to-use
+  file: photos/zaf-photo-232.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6704.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6704.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down: torn gift wrap showing the Zafra carton on deep red fabric.'
+  usage_rule: 'Gift reveal on brand red. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, red]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-233
+  tier: supporting
+  file: photos/zaf-photo-233.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6705.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6705.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down torn-wrap carton on red fabric with fairy lights, soft focus (bokeh).'
+  usage_rule: 'Supporting: background or transition behind type. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, carton, red, bokeh, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-234
+  tier: supporting
+  file: photos/zaf-photo-234.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6706.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6706.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down torn-wrap carton on red fabric with fairy lights, soft focus (bokeh).'
+  usage_rule: 'Supporting: background or transition behind type. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, carton, red, bokeh, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-235
+  tier: reference-only
+  file: photos/zaf-photo-235.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6707.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6707.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Very soft top-down of the torn-wrap carton on red with lights.'
+  usage_rule: 'Reference only (out of focus). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-236
+  tier: supporting
+  file: photos/zaf-photo-236.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6708.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6708.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down torn-wrap carton on red fabric with fairy lights, soft focus (bokeh).'
+  usage_rule: 'Supporting: background or transition behind type. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, carton, red, bokeh, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-237
+  tier: supporting
+  file: photos/zaf-photo-237.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6709.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6709.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down torn-wrap carton on red fabric with fairy lights, soft focus (bokeh).'
+  usage_rule: 'Supporting: background or transition behind type. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, carton, red, bokeh, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-238
+  tier: supporting
+  file: photos/zaf-photo-238.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6710.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6710.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down torn-wrap carton on red fabric with fairy lights, soft focus (bokeh).'
+  usage_rule: 'Supporting: background or transition behind type. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, carton, red, bokeh, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-239
+  tier: supporting
+  file: photos/zaf-photo-239.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6712.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6712.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down torn-wrap carton on red fabric with fairy lights, soft focus (bokeh).'
+  usage_rule: 'Supporting: background or transition behind type. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, carton, red, bokeh, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-240
+  tier: supporting
+  file: photos/zaf-photo-240.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6713.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6713.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down torn-wrap carton on red fabric with fairy lights, soft focus (bokeh).'
+  usage_rule: 'Supporting: background or transition behind type. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, carton, red, bokeh, soft]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-241
+  tier: hero
+  file: photos/zaf-photo-241.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6715.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6715.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down, sharp: the Zafra carton through torn gift wrap, fairy lights draped over it on deep red fabric.'
+  usage_rule: 'Gift-reveal hero: carousel cover, giveaway, story opener. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, red, fairy-lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-242
+  tier: hero
+  file: photos/zaf-photo-242.jpg
+  type: photo
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6716.JPG
+  original: 'Emi''s computer, Desktop/christmas content 2/IMG_6716.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
+  description: 'Top-down, sharp: the Zafra carton through torn gift wrap, fairy lights draped over it on deep red fabric.'
+  usage_rule: 'Gift-reveal hero: carousel cover, giveaway, story opener. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, top-down, unwrapping, carton, red, fairy-lights]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-243
+  tier: ready-to-use
+  file: photos/zaf-photo-243.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6722.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6722.JPG'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Close: two bottles with the labels large, a clear glass with a gingerbread-man decal, panettone behind, gold foil backdrop.'
+  usage_rule: 'Hosting product frame. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, label, gingerbread-glass]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-244
+  tier: check-before-use
+  file: photos/zaf-photo-244.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6724.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6724.JPG'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Two bottles, a gingerbread glass, a coupe of berries and a chocolate panettone, gold foil backdrop.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, berries, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-245
+  tier: check-before-use
+  file: photos/zaf-photo-245.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6725.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6725.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Two bottles, a gingerbread glass, a coupe of berries and a chocolate panettone, gold foil backdrop.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, berries, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-246
+  tier: check-before-use
+  file: photos/zaf-photo-246.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6726.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6726.JPG'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle on the full spread: chocolate panettone on a gold scalloped board, berries and wafers in stemmed coupes, cookies in a silver bowl, small bottles, red ribbon, pink moire cloth.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, panettone, coupe, high-angle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-247
+  tier: check-before-use
+  file: photos/zaf-photo-247.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6727.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6727.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle on the full spread: chocolate panettone on a gold scalloped board, berries and wafers in stemmed coupes, cookies in a silver bowl, small bottles, red ribbon, pink moire cloth.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, panettone, coupe, high-angle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-248
+  tier: check-before-use
+  file: photos/zaf-photo-248.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6729.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6729.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle on the full spread: chocolate panettone on a gold scalloped board, berries and wafers in stemmed coupes, cookies in a silver bowl, small bottles, red ribbon, pink moire cloth.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, panettone, coupe, high-angle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-249
+  tier: check-before-use
+  file: photos/zaf-photo-249.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6730.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6730.JPG'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'One bottle standing, one lying, a gingerbread glass and the chocolate panettone; a berry coupe behind.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, gingerbread-glass, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-250
+  tier: check-before-use
+  file: photos/zaf-photo-250.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6731.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6731.JPG'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'One bottle standing, one lying, a gingerbread glass and the chocolate panettone; a berry coupe behind.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, gingerbread-glass, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-251
+  tier: ready-to-use
+  file: photos/zaf-photo-251.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6734.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6734.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Bottle standing and one lying in front of the panettone, a silver bowl of cookies, gold backdrop.'
+  usage_rule: 'Hosting. Crop out the coupe at the top left. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, cookies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-252
+  tier: check-before-use
+  file: photos/zaf-photo-252.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6736.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6736.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Bottles beside the panettone with stemmed glasses of gummies and berries, candy-cane and gingerbread glasses, gold stars on the cloth.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, coupe, gummies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-253
+  tier: check-before-use
+  file: photos/zaf-photo-253.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6737.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6737.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Bottles beside the panettone with stemmed glasses of gummies and berries, candy-cane and gingerbread glasses, gold stars on the cloth.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, coupe, gummies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-254
+  tier: check-before-use
+  file: photos/zaf-photo-254.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6738.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6738.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Bottles beside the panettone with stemmed glasses of gummies and berries, candy-cane and gingerbread glasses, gold stars on the cloth.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, coupe, gummies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-255
+  tier: check-before-use
+  file: photos/zaf-photo-255.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6739.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6739.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Landscape at table height: three bottles among coupes of gummies and berries, cookies and wafers, gingerbread glass.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, landscape, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-256
+  tier: check-before-use
+  file: photos/zaf-photo-256.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6740.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6740.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle on the spread; people in the room reflect in the gold backdrop.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). Crop out the reflections. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, coupe, reflection]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-257
+  tier: check-before-use
+  file: photos/zaf-photo-257.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6741.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6741.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle on the spread; people in the room reflect in the gold backdrop.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). Crop out the reflections. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, coupe, reflection]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-258
+  tier: reference-only
+  file: photos/zaf-photo-258.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6742.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6742.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle on the spread; the photographer is clearly reflected in the gold backdrop.'
+  usage_rule: 'Reference only (photographer in frame). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, reflection]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-259
+  tier: reference-only
+  file: photos/zaf-photo-259.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6743.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6743.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle on the spread; the photographer is clearly reflected in the gold backdrop.'
+  usage_rule: 'Reference only (photographer in frame). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, reflection]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-260
+  tier: ready-to-use
+  file: photos/zaf-photo-260.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6744.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6744.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down along the table runner: a bottle lying, gummies, cookies, wafer rolls and berries in bowls.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, spread, gummies, berries]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-261
+  tier: ready-to-use
+  file: photos/zaf-photo-261.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6745.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6745.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down along the table runner: a bottle lying, gummies, cookies, wafer rolls and berries in bowls.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, spread, gummies, berries]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-262
+  tier: check-before-use
+  file: photos/zaf-photo-262.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6746.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6746.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Bottles beside the panettone with stemmed glasses of gummies and berries, candy-cane and gingerbread glasses, gold stars on the cloth.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, panettone, coupe, gummies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-263
+  tier: check-before-use
+  file: photos/zaf-photo-263.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6750.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6750.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'A bottle standing and one lying centre stage, coupes of gummies and berries, wafer rolls and cookies, gold backdrop.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, spread, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-264
+  tier: check-before-use
+  file: photos/zaf-photo-264.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6751.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6751.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'A bottle standing and one lying centre stage, coupes of gummies and berries, wafer rolls and cookies, gold backdrop.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, spread, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-265
+  tier: check-before-use
+  file: photos/zaf-photo-265.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6752.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6752.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'A bottle standing and one lying centre stage, coupes of gummies and berries, wafer rolls and cookies, gold backdrop.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, spread, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-266
+  tier: check-before-use
+  file: photos/zaf-photo-266.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6758.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6758.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Gummies in a stemmed glass above an upright bottle and its cap, wafer rolls beside.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottle, gummies, coupe]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-267
+  tier: check-before-use
+  file: photos/zaf-photo-267.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6759.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6759.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Angled high view of the table: gummies, wafers, cookies, berries in coupes, a bottle and its cap.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, coupe, high-angle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-268
+  tier: check-before-use
+  file: photos/zaf-photo-268.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6760.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6760.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Angled high view of the table: gummies, wafers, cookies, berries in coupes, a bottle and its cap.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, coupe, high-angle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-269
+  tier: check-before-use
+  file: photos/zaf-photo-269.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6762.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6762.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Angled high view of the table: gummies, wafers, cookies, berries in coupes, a bottle and its cap.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, spread, coupe, high-angle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-270
+  tier: ready-to-use
+  file: photos/zaf-photo-270.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6763.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6763.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down: berries, gummies, wafer rolls and cookies in bowls, a bottle lying with its cap.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, spread, berries, gummies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-271
+  tier: hero
+  file: photos/zaf-photo-271.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6764.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6764.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down: berries, gummies, wafer rolls and cookies, a bottle lying with its cap, on pink moire and gold.'
+  usage_rule: 'Hosting hero for carousels. Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, spread, berries, gummies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-272
+  tier: ready-to-use
+  file: photos/zaf-photo-272.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6765.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6765.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down: berries, gummies, wafer rolls and cookies in bowls, a bottle lying with its cap.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, spread, berries, gummies]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-273
+  tier: ready-to-use
+  file: photos/zaf-photo-273.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6766.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6766.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Close: a bottle lying on its side with the label large, chocolate panettone behind.'
+  usage_rule: 'Hosting product frame. Crop out the glass at the top left. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottle, label, panettone]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-274
+  tier: check-before-use
+  file: photos/zaf-photo-274.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6767.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6767.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle: chocolate panettone on a silver scalloped board on gold paper, bottles grouped and lying around it, chocolate bonbons, empty champagne flutes.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, bottles, flutes, bonbons]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-275
+  tier: check-before-use
+  file: photos/zaf-photo-275.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6768.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6768.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle: chocolate panettone on a silver scalloped board on gold paper, bottles grouped and lying around it, chocolate bonbons, empty champagne flutes.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, bottles, flutes, bonbons]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-276
+  tier: check-before-use
+  file: photos/zaf-photo-276.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6771.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6771.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Overhead, landscape: panettone on the silver board, bottles fanned around it, bonbons and flutes on gold paper.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, overhead, flutes]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-277
+  tier: check-before-use
+  file: photos/zaf-photo-277.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6772.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6772.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Overhead, landscape: panettone on the silver board, bottles fanned around it, bonbons and flutes on gold paper.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, overhead, flutes]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-278
+  tier: check-before-use
+  file: photos/zaf-photo-278.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6773.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6773.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle: chocolate panettone on a silver scalloped board on gold paper, bottles grouped and lying around it, chocolate bonbons, empty champagne flutes.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, bottles, flutes, bonbons]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-279
+  tier: check-before-use
+  file: photos/zaf-photo-279.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6774.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6774.JPG'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle: chocolate panettone on a silver scalloped board on gold paper, bottles grouped and lying around it, chocolate bonbons, empty champagne flutes.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, bottles, flutes, bonbons]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-280
+  tier: check-before-use
+  file: photos/zaf-photo-280.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6777.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6777.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle: chocolate panettone on a silver scalloped board on gold paper, bottles grouped and lying around it, chocolate bonbons, empty champagne flutes.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, bottles, flutes, bonbons]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-281
+  tier: check-before-use
+  file: photos/zaf-photo-281.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6780.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6780.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Overhead, landscape: panettone on the silver board, bottles fanned around it, bonbons and flutes on gold paper.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, overhead, flutes]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-282
+  tier: check-before-use
+  file: photos/zaf-photo-282.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6781.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6781.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Overhead, landscape: panettone on the silver board, bottles fanned around it, bonbons and flutes on gold paper.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, overhead, flutes]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-283
+  tier: check-before-use
+  file: photos/zaf-photo-283.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6782.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6782.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Panettone ringed with wrapped chocolates on the silver board, saffron threads scattered on the gold paper, bottles and flutes around.'
+  usage_rule: 'Saffron threads in frame: good for the ingredient story. Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, saffron-threads, flutes]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-284
+  tier: check-before-use
+  file: photos/zaf-photo-284.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6783.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6783.JPG'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Panettone ringed with wrapped chocolates on the silver board, saffron threads scattered on the gold paper, bottles and flutes around.'
+  usage_rule: 'Saffron threads in frame: good for the ingredient story. Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, saffron-threads, flutes]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-285
+  tier: check-before-use
+  file: photos/zaf-photo-285.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6784.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6784.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Panettone ringed with wrapped chocolates on the silver board, saffron threads scattered on the gold paper, bottles and flutes around.'
+  usage_rule: 'Saffron threads in frame: good for the ingredient story. Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, saffron-threads, flutes]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-286
+  tier: reference-only
+  file: photos/zaf-photo-286.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6787.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6787.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Panettone, bonbons and empty champagne flutes in front of the gold backdrop, shelf and wall visible at the top.'
+  usage_rule: 'Reference only (flutes are the focus). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, flutes]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-287
+  tier: check-before-use
+  file: photos/zaf-photo-287.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6788.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6788.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle: chocolate panettone on a silver scalloped board on gold paper, bottles grouped and lying around it, chocolate bonbons, empty champagne flutes.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, bottles, flutes, bonbons]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-288
+  tier: check-before-use
+  file: photos/zaf-photo-288.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6789.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6789.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Panettone edge, an empty flute and saffron threads on gold paper, bottles top left.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, flutes, saffron-threads]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-289
+  tier: check-before-use
+  file: photos/zaf-photo-289.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6790.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6790.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Panettone edge, an empty flute and saffron threads on gold paper, bottles top left.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, flutes, saffron-threads]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-290
+  tier: check-before-use
+  file: photos/zaf-photo-290.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6791.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6791.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'High angle: chocolate panettone on a silver scalloped board on gold paper, bottles grouped and lying around it, chocolate bonbons, empty champagne flutes.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, bottles, flutes, bonbons]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-291
+  tier: ready-to-use
+  file: photos/zaf-photo-291.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6798.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6798.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down on a red cloth: bottles lying among crisps, olives, cheese on a scalloped plate and crackers in glass bowls.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, snacks, red, bottles]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-292
+  tier: ready-to-use
+  file: photos/zaf-photo-292.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6799.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6799.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down on a red cloth: bottles lying among crisps, olives, cheese on a scalloped plate and crackers in glass bowls.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, snacks, red, bottles]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-293
+  tier: ready-to-use
+  file: photos/zaf-photo-293.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [2048, 1365]
+  source_file: IMG_6800.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6800.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down on a red cloth: bottles lying among crisps, olives, cheese on a scalloped plate and crackers in glass bowls.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, snacks, red, bottles]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-294
+  tier: check-before-use
+  file: photos/zaf-photo-294.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6801.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6801.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Two bottles standing beside wine glasses of crisps and olives, a cheese plate in front, gold backdrop.'
+  usage_rule: 'Wine glasses imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, snacks, wine-glass]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-295
+  tier: check-before-use
+  file: photos/zaf-photo-295.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6802.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6802.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Two bottles standing beside wine glasses of crisps and olives, a cheese plate in front, gold backdrop.'
+  usage_rule: 'Wine glasses imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, snacks, wine-glass]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-296
+  tier: check-before-use
+  file: photos/zaf-photo-296.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6803.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6803.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Two bottles standing beside wine glasses of crisps and olives, a cheese plate in front, gold backdrop.'
+  usage_rule: 'Wine glasses imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, snacks, wine-glass]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-297
+  tier: ready-to-use
+  file: photos/zaf-photo-297.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6808.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6808.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down: a bottle and two caps among crisps, olives, cheese and crackers on red.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, snacks, red, bottle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-298
+  tier: hero
+  file: photos/zaf-photo-298.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6809.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6809.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down: a bottle and two caps among crisps, olives, cheese and crackers on brand red.'
+  usage_rule: 'Snack-table hero. Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, snacks, red, bottle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-photo-299
+  tier: ready-to-use
+  file: photos/zaf-photo-299.jpg
+  type: photo
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1365, 2048]
+  source_file: IMG_6810.JPG
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/IMG_6810.JPG (raw .CR3 alongside)'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera JPG, no grade.'
+  description: 'Top-down: a bottle and two caps among crisps, olives, cheese and crackers on red.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, snacks, red, bottle]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-055
+  tier: supporting
+  file: video/zaf-video-055.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [1920, 1080]
+  duration_s: 17.6
+  source_file: MVI_6553.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6553.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera original, no grade.'
+  description: 'Slow push-in on the tray: bottle, silver cup of cookies and a candy-cane glass, TV fireplace behind.'
+  usage_rule: 'Use only the end of the push, held. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, push-in, tray, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-056
+  tier: supporting
+  file: video/zaf-video-056.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [1920, 1080]
+  duration_s: 5.8
+  source_file: MVI_6562.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6562.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera original, no grade.'
+  description: 'Fire sharp, the bottle and tray soft in the foreground.'
+  usage_rule: 'Mood cut or background. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, fire, soft-bottle, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-057
+  tier: hero
+  file: video/zaf-video-057.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: landscape
+  size_px: [1920, 1080]
+  duration_s: 29.4
+  source_file: MVI_6586.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6586.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera original, no grade.'
+  description: 'Bottle, cookie stack and candy-cane glass on the brass tray, fire flickering behind. Locked camera.'
+  usage_rule: 'Festive postcard: the fire moves, the frame holds. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, postcard, label, cookies, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-058
+  tier: supporting
+  file: video/zaf-video-058.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 41.2
+  source_file: MVI_6590.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6590.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera original, no grade.'
+  description: 'Handheld close-ups of the fire on the TV screen, dark band and screen edge in frame.'
+  usage_rule: 'Fire texture only, short cuts. Check for screen pixels before a tight crop. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, fire, screen, camera-moving]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-059
+  tier: reference-only
+  file: video/zaf-video-059.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 3.8
+  source_file: MVI_6598.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6598.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera original, no grade.'
+  description: 'Short handheld fire close-up, screen edge visible.'
+  usage_rule: 'Reference only. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, fire, camera-moving]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-060
+  tier: ready-to-use
+  file: video/zaf-video-060.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 15.9
+  source_file: MVI_6599.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6599.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps (shot sideways; this copy is rotated upright). Copy kept at 25 fps.'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera original, no grade.'
+  description: 'Shot sideways and rotated upright here: the camera swings round, then settles on the poured glass, open bottle, cap and cookie stacks with the fire behind.'
+  usage_rule: 'Vertical serve cut from 00:08. The candy cane in the glass is festive styling: never present it as a recipe or a mix. Crop inside the TV screen edges. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, poured, vertical, rotated, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-061
+  tier: supporting
+  file: video/zaf-video-061.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 11.1
+  source_file: MVI_6600.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6600.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera original, no grade.'
+  description: 'Extreme close-up of the fire on screen, flames moving.'
+  usage_rule: 'Texture or transition. It is a screen: check for pixel texture first. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, fire, texture, camera-locked]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-062
+  tier: supporting
+  file: video/zaf-video-062.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 7.4
+  source_file: MVI_6601.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6601.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good mood, warm and low-lit: firelight glows on the label. The fire is a TV screen: crop so its edges never show. Camera original, no grade.'
+  description: 'Extreme close-up of the fire on screen.'
+  usage_rule: 'Texture or transition. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, fire, texture, camera-drift]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-063
+  tier: ready-to-use
+  file: video/zaf-video-063.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.6
+  source_file: MVI_6631.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6631.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree branch with fairy lights and framed Zafra photo ornaments.'
+  usage_rule: 'Christmas b-roll, story background. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tree, ornaments, lights, camera-locked]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-064
+  tier: ready-to-use
+  file: video/zaf-video-064.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 11.1
+  source_file: MVI_6633.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6633.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Framed Zafra photo ornaments among fairy lights, a slight drift.'
+  usage_rule: 'Christmas b-roll. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tree, ornaments, lights, camera-drift]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-065
+  tier: supporting
+  file: video/zaf-video-065.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 14.0
+  source_file: MVI_6639.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6639.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Handheld pass over the tree: framed Zafra ornaments, baubles, lights.'
+  usage_rule: 'Short cuts only. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tree, ornaments, camera-moving]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-066
+  tier: supporting
+  file: video/zaf-video-066.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 3.8
+  source_file: MVI_6640.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6640.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Close pass on a framed lemon-print Zafra ornament.'
+  usage_rule: 'Short cut. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tree, ornaments, camera-moving]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-067
+  tier: supporting
+  file: video/zaf-video-067.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 4.8
+  source_file: MVI_6644.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6644.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree branches with lights, framed ornaments at the bottom edge.'
+  usage_rule: 'Background. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tree, lights, camera-drift]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-068
+  tier: supporting
+  file: video/zaf-video-068.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 14.2
+  source_file: MVI_6647.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6647.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Handheld drift past framed ornaments and lights.'
+  usage_rule: 'Short cuts only. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tree, ornaments, camera-moving]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-069
+  tier: ready-to-use
+  file: video/zaf-video-069.mp4
+  type: video
+  shoot: christmas-fireside
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 3.3
+  source_file: MVI_6648.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas content 1/MVI_6648.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Two framed Zafra ornaments among lights, held.'
+  usage_rule: 'Christmas b-roll. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, fireside, tree, ornaments, lights, camera-locked]
+  product: null
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-070
+  tier: supporting
+  file: video/zaf-video-070.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.1
+  source_file: MVI_6665.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6665.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Baubles and lights with the carton''s red ribbon bottom left.'
+  usage_rule: 'Background or transition. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, ribbon, camera-drift]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-071
+  tier: supporting
+  file: video/zaf-video-071.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 7.7
+  source_file: MVI_6666.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6666.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Mirror bauble, gold bauble and star decorations in the lights.'
+  usage_rule: 'Background. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, camera-drift]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-072
+  tier: supporting
+  file: video/zaf-video-072.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 13.5
+  source_file: MVI_6681.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6681.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree close-up: gold and mirrored baubles, fairy lights twinkling. Locked camera. A pink blur crosses the top right around 00:07.'
+  usage_rule: 'Background behind type, story frames, transitions. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, lights, locked, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-073
+  tier: supporting
+  file: video/zaf-video-073.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 9.9
+  source_file: MVI_6682.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6682.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree close-up: gold and mirrored baubles, fairy lights twinkling. Locked camera.'
+  usage_rule: 'Background behind type, story frames, transitions. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, lights, locked, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-074
+  tier: supporting
+  file: video/zaf-video-074.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 16.0
+  source_file: MVI_6683.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6683.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree close-up: gold and mirrored baubles, fairy lights twinkling. Locked camera.'
+  usage_rule: 'Background behind type, story frames, transitions. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, lights, locked, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-075
+  tier: supporting
+  file: video/zaf-video-075.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 9.2
+  source_file: MVI_6684.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6684.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree close-up: gold and mirrored baubles, fairy lights twinkling. Locked camera.'
+  usage_rule: 'Background behind type, story frames, transitions. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, lights, locked, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-076
+  tier: supporting
+  file: video/zaf-video-076.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 9.8
+  source_file: MVI_6685.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6685.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree close-up: gold and mirrored baubles, fairy lights twinkling. Locked camera.'
+  usage_rule: 'Background behind type, story frames, transitions. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, lights, locked, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-077
+  tier: supporting
+  file: video/zaf-video-077.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.6
+  source_file: MVI_6687.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6687.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree close-up: gold and mirrored baubles, fairy lights twinkling. Locked camera.'
+  usage_rule: 'Background behind type, story frames, transitions. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, lights, locked, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-078
+  tier: supporting
+  file: video/zaf-video-078.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 12.4
+  source_file: MVI_6688.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6688.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree close-up: gold and mirrored baubles, fairy lights twinkling. Locked camera.'
+  usage_rule: 'Background behind type, story frames, transitions. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, lights, locked, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-079
+  tier: supporting
+  file: video/zaf-video-079.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 7.8
+  source_file: MVI_6689.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6689.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tree close-up: gold and mirrored baubles, fairy lights twinkling. Locked camera.'
+  usage_rule: 'Background behind type, story frames, transitions. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, baubles, lights, locked, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-080
+  tier: check-before-use
+  file: video/zaf-video-080.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 6.0
+  source_file: MVI_6691.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6691.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Cream gift with a cartoon-dog print, fairy lights and a star decoration, the red carton edge at the bottom.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, gift, fairy-lights, third-party-print, camera-drift]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-081
+  tier: check-before-use
+  file: video/zaf-video-081.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 10.0
+  source_file: MVI_6696.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6696.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Cream cartoon-print gift behind fairy lights, red carton edge at the bottom.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, gift, fairy-lights, third-party-print, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-082
+  tier: check-before-use
+  file: video/zaf-video-082.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 7.4
+  source_file: MVI_6700.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6700.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Cream cartoon-print gift, fairy lights over the red carton edge.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, gift, fairy-lights, third-party-print, camera-locked]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-083
+  tier: check-before-use
+  file: video/zaf-video-083.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 7.4
+  source_file: MVI_6701.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6701.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tilt down from the cartoon-print gift to the carton and a red bottle cap.'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. The last seconds avoid it. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, tilt, fairy-lights, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-084
+  tier: ready-to-use
+  file: video/zaf-video-084.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 7.8
+  source_file: MVI_6702.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6702.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tilt down from the cartoon-print gift, ending tight on the carton''s NATURALLY UPLIFTING line under fairy lights.'
+  usage_rule: 'Use only the end: the carton line under lights. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, tilt, fairy-lights, naturally-uplifting, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-085
+  tier: ready-to-use
+  file: video/zaf-video-085.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 10.3
+  source_file: MVI_6703.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6703.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Tilt down to a bottle and the carton''s NATURALLY UPLIFTING line with fairy lights.'
+  usage_rule: 'Use only the end. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, bottle, tilt, fairy-lights, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-086
+  tier: supporting
+  file: video/zaf-video-086.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 11.4
+  source_file: MVI_6711.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6711.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Low angle across red fabric: the torn-wrap carton with fairy lights, soft.'
+  usage_rule: 'Background or transition. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, red, fairy-lights, soft, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-087
+  tier: supporting
+  file: video/zaf-video-087.mp4
+  type: video
+  shoot: christmas-tree
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 7.1
+  source_file: MVI_6717.MP4
+  original: 'Emi''s computer, Desktop/christmas content 2/MVI_6717.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera original, no grade.'
+  description: 'Low angle on the torn-wrap carton on red, fairy lights, soft.'
+  usage_rule: 'Background. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, tree, carton, red, fairy-lights, soft, camera-drift]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-088
+  tier: reference-only
+  file: video/zaf-video-088.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 5.4
+  source_file: MVI_6732.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6732.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Empty gold foil backdrop with a star, the shelf edge at the top.'
+  usage_rule: 'Reference only. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, backdrop, camera-drift]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-089
+  tier: check-before-use
+  file: video/zaf-video-089.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: landscape
+  size_px: [1920, 1080]
+  duration_s: 5.4
+  source_file: MVI_6748.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6748.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Slow slide across the table: a bottle lying, gingerbread and candy-cane glasses, an upright bottle; coupes behind.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, slide, bottles, coupe, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-090
+  tier: check-before-use
+  file: video/zaf-video-090.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 11.9
+  source_file: MVI_6755.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6755.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Moves from wafers and a bottle cap past a coupe of gummies to the berries, gold backdrop.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, gummies, coupe, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-091
+  tier: check-before-use
+  file: video/zaf-video-091.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.8
+  source_file: MVI_6756.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6756.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'High-angle push towards the gummies and cookies in coupes.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, gummies, coupe, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-092
+  tier: check-before-use
+  file: video/zaf-video-092.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 6.3
+  source_file: MVI_6757.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6757.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'High angle on gummies and cookies, coupes, red ribbon.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, gummies, coupe, camera-drift]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-093
+  tier: check-before-use
+  file: video/zaf-video-093.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.7
+  source_file: MVI_6761.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6761.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Gold backdrop down to the gummies, a bottle cap and cookies.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, gummies, coupe, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-094
+  tier: check-before-use
+  file: video/zaf-video-094.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.0
+  source_file: MVI_6779.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6779.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Panettone top with flutes behind, gold backdrop.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, panettone, flutes, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-095
+  tier: check-before-use
+  file: video/zaf-video-095.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.6
+  source_file: MVI_6785.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6785.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Pan across grouped bottles and an empty flute, panettone corner.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, flutes, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-096
+  tier: check-before-use
+  file: video/zaf-video-096.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 9.3
+  source_file: MVI_6786.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6786.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Starts on an empty champagne flute, moves to a bottle neck.'
+  usage_rule: 'Flutes imply alcohol. Use only the end. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, flutes, bottle, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-097
+  tier: ready-to-use
+  file: video/zaf-video-097.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.6
+  source_file: MVI_6793.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6793.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Push in on two bottle caps and shoulders, a flute at the right edge early on.'
+  usage_rule: 'Use only the end: caps and liquid, no flute. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, caps, bottles, push-in, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-098
+  tier: reference-only
+  file: video/zaf-video-098.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 12.7
+  source_file: MVI_6794.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6794.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Fast handheld moves over caps, a lying flute, bottles and the panettone.'
+  usage_rule: 'Reference only (fast, flute). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, fast, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-099
+  tier: check-before-use
+  file: video/zaf-video-099.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.4
+  source_file: MVI_6795.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6795.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Flute and bottles, then two bottle shoulders close.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, bottles, flutes, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-100
+  tier: check-before-use
+  file: video/zaf-video-100.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.5
+  source_file: MVI_6797.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6797.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'A flute lying among saffron threads, bottles and a bonbon.'
+  usage_rule: 'Flutes imply alcohol. Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, flutes, saffron-threads, bottles, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-101
+  tier: check-before-use
+  file: video/zaf-video-101.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 6.1
+  source_file: MVI_6804.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6804.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Tilt down from the gold backdrop to red bottle caps and a coupe of crisps.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, caps, crisps, coupe, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-102
+  tier: check-before-use
+  file: video/zaf-video-102.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.5
+  source_file: MVI_6805.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6805.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Gold backdrop down to bottle caps and crisps in a coupe.'
+  usage_rule: 'Stemmed coupes or flutes in frame: the brand book bans stemmed glassware. Use only crops without them, or once Zafra OKs coupes used as food bowls (_gaps.md 50). December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, caps, crisps, coupe, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-103
+  tier: ready-to-use
+  file: video/zaf-video-103.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 13.4
+  source_file: MVI_6806.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6806.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Top-down drift over crisps in a glass bowl on red cloth, a cap and olives at the edges.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, crisps, red, camera-drift]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-video-104
+  tier: ready-to-use
+  file: video/zaf-video-104.mp4
+  type: video
+  shoot: christmas-hosting
+  orientation: portrait
+  size_px: [1080, 1920]
+  duration_s: 8.6
+  source_file: MVI_6807.MP4
+  original: 'Emi''s computer, Desktop/Zafra christmas hosting/MVI_6807.MP4'
+  source_spec: 'Canon, 1920x1080, 25 fps. Copy kept at 25 fps.'
+  brand_book_fit: 'Fair. A generous hosted table (the hospitality scene the brand book asks for), but stemmed coupes and flutes break the book''s no-stemmed-glassware rule. Gold foil backdrop reflects the room. Camera original, no grade.'
+  description: 'Top-down pass over crisps and olives in glass bowls on red, a cap below.'
+  usage_rule: 'Shot from above, so the coupes read as bowls (no stems): keep crops overhead. December festive content only (Christmas imagery: see _gaps.md 50).'
+  tags: [christmas, hosting, top-down, crisps, olives, red, camera-moving]
+  product: zafra-saffron
+  pillar: modern-ritual
+  used_in: []
+  times_used: 0
+  last_used: null
