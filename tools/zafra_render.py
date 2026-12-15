@@ -202,7 +202,9 @@ def editorial_png(e, size, tmp):
     if cur:
         lines.append(cur)
     lh = int(e.get('body_size', 30) * 1.3)
-    block_h = max(lh * len(lines), lh)
+    stack = e.get('stack') and e.get('label')   # "stack": true puts the body under the label at the margin (narrow calm corners)
+    gap = int(lh * 1.35) if stack else 0
+    block_h = max(lh * len(lines), lh) + gap
     y_anchor = int(size[1] * e.get('y', 0.92))
     y0 = y_anchor if e.get('top') else y_anchor - block_h
     col = e.get('color', '#FFF9DA')
@@ -211,10 +213,10 @@ def editorial_png(e, size, tmp):
         lab = e['label'].upper()
         lw = draw_mixed(d, (margin, y0), lab, lf, col)
         boxes.append((margin, y0, int(margin + lw), y0 + lh))
-    x_body = col_x if e.get('label') else margin
+    x_body = margin if (stack or not e.get('label')) else col_x
     for i, l in enumerate(lines):
-        bw = draw_mixed(d, (x_body, y0 + i * lh), l, bf, col)
-        boxes.append((x_body, y0 + i * lh, int(x_body + bw), y0 + (i + 1) * lh))
+        bw = draw_mixed(d, (x_body, y0 + gap + i * lh), l, bf, col)
+        boxes.append((x_body, y0 + gap + i * lh, int(x_body + bw), y0 + gap + (i + 1) * lh))
     e['_boxes'] = boxes
     out = os.path.join(tmp, 'editorial.png')
     canvas.save(out)
