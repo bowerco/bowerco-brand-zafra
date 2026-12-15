@@ -303,6 +303,19 @@ def render(recipe_path, log=False):
         sp = os.path.join(tmp, 'scrim.png')
         g.save(sp)
         overlays.append((sp, '0:0', 0))
+    for k, rl in enumerate(r.get('logos', [])):
+        # Extra logo files (PNG or SVG), e.g. a retailer: {"file": "retailers/snoonu-logo-white.png", "width": 300, "x": 0.5, "y": 0.9}
+        f = rl['file']
+        if 'red' in f and 'cream' not in f:
+            sys.exit('No red logos on imagery.')
+        if f.endswith('.svg'):
+            png = svg_png(f, rl.get('width', 300), tmp)
+        else:
+            im = Image.open(os.path.join(ROOT, 'assets/logos', f)).convert('RGBA')
+            w = rl.get('width', 300)
+            png = os.path.join(tmp, f'rlogo{k}.png')
+            im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(png)
+        overlays.append((png, f"W*{rl.get('x', 0.5)}-w/2:H*{rl.get('y', 0.5)}-h/2", 0))
     lg = r.get('logo')
     if lg:
         png = svg_png(lg.get('file', 'zafra-logo-cream.svg'), lg.get('width', 440), tmp)

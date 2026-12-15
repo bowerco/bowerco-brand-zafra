@@ -4,7 +4,7 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 
 | Folder | What | Count |
 |---|---|---|
-| `logos/` | Wordmark in 6 versions (SVG, PDF, EPS, PNG) | 23 files |
+| `logos/` | Wordmark in 6 versions (SVG, PDF, EPS, PNG); `retailers/` holds stockist logos (Snoonu) | 23 + 2 files |
 | `fonts/` | Euclid Flex (licensed, 10 incl. italics), Acumin Variable Concept, 29LT Bukra (Arabic headlines), Rubik (Arabic body, OFL) | 10 + 1 + 6 + 4 |
 | `photos/` | Web copies, long edge 2048 px (ids run to 164, no 090) | 163 |
 | `photos/masters/` | Full-resolution studio stills for tight crops (002 to 005) | 4 |

@@ -5970,9 +5970,10 @@ assets:
   tags: [reel, edited, tennis, court, carton, four-pack, hand, locked]
   product: zafra-saffron
   pillar: where-to-find-us
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"
 - id: zaf-video-054
   tier: reference-only
   file: video/zaf-video-054.mp4
@@ -6112,6 +6113,20 @@ assets:
   tags: [packshot, four-pack, carton, bottle, cut-out]
   product: zafra-saffron
   pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+
+# Retailer logos (third-party marks). Use only on where-to-buy slides and stories, unaltered, white on imagery or the red tile as supplied.
+- id: zaf-logo-snoonu
+  tier: support
+  file: logos/retailers/snoonu-logo-white.png
+  type: logo
+  shoot: retailer
+  source_file: 'Snoonu logo from Emi, 2026-12-14 (red tile saved as logos/retailers/snoonu-logo-red.png)'
+  description: 'Snoonu wordmark in white, cut out from the supplied red tile.'
+  usage_rule: 'Where-to-buy content only (Oman). Never recoloured, stretched or locked up with the Zafra logo. White on calm, deep areas.'
+  tags: [logo, retailer, snoonu, oman]
   used_in:
   - content/drafts/carousel-now-in-oman.md
   times_used: 1

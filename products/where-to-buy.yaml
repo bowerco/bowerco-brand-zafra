@@ -26,6 +26,7 @@ uae:
 oman:
   delivery_apps:
     - name: "Snoonu"
+      logo: "assets/logos/retailers/snoonu-logo-white.png"   # red tile: snoonu-logo-red.png
       link: null   # TODO: product link
       since: "2026-12-14"
       note: "Officially launched and on sale (Emi, 2026-12-14). The earlier free-bottle-with-every-order promo has ended: never mention it."
