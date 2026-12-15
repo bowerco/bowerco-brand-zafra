@@ -11,7 +11,7 @@ assets_used: [zaf-ig-030, zaf-logo-snoonu]
 status: draft
 version: 1
 rules_check: "./check: see below. checks/rules.md: facts from products/where-to-buy.yaml (Snoonu, Oman); no claims; licensed fonts; text inside the 250 px safe zone. Frame 1 upscaled 2x from the 1080 px export: holds at phone size, slightly soft. Viewed at phone size."
-media: content/drafts/media/story-now-in-oman/ frame-01.jpg, frame-02.jpg, frame-03.jpg, overview-mock.jpg (preview with the sticker and the shared post; not for posting)
+media: content/drafts/media/story-now-in-oman/ frame-01.jpg, frame-02.jpg, frame-03.jpg, overview-stories.jpg (frames 1 and 2, sticker shown), frame-02-with-link-preview.jpg, overview-mock.jpg (previews; not for posting). Shared to Drive 2026-12-14.
 recipe_files: tools/recipes/s-now-in-oman-1.json to -3.json
 ---
 
