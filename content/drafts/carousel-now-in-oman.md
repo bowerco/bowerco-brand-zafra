@@ -9,7 +9,7 @@ date: 2026-12-16
 source_idea: I-016
 assets_used: [zaf-ig-030, zaf-video-048, zaf-ig-032, zaf-logo-snoonu, zaf-pack-007]
 status: draft
-version: 6
+version: 7
 rules_check: "./check: see below. checks/rules.md: every fact from brand/facts.md and products/where-to-buy.yaml (Snoonu added 2026-12-14); no size stated (180/190 ml open); no prices; licensed Euclid Flex and Acumin. Slide 4 text contrast 3.0:1 (coral), readable at phone size. Viewed at phone size."
 media: content/drafts/media/carousel-now-in-oman/ slide-01.jpg, slide-02.mp4 (5 s), slide-03.jpg, slide-04.jpg, alt-slide-04-with-product.jpg, overview.jpg
 recipe_files: tools/recipes/c-now-in-oman-1.json to -5.json
@@ -32,12 +32,10 @@ Body: A sparkling saffron drink made with 36 mg of saffron, rose water and lemon
 ## Slide 3 (ingredient, photo)
 Visual: zaf-ig-032, crop 768:960:0:0 (above the post's old copy). Macro of the saffron threads rising out of the crocus, purple and gold. Text stacked in the calm purple petal, bottom left. Upscaled 1.4x.
 Label: NATURALLY UPLIFTING
-Body: Genuine saffron, not just flavouring, for a calm, uplifting feeling in every sip.
+Body: Made with 36 mg of genuine saffron, not flavouring.
 
 ## Slide 4 (colour field, flat Royal Saffron Violet #94167e)
-Visual: no image. ORDER ON (tracked, small) over the Snoonu logo in white, centred. Alternative with the four-pack packshot: alt-slide-04-with-product.jpg (zaf-pack-007).
-Label: IN OMAN
-Body: Also at Hypermax, Lulu and Makkah.
+Visual: no image. ORDER ON (tracked, small) over the Snoonu logo in white, centred. No other text. Alternative with the four-pack packshot: alt-slide-04-with-product.jpg (zaf-pack-007).
 
 ## Caption
 Zafra has arrived in Oman.
@@ -45,9 +43,10 @@ Zafra has arrived in Oman.
 CTA: TODO
 #Zafra #Oman
 
-Alt text: 1 A bottle of Zafra on a deep red background, with the words Now in Oman. 2 Zafra poured over ice and lemon in a ribbed glass. 3 Close-up of saffron threads in a purple crocus flower. 4 Order on Snoonu, on violet.
+Alt text: 1 A bottle of Zafra on a deep red background, with the words Now in Oman. 2 Zafra poured over ice and lemon in a ribbed glass. 3 Close-up of saffron threads in a purple crocus flower. 4 The words Order on Snoonu with the Snoonu logo, on violet.
 
 ## Notes for review
+- Slide 3 "not flavouring" (Emi's wording) describes the saffron; the drink also lists natural lemon flavour, so the brand-fact form is "not just flavouring" if Zafra prefers the stricter line.
 - Research line requested for slide 3 ("research suggests saffron can be naturally uplifting, with several clinical studies showing mood-lifting benefits for low mood"): BLOCKED. Needs Zafra's written approval and a UAE and Oman regulatory OK (_gaps.md 42); "clinical", "low mood" and "mood-lifting" are outside the approved lines. Slide 3 uses approved wording until then.
 - Cover chosen with Emi 2026-12-14 after desert, sea and studio options: a real photo, zoomed in, over the rendered packshot.
 - CTA waits on Zafra's approved lines (`_gaps.md` 15). Suggested: "Order on Snoonu", pending approval.
