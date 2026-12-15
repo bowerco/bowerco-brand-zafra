@@ -43,8 +43,7 @@ No other formats. No single posts except giveaways. No newsletter yet.
 - **One source, many pieces.** Start from `assets/reuse-ideas.md` and `assets/video-clips.yaml`; see `templates/repurpose.md`.
 - **Render every piece with `tools/zafra_render.py`** from a JSON recipe. It applies the grade, the logo files, the type and the carousel text layout, and refuses full-frame and red-logo-on-photo renders.
 - Logos only from `assets/logos/`: cream or yellow on imagery, never red on imagery, never on top of the label's own wordmark. Never type the wordmark in a font.
-- **On-screen text is always cream (#FFF9DA) or white.** Titles and labels in Euclid Flex ALL CAPS, one size each. Body in Acumin (Euclid Flex Regular until the files arrive).
-- The fonts in `assets/fonts/euclid-flex-TRIAL/` are a trial: drafts only. **Nothing set in them is posted or sent out** until the licensed files replace them.
+- **On-screen text is always cream (#FFF9DA) or white.** Titles and labels in Euclid Flex ALL CAPS, one size each. Body in Acumin Variable Concept (Regular). Licensed files in `assets/fonts/` (received 2026-12-14).
 - **Look at every render** at phone size before it goes to review.
 
 ## Assets

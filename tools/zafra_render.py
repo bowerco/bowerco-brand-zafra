@@ -20,7 +20,8 @@ Recipe (JSON):
     {"asset": "zaf-video-007", "use_master": true,         # or "file": "assets/..."
      "in": 1.0, "out": 9.5,                                # seconds (videos). For a still from video: "at": 3.7
      "crop": "900:1600:760:1130",                          # w:h:x:y in the source pixels, held
-     "stabilize": false}                                   # only for small handheld drift: check the result
+     "stabilize": false,                                   # only for small handheld drift: check the result
+     "bg": "#b50029"}                                      # cut-out packshots only: flat brand colour behind the PNG
     # a photo as a cut inside a video: {"asset": "zaf-ig-040", "hold": 0.6, "crop": "..."}
   ],
   "logo": {"file": "zafra-logo-cream.svg", "width": 440, "y": 0.5, "on": "all"},   # or null. on: all | last
@@ -31,15 +32,20 @@ Recipe (JSON):
 }
 Editorial block (Rhode-style text system, templates/carousel.md): the label sits at the left margin in Euclid Flex caps,
 the body runs in a column starting at `col` (share of the width), bottom-aligned at `y`. Set "top": true to hang it
-from `y` instead (product stills with space at the top). Body font: Acumin when its files arrive, Euclid Flex Regular
-(sentence case) until then.
+from `y` instead (product stills with space at the top). Body font: Acumin Variable Concept, Regular,
+sentence case.
 """
 import json, os, re, subprocess, sys, tempfile, datetime
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 GRADE = 'eq=contrast=0.95:saturation=0.95:gamma=1.02,colorbalance=rs=0.03:bs=-0.03:rm=0.02:bm=-0.02'
-FONT_DIR = os.path.join(ROOT, 'assets/fonts/euclid-flex-TRIAL')   # swap to licensed files when they arrive
+FONT_DIR = os.path.join(ROOT, 'assets/fonts/euclid-flex')   # licensed Euclid Flex (received 2026-12-14)
+
+
+def euclid(weight, size):
+    w = {'Semibold': 'SemiBold'}.get(weight, weight)
+    return ImageFont.truetype(os.path.join(FONT_DIR, f'EuclidFlex{w}.ttf'), size)
 MIN_CROP_W = 800          # below this the upscale goes soft (brand/visual.md quality floor)
 FPS = 30
 
@@ -94,8 +100,9 @@ def svg_png(name, width, tmp):
 
 
 TEXT_COLOURS = {'#FFF9DA', '#FFFFFF'}
-# The Euclid Flex TRIAL draws most punctuation as a dot (only . and , work). Until the licensed files arrive,
-# these characters are drawn from Rubik so drafts read correctly.
+BG_COLOURS = {'#b50029', '#94167e', '#f5471c', '#d44ab6', '#ffc13c'}   # brand colour fields for packshots (brand/tokens.json)
+
+# Legacy: only applies to a font path containing TRIAL (the trial files were removed 2026-12-14).
 TRIAL_MISSING = set('?!:;&%()/+"@#')
 FALLBACK_FONT = os.path.join(ROOT, 'assets/fonts/Rubik-VariableFont_wght.ttf')
 
@@ -134,7 +141,7 @@ def mixed_len(d, text, font):
 def text_png(t, size, tmp):
     if t.get('color', '#FFF9DA').upper() not in TEXT_COLOURS:
         sys.exit('On-screen text is always cream (#FFF9DA) or white (#FFFFFF).')
-    font = ImageFont.truetype(os.path.join(FONT_DIR, f"EuclidFlexTRIAL-{t.get('weight', 'Medium')}.otf"), t.get('size', 64))
+    font = euclid(t.get('weight', 'Medium'), t.get('size', 64))
     canvas = Image.new('RGBA', tuple(size), (0, 0, 0, 0))
     d = ImageDraw.Draw(canvas)
     lines = [l.upper() for l in t['lines']]
@@ -156,7 +163,7 @@ def text_png(t, size, tmp):
     return out
 
 
-BODY_FONT = os.path.join(ROOT, 'assets/fonts/acumin/Acumin-Regular.otf')   # swap in when Zafra sends Acumin
+BODY_FONT = os.path.join(ROOT, 'assets/fonts/acumin/AcuminVariableConcept.otf')   # licensed Acumin Variable Concept (2026-12-14)
 
 
 def editorial_png(e, size, tmp):
@@ -165,9 +172,10 @@ def editorial_png(e, size, tmp):
     for k in ('label', 'body'):
         if '\u2014' in e.get(k, ''):
             sys.exit('No em dashes.')
-    lf = ImageFont.truetype(os.path.join(FONT_DIR, 'EuclidFlexTRIAL-Medium.otf'), e.get('label_size', 30))
-    bpath = BODY_FONT if os.path.exists(BODY_FONT) else os.path.join(FONT_DIR, 'EuclidFlexTRIAL-Regular.otf')
+    lf = euclid('Medium', e.get('label_size', 30))
+    bpath = BODY_FONT
     bf = ImageFont.truetype(bpath, e.get('body_size', 30))
+    bf.set_variation_by_name('Regular')
     canvas = Image.new('RGBA', tuple(size), (0, 0, 0, 0))
     d = ImageDraw.Draw(canvas)
     margin = int(size[0] * 0.06)
@@ -197,8 +205,6 @@ def editorial_png(e, size, tmp):
         bw = draw_mixed(d, (x_body, y0 + i * lh), l, bf, col)
         boxes.append((x_body, y0 + i * lh, int(x_body + bw), y0 + (i + 1) * lh))
     e['_boxes'] = boxes
-    if bpath != BODY_FONT:
-        print('NOTE: body set in Euclid Flex Regular until the Acumin files arrive.')
     out = os.path.join(tmp, 'editorial.png')
     canvas.save(out)
     return out
@@ -215,6 +221,16 @@ def render(recipe_path, log=False):
     parts = []
     for n, seg in enumerate(r['segments']):
         src = source_path(seg, index)
+        if seg.get('bg'):
+            # Cut-out packshots (assets/packshots, transparent PNG) placed on a flat brand colour: {"bg": "#b50029"}
+            if seg['bg'].lower() not in BG_COLOURS:
+                sys.exit(f"bg must be a brand colour from brand/tokens.json: {sorted(BG_COLOURS)}")
+            im = Image.open(src).convert('RGBA')
+            pad = int(max(im.size) * seg.get('pad', 0))   # "pad": 0.2 adds colour field around the cut-out (crop in source + pad px)
+            flat = Image.new('RGBA', (im.width + 2 * pad, im.height + 2 * pad), seg['bg'])
+            flat.alpha_composite(im, (pad, pad))
+            src = os.path.join(tmp, f'bg{n}.png')
+            flat.convert('RGB').save(src)
         sw, sh, dur = probe(src)
         check_crop(seg, sw, sh, size)
         chain = []

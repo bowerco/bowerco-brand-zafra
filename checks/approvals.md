@@ -10,7 +10,7 @@
 
 ## Flow
 1. Bower drafts in `content/drafts/` (media in `content/drafts/media/<piece>/`), runs `./check` and `checks/rules.md`.
-2. **Fonts:** while only the Euclid Flex trial is in the repo, nothing with headline type is sent to Zafra (trial licence). Send pieces without type, or wait for the licensed files.
+2. **Fonts:** licensed files are in (2026-12-14). Anything rendered with the old trial files is re-rendered before it is sent.
 3. Only drafts with no FAIL go to review. BLOCKED items go with the open question attached.
 4. Reviewer replies: **OK**, **OK with edits** (edits written inline), or **Change request**.
 5. Change request: Bower edits, re-runs checks, bumps `version`, resends.

@@ -3,7 +3,7 @@
 # (Nov 2026) and links from Emi. TODO: direct product links for every stockist,
 # and which ones carry the four-pack.
 
-valid_as_of: "2026-11-18"
+valid_as_of: "2026-12-14"   # Snoonu (Oman) added 2026-12-14
 
 uae:
   delivery_apps:
@@ -24,6 +24,11 @@ uae:
     - "Sharjah Coop"
 
 oman:
+  delivery_apps:
+    - name: "Snoonu"
+      link: null   # TODO: product link
+      since: "2026-12-14"
+      note: "Officially launched and on sale (Emi, 2026-12-14). The earlier free-bottle-with-every-order promo has ended: never mention it."
   stores:
     - "Hypermax"
     - "Lulu"

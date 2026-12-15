@@ -5,9 +5,10 @@ Everything here is indexed in `assets/index.yaml` (description, usage rule, bran
 | Folder | What | Count |
 |---|---|---|
 | `logos/` | Wordmark in 6 versions (SVG, PDF, EPS, PNG) | 23 files |
-| `fonts/` | Euclid Flex TRIAL (drafts only), Rubik (Arabic body, web fallback, OFL) | 5 + 4 |
+| `fonts/` | Euclid Flex (licensed, 10 incl. italics), Acumin Variable Concept, 29LT Bukra (Arabic headlines), Rubik (Arabic body, OFL) | 10 + 1 + 6 + 4 |
 | `photos/` | Web copies, long edge 2048 px (ids run to 164, no 090) | 163 |
 | `photos/masters/` | Full-resolution studio stills for tight crops (002 to 005) | 4 |
+| `packshots/` | Rendered front-on packshots, 4000 px (bottle, four-pack, 24-case), mostly cut out. From Emi 2026-12-14 | 7 |
 | `video/` | H.264, 1080p, 30 fps, sound kept | 54 |
 | `video/masters/` | Full-resolution copies for tight crops (zaf-video-007 and 045, 4K) | 2 |
 | `instagram/` | Past @drinkzafra posts and reels, as posted | 42 |

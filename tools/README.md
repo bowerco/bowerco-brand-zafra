@@ -16,6 +16,7 @@ python3 tools/zafra_render.py tools/recipes/r2-desert-camels.json --log
 | `r2-beach-shoreline-tight.json` | World reel, the reference crop (label is the logo) |
 | `r2-desert-camels.json` | World reel with the cream logo |
 | `c-slide-editorial.json` | Carousel inside slide: label + body |
+| `c-now-in-oman-5.json` | Cut-out packshot on a brand colour (`bg`, `pad`) |
 
 What it enforces:
 - every segment is a held crop in the output ratio (no full-frame clips, no animated zoom); warning under 800 px source width

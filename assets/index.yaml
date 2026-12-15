@@ -4490,9 +4490,10 @@ assets:
   original: Sent by Emi in chat (2026-11-18)
   product: null
   pillar: heritage-not-hype
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"
 - id: zaf-video-043
   tier: ready-to-use
   file: video/zaf-video-043.mp4
@@ -4542,9 +4543,10 @@ assets:
   - no-product
   product: null
   pillar: saffron-explained
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"
 - id: zaf-video-045
   tier: ready-to-use
   file: video/zaf-video-045.mp4
@@ -5157,9 +5159,10 @@ assets:
   tags: [studio, hero, product, carton, four-pack, stack, cream]
   product: zafra-saffron
   pillar: where-to-find-us
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"
 - id: zaf-photo-128
   tier: hero
   file: photos/zaf-photo-128.jpg
@@ -5866,9 +5869,10 @@ assets:
   tags: [studio, serve, pour, glass, lemon, coral, slow-motion-source, locked]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"
 - id: zaf-video-049
   tier: hero
   file: video/zaf-video-049.mp4
@@ -5989,3 +5993,126 @@ assets:
   used_in: []
   times_used: 0
   last_used: null
+
+# Packshots (rendered, from Emi 2026-12-14). Front-on, cut out or on white. Fill the brand-book packshot gap.
+# Use on a flat brand colour with the render kit's "bg" option; the label is the logo, so no logo on top.
+- id: zaf-pack-001
+  tier: hero
+  file: packshots/zaf-pack-001.png
+  type: photo
+  shoot: packshot-render
+  orientation: square
+  size_px: [4000, 4000]
+  source_file: 'Zafra-190ml-Packshot-vC01-NoBackground.png'
+  brand_book_fit: 'Strong. Front-on packshot, label flat and readable (the brand book asks for these). Rendered, not photographed: pair with real photography in feed.'
+  description: 'Front-on bottle packshot, cut out (transparent background). Label flat, large and readable.'
+  usage_rule: 'Carousel product still and story frames on a flat brand colour (render with "bg"), retailer listings, decks. Never on a pale field under cream text.'
+  tags: [packshot, bottle, front-on, cut-out]
+  product: zafra-saffron
+  pillar: quiet-saffron-luxury
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-pack-002
+  tier: hero
+  file: packshots/zaf-pack-002.jpg
+  type: photo
+  shoot: packshot-render
+  orientation: square
+  size_px: [2576, 2576]
+  source_file: 'Zafra-190ml-Packshot-vC01.jpg'
+  brand_book_fit: 'Strong. Front-on packshot, label flat and readable (the brand book asks for these). Rendered, not photographed: pair with real photography in feed.'
+  description: 'Front-on bottle packshot on white.'
+  usage_rule: 'Retailer and delivery-app listings, decks, website. Not for cream text (white background): use zaf-pack-001 on a colour for social.'
+  tags: [packshot, bottle, front-on, white]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-pack-003
+  tier: hero
+  file: packshots/zaf-pack-003.png
+  type: photo
+  shoot: packshot-render
+  orientation: square
+  size_px: [4000, 4000]
+  source_file: 'Zafra_180ml_4x_Box_vC01.png'
+  brand_book_fit: 'Strong. Front-on packshot, label flat and readable (the brand book asks for these). Rendered, not photographed: pair with real photography in feed.'
+  description: 'Four-pack carton alone, three-quarter view, cut out.'
+  usage_rule: 'Where-to-buy and giveaway slides on a flat brand colour. Carton shows no size from the front.'
+  tags: [packshot, four-pack, carton, cut-out]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-pack-004
+  tier: hero
+  file: packshots/zaf-pack-004.png
+  type: photo
+  shoot: packshot-render
+  orientation: square
+  size_px: [4000, 4000]
+  source_file: 'Zafra_180ml_24x_Carton_vC01.png'
+  brand_book_fit: 'Strong. Front-on packshot, label flat and readable (the brand book asks for these). Rendered, not photographed: pair with real photography in feed.'
+  description: '24-bottle shipping carton, cut out. Prints 24 X 180 ML.'
+  usage_rule: 'Trade only: retailer and distributor decks, sell sheets. Not for consumer social. Size on the carton: see _gaps.md 18.'
+  tags: [packshot, case, 24, trade, cut-out]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-pack-005
+  tier: hero
+  file: packshots/zaf-pack-005.png
+  type: photo
+  shoot: packshot-render
+  orientation: square
+  size_px: [3984, 3984]
+  source_file: 'Zafra-24x-Box-with-Bottle.png'
+  brand_book_fit: 'Strong. Front-on packshot, label flat and readable (the brand book asks for these). Rendered, not photographed: pair with real photography in feed.'
+  description: '24-bottle shipping carton with a bottle in front, cut out.'
+  usage_rule: 'Trade only: retailer and distributor decks, sell sheets. Not for consumer social.'
+  tags: [packshot, case, 24, trade, bottle, cut-out]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-pack-006
+  tier: hero
+  file: packshots/zaf-pack-006.png
+  type: photo
+  shoot: packshot-render
+  orientation: square
+  size_px: [4000, 4000]
+  source_file: 'Zafra-180ml-4x-Box-vC02.png'
+  brand_book_fit: 'Strong. Front-on packshot, label flat and readable (the brand book asks for these). Rendered, not photographed: pair with real photography in feed.'
+  description: 'Four-pack carton with four bottles in front, cut out. The carton side reads 4 X 18.. (partly hidden).'
+  usage_rule: 'Where-to-buy and giveaway slides on a flat brand colour (the giveaway prize). State no size in copy until _gaps.md 18 is closed.'
+  tags: [packshot, four-pack, carton, bottles, cut-out]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in: []
+  times_used: 0
+  last_used: null
+- id: zaf-pack-007
+  tier: hero
+  file: packshots/zaf-pack-007.png
+  type: photo
+  shoot: packshot-render
+  orientation: square
+  size_px: [4000, 4000]
+  source_file: 'Zafra-180ml-4x-Box-vC05-Single-Bottle.png'
+  brand_book_fit: 'Strong. Front-on packshot, label flat and readable (the brand book asks for these). Rendered, not photographed: pair with real photography in feed.'
+  description: 'Four-pack carton with one bottle in front, cut out. Label large and readable.'
+  usage_rule: 'Carousel product still, where-to-buy stories, giveaway how-to-enter, on a flat brand colour (render with "bg").'
+  tags: [packshot, four-pack, carton, bottle, cut-out]
+  product: zafra-saffron
+  pillar: where-to-find-us
+  used_in:
+  - content/drafts/carousel-now-in-oman.md
+  times_used: 1
+  last_used: "2026-12-14"

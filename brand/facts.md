@@ -85,6 +85,7 @@ Best served chilled or over ice.
 - Sharjah Coop
 
 **Oman**
+- Snoonu (delivery app, launched 2026-12-14)
 - Hypermax
 - Lulu
 - Makkah

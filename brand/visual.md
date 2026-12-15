@@ -64,11 +64,10 @@ Readability for documents and the website only (WCAG, Bower check; social on-scr
 
 Type should read calm, refined and human: headline for character, text for ease. Keep layouts airy; fewer styles, better chosen.
 
-- **Euclid Flex** (headlines, short leads, buttons, labels). Weights Light, Regular, Medium, SemiBold, Bold. **ALL CAPS for every headline, title and button.** Short intros may be Euclid Flex at large sizes (20 to 35 pt), 2 to 5 lines max. *Trial files in `assets/fonts/euclid-flex-TRIAL/` (2026-11-20): use them for every draft so type is consistent, but nothing set in them may be published or sent out until the licensed files arrive (Zafra holds the licence).*
-- **Acumin Variable Concept** (body: carousel body text, captions on graphics, small text). *Files not supplied yet* (Adobe Fonts). Until they arrive, drafts set body in Euclid Flex Regular, sentence case, and flag it.
-- **Arabic pairings:** 29LT Bukra (headlines), **Rubik** (body; files in `assets/fonts/`, free OFL licence). Our content is English only, so Rubik is only for Arabic text.
+- **Euclid Flex** (headlines, short leads, buttons, labels). Weights Light, Regular, Medium, SemiBold, Bold. **ALL CAPS for every headline, title and button.** Short intros may be Euclid Flex at large sizes (20 to 35 pt), 2 to 5 lines max. Licensed files in `assets/fonts/euclid-flex/` (from Zafra, 2026-12-14).
+- **Acumin Variable Concept** (body: carousel body text, captions on graphics, small text). File in `assets/fonts/acumin/` (from Zafra, 2026-12-14). Set to the Regular instance, normal width.
+- **Arabic pairings:** 29LT Bukra (headlines; files in `assets/fonts/bukra/`), **Rubik** (body; files in `assets/fonts/`, free OFL licence). Our content is English only, so Rubik is only for Arabic text.
 - One headline size and one text size per layout. Generous spacing; no cramped paragraphs.
-- Trial fonts: drafts only. Nothing set in the trial files is posted or sent out until the licensed files replace them.
 
 ## Photography and film
 

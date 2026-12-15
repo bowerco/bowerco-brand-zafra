@@ -59,16 +59,15 @@ colors:
 fonts:
   heading:
     family: "Euclid Flex"   # brand book: headlines, short leads, buttons, labels
-    files: "assets/fonts/euclid-flex-TRIAL/EuclidFlexTRIAL-<Weight>.otf"
-    license: "TRIAL"        # testing only: nothing made with it may be published or sent out. Swap for licensed files.
+    files: "assets/fonts/euclid-flex/EuclidFlex<Weight>.ttf"   # licensed files from Zafra (2026-12-14), italics included
+    license: "licensed"
     weights: ["Light", "Regular", "Medium", "SemiBold", "Bold"]
     case: "uppercase"       # ALL CAPS for every headline, title and button
-    fallback: "Rubik"       # web build only, until Euclid Flex is licensed
   body:
-    family: "Acumin Variable Concept"   # brand book: body, long reads, small text, UI. Adobe Fonts. Files: TODO
+    family: "Acumin Variable Concept"   # brand book: body, long reads, small text, UI. File: assets/fonts/acumin/AcuminVariableConcept.otf (2026-12-14), set to Regular
     fallback: "Rubik"
   arabic:
-    heading: "29LT Bukra"
+    heading: "29LT Bukra"     # files in assets/fonts/bukra/ (2026-12-14)
     body: "Rubik"           # files in assets/fonts/ (OFL). Our content is English only.
   layout:
     max_headline_sizes: 1

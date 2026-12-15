@@ -41,7 +41,7 @@ The single biggest gap: **moving macros on a plain seamless.** One studio day fi
 | Ingredient: saffron | Have | zaf-ig-004, 014, 029 to 033, zaf-video-043, 044, zaf-photo-001 crop | Instagram copies are 1080 px: crop gently |
 | Ingredient: lemon | Have | zaf-photo-001 (full lemon bed), zaf-ig-016 | |
 | Ingredient: rose water | **Missing** | zaf-photo-001 has a rose, not rose water | Need: drops, a small glass bottle, a ripple in a dish |
-| Product still | Have | zaf-ig-040 (label macro), zaf-photo-004 (full-res), 002, zaf-ig-013 (fridge), zaf-ig-041 (stack, whole frame only), zaf-ig-030 | A front-on packshot on a plain field is still missing |
+| Product still | Have | zaf-ig-040 (label macro), zaf-photo-004 (full-res), 002, zaf-ig-013 (fridge), zaf-ig-041 (stack, whole frame only), zaf-ig-030 | Front-on packshots: zaf-pack-001, 006, 007 on a brand colour (render `bg`), received 2026-12-14 |
 | Four-pack | Have | zaf-photo-126 (carton and four bottles), 127, 128 (bottle across the carton), 133 to 136, zaf-video-053 (court) | Carton reads 4 X 180 ML: see `_gaps.md` 18 |
 | Heritage: produced in Italy | Have | Factory photos 006 to 022, videos 008 to 029 | Supporting frames, crop on red caps and glass |
 | Heritage: born in Dubai | **Missing** | | Need: a held Dubai shot (skyline at golden hour, a majlis setting, a doorway) |
@@ -77,7 +77,7 @@ The single biggest gap: **moving macros on a plain seamless.** One studio day fi
 
 ## Missing, in order of impact
 1. Moving macros on seamless: bubbles rising, pour over ice, threads falling, saffron bleeding into water, lemon cut, rose water drops (product reel, carousel loops, colour fields)
-2. Hero packshot: one bottle upright and centred on coral and on cream (product reel hero, product still)
+2. ~~Hero packshot~~ Rendered front-on packshots received 2026-12-14 (`assets/packshots/`, zaf-pack-001 to 007): use them on a brand colour for product stills. Still wanted: a photographed packshot on coral, for product reels
 3. Four-pack styled in studio (giveaways, retailer stories, gifting)
 4. Real person drinking Zafra, fixed camera (carousel)
 5. Bottle in a hand against coloured fabric (carousel cover)

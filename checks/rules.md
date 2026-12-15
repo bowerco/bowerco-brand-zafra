@@ -29,7 +29,7 @@ Run `./check` first: it enforces `brand/rules.yaml` (items marked [auto]). Then 
 18. **Zoomed in, label readable** when the product is in frame, movement right next to it.
 19. **On-screen text** cream (#FFF9DA) or white only, Euclid Flex caps for titles and labels, one size each.
 20. **Logo:** a file from `assets/logos/`, cream or yellow on imagery, never red on imagery, never on top of the label's own wordmark.
-21. **Fonts:** trial files are drafts only. Nothing set in them is posted or sent out until the licensed files arrive.
+21. **Fonts:** licensed Euclid Flex and Acumin only (`assets/fonts/`). Pieces rendered before 2026-12-14 used the trial: re-render before sending.
 22. **Serve:** chilled or over ice, on its own, no stemmed or cocktail glassware.
 23. **Looked at the render:** every frame viewed at phone size before it goes to review.
 
