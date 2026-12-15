@@ -282,3 +282,239 @@ videos:
     clips:
       - { in: "00:03", out: "00:05.5", content: "her shadow drinking from the bottle on the green court", pillar: modern-ritual, note: "The cleanest cut: no third-party brand in frame." }
       - { in: "00:06", out: "00:07", content: "close-up drinking from the bottle in sunglasses, palm behind", pillar: modern-ritual }
+
+  # ------------------------------------------------------------ Christmas creator shoot (added 2026-12-15)
+  # Canon 1080p 25 fps, landscape (055 to 104; 060 rotated upright to portrait). The fire is a TV screen: crop inside its edges.
+  - id: zaf-video-055
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:11", out: "00:17", content: "closest point of the push, label readable", pillar: modern-ritual, note: "Camera still creeping: crop and check" }
+  - id: zaf-video-056
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:05.7", content: "fire flickers behind the soft bottle", pillar: modern-ritual }
+  - id: zaf-video-057
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:29", content: "held tray set, fire moving behind", pillar: modern-ritual, note: "Pick any 3 s; label large in a tight vertical crop" }
+  - id: zaf-video-058
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:30", out: "00:41", content: "flames fill the frame", pillar: modern-ritual, note: "Handheld: crop in" }
+  - id: zaf-video-059
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-060
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:08", out: "00:12", content: "settled vertical frame: glass, bottle label, cookies, fire", pillar: modern-ritual, note: "Skip the first 7 s (camera swinging)" }
+  - id: zaf-video-061
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:11", content: "flames only", pillar: modern-ritual }
+  - id: zaf-video-062
+    camera: drift
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:07", content: "flames only", pillar: modern-ritual }
+  - id: zaf-video-063
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:08.6", content: "ornaments hang still, lights glow", pillar: modern-ritual }
+  - id: zaf-video-064
+    camera: drift
+    postcard: true
+    clips:
+      - { in: "00:03", out: "00:11", content: "two ornaments centred", pillar: modern-ritual }
+  - id: zaf-video-065
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:04", out: "00:08", content: "two ornaments in frame", pillar: modern-ritual, note: "Crop and stabilise" }
+  - id: zaf-video-066
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-067
+    camera: drift
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:04.8", content: "branches and lights", pillar: modern-ritual }
+  - id: zaf-video-068
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-069
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:03.2", content: "held ornaments", pillar: modern-ritual }
+  - id: zaf-video-070
+    camera: drift
+    postcard: true
+    clips:
+      - { in: "00:02", out: "00:08", content: "ribbon and baubles", pillar: modern-ritual }
+  - id: zaf-video-071
+    camera: drift
+    postcard: true
+    clips:
+      - { in: "00:02", out: "00:07.6", content: "baubles held", pillar: modern-ritual }
+  - id: zaf-video-072
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:06", content: "held baubles and lights", pillar: modern-ritual }
+  - id: zaf-video-073
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:06", content: "held baubles and lights", pillar: modern-ritual }
+  - id: zaf-video-074
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:06", content: "held baubles and lights", pillar: modern-ritual }
+  - id: zaf-video-075
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:06", content: "held baubles and lights", pillar: modern-ritual }
+  - id: zaf-video-076
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:06", content: "held baubles and lights", pillar: modern-ritual }
+  - id: zaf-video-077
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:06", content: "held baubles and lights", pillar: modern-ritual }
+  - id: zaf-video-078
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:06", content: "held baubles and lights", pillar: modern-ritual }
+  - id: zaf-video-079
+    camera: locked
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:06", content: "held baubles and lights", pillar: modern-ritual }
+  - id: zaf-video-080
+    camera: drift
+    postcard: true
+    clips: []
+  - id: zaf-video-081
+    camera: locked
+    postcard: true
+    clips: []
+  - id: zaf-video-082
+    camera: locked
+    postcard: true
+    clips: []
+  - id: zaf-video-083
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:05", out: "00:07.3", content: "carton top and cap, lights", pillar: modern-ritual }
+  - id: zaf-video-084
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:06", out: "00:07.8", content: "NATURALLY UPLIFTING fills the frame", pillar: modern-ritual, note: "Approved line: fine to show" }
+  - id: zaf-video-085
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:07", out: "00:10", content: "carton line and bottle", pillar: modern-ritual }
+  - id: zaf-video-086
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-087
+    camera: drift
+    postcard: false
+    clips: []
+  - id: zaf-video-088
+    camera: drift
+    postcard: false
+    clips: []
+  - id: zaf-video-089
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:00", out: "00:02", content: "bottle lying with the gingerbread glass", pillar: modern-ritual, note: "Coupes soft behind" }
+  - id: zaf-video-090
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-091
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:06", out: "00:08.7", content: "gummies and cookies fill the frame", pillar: modern-ritual, note: "Stems out of frame at the end" }
+  - id: zaf-video-092
+    camera: drift
+    postcard: false
+    clips: []
+  - id: zaf-video-093
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-094
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-095
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:00", out: "00:02", content: "bottles, labels readable", pillar: modern-ritual, note: "Before the flute enters" }
+  - id: zaf-video-096
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:07", out: "00:09.2", content: "bottle neck and liquid", pillar: modern-ritual }
+  - id: zaf-video-097
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:06", out: "00:08.5", content: "two caps and the liquid fill the frame", pillar: modern-ritual }
+  - id: zaf-video-098
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-099
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:06", out: "00:08.3", content: "two bottle shoulders, liquid glowing", pillar: modern-ritual }
+  - id: zaf-video-100
+    camera: moving
+    postcard: false
+    clips:
+      - { in: "00:05", out: "00:06", content: "two bottles with labels", pillar: modern-ritual, note: "Flute still at the edge" }
+  - id: zaf-video-101
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-102
+    camera: moving
+    postcard: false
+    clips: []
+  - id: zaf-video-103
+    camera: drift
+    postcard: true
+    clips:
+      - { in: "00:00", out: "00:13", content: "crisps bowl on red", pillar: modern-ritual, note: "Slight drift: try stabilize" }
+  - id: zaf-video-104
+    camera: moving
+    postcard: false
+    clips: []
