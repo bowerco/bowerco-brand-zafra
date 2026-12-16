@@ -1,0 +1,36 @@
+{
+ "size": [
+  1080,
+  1920
+ ],
+ "text": {
+  "lines": [
+   "ON SNOONU, QATAR."
+  ],
+  "weight": "Medium",
+  "size": 76,
+  "y": 0.17,
+  "align": "center",
+  "color": "#FFF9DA"
+ },
+ "scrim": {
+  "edge": "top",
+  "opacity": 0.4,
+  "reach": 0.38
+ },
+ "logo": {
+  "file": "zafra-logo-cream.svg",
+  "width": 300,
+  "y": 0.83,
+  "on": "all"
+ },
+ "piece": "content/drafts/story-gift-zafra.md",
+ "out": "content/drafts/media/story-gift-zafra/frame-04.jpg",
+ "segments": [
+  {
+   "asset": "zaf-photo-216",
+   "use_master": true,
+   "crop": "2600:4622:528:430"
+  }
+ ]
+}
