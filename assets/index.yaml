@@ -6802,10 +6802,9 @@ assets:
   tags: [christmas, tree, carton, ribbon, gift, label]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in:
-  - content/drafts/story-gift-zafra.md
-  times_used: 1
-  last_used: "2026-12-16"
+  used_in: []
+  times_used: 0
+  last_used: null
 - id: zaf-photo-202
   tier: ready-to-use
   file: photos/zaf-photo-202.jpg
@@ -8620,6 +8619,8 @@ assets:
 - id: zaf-video-057
   tier: hero
   file: video/zaf-video-057.mp4
+  master: video/masters/zaf-video-057-full.mp4
+  master_note: 'First 22 s of the camera original at high quality (CRF 14, no sound), for tight vertical crops.'
   type: video
   shoot: christmas-fireside
   orientation: landscape
@@ -8634,9 +8635,10 @@ assets:
   tags: [christmas, fireside, postcard, label, cookies, camera-locked]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/story-gift-zafra.md
+  times_used: 1
+  last_used: "2026-12-16"
 - id: zaf-video-058
   tier: supporting
   file: video/zaf-video-058.mp4

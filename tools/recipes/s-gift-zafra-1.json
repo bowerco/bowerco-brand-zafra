@@ -20,12 +20,15 @@
  },
  "logo": null,
  "piece": "content/drafts/story-gift-zafra.md",
- "out": "content/drafts/media/story-gift-zafra/frame-01.jpg",
+ "out": "content/drafts/media/story-gift-zafra/frame-01.mp4",
  "segments": [
   {
-   "asset": "zaf-photo-201",
+   "asset": "zaf-video-057",
    "use_master": true,
-   "crop": "2560:4551:820:700"
+   "in": 6.0,
+   "out": 12.0,
+   "crop": "600:1067:600:0",
+   "adjust": "curves=all='0/0 0.5/0.44 0.8/0.66 1/0.8',colorbalance=rh=0.12:gh=0.02:bh=-0.14:rm=0.03:bm=-0.04,eq=saturation=1.05,vignette=angle=0.45"
   }
  ]
 }

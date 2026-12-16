@@ -21,7 +21,8 @@ Recipe (JSON):
      "in": 1.0, "out": 9.5,                                # seconds (videos). For a still from video: "at": 3.7
      "crop": "900:1600:760:1130",                          # w:h:x:y in the source pixels, held
      "stabilize": false,                                   # only for small handheld drift: check the result
-     "bg": "#b50029"}                                      # cut-out packshots only: flat brand colour behind the PNG
+     "bg": "#b50029",                                      # cut-out packshots only: flat brand colour behind the PNG
+     "adjust": "colortemperature=temperature=5200,eq=gamma=0.92"}   # optional per-shot light/colour match (static filters only)
     # a photo as a cut inside a video: {"asset": "zaf-ig-040", "hold": 0.6, "crop": "..."}
   ],
   "logo": {"file": "zafra-logo-cream.svg", "width": 440, "y": 0.5, "on": "all"},   # or null. on: all | last
@@ -274,6 +275,15 @@ def render(recipe_path, log=False):
             run('-i', src, '-vf', f'vidstabdetect=shakiness=6:accuracy=15:result={trf}', '-f', 'null', '-')
             chain.append(f'vidstabtransform=input={trf}:tripod=1:zoom=0:optzoom=0:interpol=bicubic')
         chain += [f"crop={seg['crop']}", f'scale={size[0]}:{size[1]}:flags=lanczos'] + ([] if seg.get('color') else [GRADE])   # flat brand colours stay exact
+        if seg.get('adjust') and not seg.get('color'):
+            # Per-shot light and colour match, applied after the Zafra grade so frames of one set flow:
+            # "adjust": "colortemperature=temperature=5200,eq=brightness=-0.03:gamma=0.92,vignette=angle=0.5"
+            # Static filters only (nothing here can move the frame).
+            ok = ('eq', 'colorbalance', 'colortemperature', 'curves', 'colorlevels', 'hue', 'vignette', 'unsharp')
+            for f_ in seg['adjust'].split(','):
+                if f_.split('=')[0].strip() not in ok:
+                    sys.exit(f"adjust allows only {ok}: got {f_}")
+            chain.append(seg['adjust'])
         p = os.path.join(tmp, f'p{n}' + ('.png' if still else '.mp4'))
         if still:
             at = ['-ss', str(seg['at'])] if 'at' in seg else []

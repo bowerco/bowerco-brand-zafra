@@ -25,7 +25,8 @@
   {
    "asset": "zaf-photo-241",
    "use_master": true,
-   "crop": "2600:4622:560:450"
+   "crop": "2600:4622:560:450",
+   "adjust": "colortemperature=temperature=4600:mix=0.6,eq=gamma=1.06,vignette=angle=0.45"
   }
  ]
 }
