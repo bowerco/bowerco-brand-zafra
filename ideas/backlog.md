@@ -19,4 +19,4 @@ Status: `new`, `planned`, `drafted`, `done`, or BLOCKED (waiting on a gap). Ever
 | I-013 | How to serve: chill, pour, sip | ASSET NEEDED: pour over ice, real person | P2 | Carousel (product feature) | BLOCKED: shoot |
 | I-014 | Four-pack as the gift (Eid) | zaf-video-029, zaf-ig-008, 010, 011 | P2 | Carousel, story sets | planned (Feb) |
 | I-015 | Iftar table: Zafra on its own at the majlis | ASSET NEEDED: majlis scene | P2 | Carousel, world reel | BLOCKED: shoot |
-| I-016 | Now in Oman: Snoonu launch | zaf-photo-127, zaf-video-042, 044, 048, zaf-pack-007 | P4 | Carousel (where to buy), story set | drafted (CTA, Snoonu link pending) |
+| I-016 | Now in Qatar: Snoonu launch | zaf-ig-030, zaf-video-048, zaf-ig-032, zaf-logo-snoonu | P4 | Carousel (where to buy), story set | drafted (CTA, Snoonu link pending) |

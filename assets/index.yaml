@@ -4272,8 +4272,8 @@ assets:
   product: zafra-saffron
   pillar: saffron-explained
   used_in:
-  - content/drafts/carousel-now-in-oman.md
-  - content/drafts/story-now-in-oman.md
+  - content/drafts/carousel-now-in-qatar.md
+  - content/drafts/story-now-in-qatar.md
   times_used: 2
   last_used: "2026-12-14"
 - id: zaf-ig-031
@@ -4308,7 +4308,7 @@ assets:
   product: zafra-saffron
   pillar: saffron-explained
   used_in:
-  - content/drafts/carousel-now-in-oman.md
+  - content/drafts/carousel-now-in-qatar.md
   times_used: 1
   last_used: "2026-12-14"
 - id: zaf-ig-033
@@ -5872,7 +5872,7 @@ assets:
   product: zafra-saffron
   pillar: modern-ritual
   used_in:
-  - content/drafts/carousel-now-in-oman.md
+  - content/drafts/carousel-now-in-qatar.md
   times_used: 1
   last_used: "2026-12-14"
 - id: zaf-video-049
@@ -6115,7 +6115,7 @@ assets:
   product: zafra-saffron
   pillar: where-to-find-us
   used_in:
-  - content/drafts/carousel-now-in-oman.md
+  - content/drafts/carousel-now-in-qatar.md
   times_used: 1
   last_used: "2026-12-14"
 
@@ -6130,7 +6130,7 @@ assets:
   usage_rule: 'Where-to-buy content only (Oman). Never recoloured, stretched or locked up with the Zafra logo. White on calm, deep areas.'
   tags: [logo, retailer, snoonu, oman]
   used_in:
-  - content/drafts/carousel-now-in-oman.md
+  - content/drafts/carousel-now-in-qatar.md
   times_used: 1
   last_used: "2026-12-14"
 

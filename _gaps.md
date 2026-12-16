@@ -44,7 +44,7 @@ Last updated: 2026-12-03 (v1.0: fresh rebuild with the format system). PRIORITY 
 ## Story facts (for carousels)
 45. PRIORITY **Saffron history** beyond the "Meet saffron" lines: anything Zafra wants told (origins, trade routes, the Gulf table). Bower can draft from reputable sources for Zafra to sign off.
 46. PRIORITY **Dubai heritage story:** why Dubai, the founders' link to saffron and Gulf hospitality, what "born in Dubai" means to them.
-47. **Why each stockist:** anything Zafra wants said about where it's sold (e.g. delivery in minutes). Snoonu (Oman) launched 2026-12-14: product link and delivery area still TODO.
+47. **Why each stockist:** anything Zafra wants said about where it's sold (e.g. delivery in minutes). Snoonu (Qatar) launched 2026-12-14: product link and delivery area still TODO.
 48. Benefit lines beyond "naturally uplifting" for a benefits carousel: written approval plus a UAE and Oman regulatory check.
 
 ## Content
@@ -66,3 +66,4 @@ Last updated: 2026-12-03 (v1.0: fresh rebuild with the format system). PRIORITY 
 41. ~~Saffron field, camels, water clips licence~~ Cleared: Emi holds rights to everything she shares (2026-11-17).
 44. PRIORITY **Oman giveaway** (three four-packs, three winners): start and end dates, winner announcement date and channel, how to enter (Bower proposes follow, like, tag a friend), eligibility (Oman residents, minimum age), how prizes reach winners, any Oman promotion rules their team follows.
 50. PRIORITY **Christmas creator shoot** (indexed 2026-12-15: photo 165 to 299, video 055 to 104). (a) The hosting table serves food in stemmed coupes and has champagne flutes and wine glasses; the brand book bans stemmed glassware. OK to show coupes used as food bowls? Flutes and wine glasses stay out either way. (b) Christmas imagery (tree, "For Santa" card) on the UAE and Oman feeds: OK, and for which dates? (c) Creator's name, credit or tag, and usage terms (organic only, or paid too). (d) Graded selects from the creator, if any: these are straight-from-camera files.
+51. PRIORITY **Qatar** (launched on Snoonu 2026-12-14): recommended retail price, any Qatar stores, and does the regulatory check for claims (gaps 42, 48) need to cover Qatar too?

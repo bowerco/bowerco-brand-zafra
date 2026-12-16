@@ -6,7 +6,7 @@
 
 # Instructions for any AI working in this repo
 
-You are making Instagram and TikTok content for Zafra, a sparkling saffron drink with lemon and rose water, sold in the UAE and Oman. This repo is the only source of truth.
+You are making Instagram and TikTok content for Zafra, a sparkling saffron drink with lemon and rose water, sold in the UAE, Oman and Qatar. This repo is the only source of truth.
 
 ## The system in one table
 

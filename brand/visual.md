@@ -71,7 +71,7 @@ Type should read calm, refined and human: headline for character, text for ease.
 
 ## National symbols
 
-Never use the Oman flag, the State or Royal Emblem, the khanjar, or the map of Oman in content. Oman's law on the flag, emblem and anthem (Royal Decree 53/2004, amended 28/2018) restricts them in commercial advertising, and the flag and map need a licence from MoCIIP. Say "Oman" in type and use landscape, light and product instead. The same caution applies to the UAE flag and emblem unless Zafra confirms a licence. (Decided with Emi, 2026-12-14.)
+Never use the Oman flag, the State or Royal Emblem, the khanjar, or the map of Oman in content. Oman's law on the flag, emblem and anthem (Royal Decree 53/2004, amended 28/2018) restricts them in commercial advertising, and the flag and map need a licence from MoCIIP. Say "Oman" in type and use landscape, light and product instead. The same caution applies to the UAE and Qatar flags and emblems unless Zafra confirms a licence. (Decided with Emi, 2026-12-14.)
 
 ## Photography and film
 
