@@ -27,6 +27,7 @@ Layout: NOW IN small and tracked over QATAR in Euclid Flex Light, left, at the v
 ## Frame 2 (payoff)
 Visual: flat Royal Saffron Violet (#94167e). ORDER ON over the Snoonu logo in white, centred.
 Line: ORDER ON SNOONU
+Red version: frame-02-red.jpg on Zafra Deep Red (#b50029), recipe s-now-in-qatar-2-red.json; overview-stories-red.jpg.
 Sticker: link "CTA: TODO" -> Snoonu product link (TODO), centred just under the logo (y about 1060 to 1150 px).
 
 ## Frame 3 (carousel share)

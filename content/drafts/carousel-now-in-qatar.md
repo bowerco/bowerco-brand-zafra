@@ -35,7 +35,8 @@ Label: NATURALLY UPLIFTING
 Body: Made with 36 mg of genuine saffron, not flavouring.
 
 ## Slide 4 (colour field, flat Royal Saffron Violet #94167e)
-Visual: no image. ORDER ON (tracked, small) over the Snoonu logo in white, centred. No other text. Alternative with the four-pack packshot: alt-slide-04-with-product.jpg (zaf-pack-007).
+Visual: no image. ORDER ON (tracked, small) over the Snoonu logo in white, centred. No other text.
+Red version: slide-04-red.jpg on Zafra Deep Red (#b50029), recipe c-now-in-qatar-4-red.json; overview-red.jpg. Alternative with the four-pack packshot: alt-slide-04-with-product.jpg (zaf-pack-007).
 
 ## Caption
 Zafra has arrived in Qatar.
