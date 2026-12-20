@@ -6519,6 +6519,7 @@ assets:
 - id: zaf-photo-186
   tier: hero
   file: photos/zaf-photo-186.jpg
+  master: photos/masters/zaf-photo-186-full.jpg
   type: photo
   shoot: christmas-fireside
   orientation: portrait
@@ -6531,9 +6532,10 @@ assets:
   tags: [christmas, fireside, poured, glass, cap, cookies, candy-cane]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-hosting-with-zafra.md
+  times_used: 1
+  last_used: "2026-12-20"
 - id: zaf-photo-187
   tier: ready-to-use
   file: photos/zaf-photo-187.jpg
@@ -8105,9 +8107,10 @@ assets:
   tags: [christmas, hosting, bottle, label, panettone]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-hosting-with-zafra.md
+  times_used: 1
+  last_used: "2026-12-20"
 - id: zaf-photo-274
   tier: check-before-use
   file: photos/zaf-photo-274.jpg
@@ -8417,6 +8420,7 @@ assets:
 - id: zaf-photo-291
   tier: ready-to-use
   file: photos/zaf-photo-291.jpg
+  master: photos/masters/zaf-photo-291-full.jpg
   type: photo
   shoot: christmas-hosting
   orientation: landscape
@@ -8429,9 +8433,10 @@ assets:
   tags: [christmas, hosting, top-down, snacks, red, bottles]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-hosting-with-zafra.md
+  times_used: 1
+  last_used: "2026-12-20"
 - id: zaf-photo-292
   tier: ready-to-use
   file: photos/zaf-photo-292.jpg
@@ -8635,9 +8640,10 @@ assets:
   tags: [christmas, fireside, postcard, label, cookies, camera-locked]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-hosting-with-zafra.md
+  times_used: 1
+  last_used: "2026-12-20"
 - id: zaf-video-058
   tier: supporting
   file: video/zaf-video-058.mp4

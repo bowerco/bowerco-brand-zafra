@@ -190,7 +190,7 @@ def editorial_png(e, size, tmp):
     bf.set_variation_by_name('Regular')
     canvas = Image.new('RGBA', tuple(size), (0, 0, 0, 0))
     d = ImageDraw.Draw(canvas)
-    margin = int(size[0] * 0.06)
+    margin = int(size[0] * e.get('x', 0.06))   # "x": left edge of a stacked block (fraction), to sit it in the calm part of a photo
     col_x = int(size[0] * e.get('col', 0.34))
     col_w = int(size[0] * e.get('width', 0.60))
     words, lines, cur = e.get('body', '').split(), [], ''

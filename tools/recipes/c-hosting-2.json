@@ -1,0 +1,27 @@
+{
+ "piece": "content/drafts/carousel-hosting-with-zafra.md",
+ "size": [
+  1080,
+  1350
+ ],
+ "out": "content/drafts/media/carousel-hosting-with-zafra/slide-02.mp4",
+ "segments": [
+  {
+   "asset": "zaf-video-057",
+   "use_master": true,
+   "in": 6.0,
+   "out": 12.0,
+   "crop": "864:1080:700:0"
+  }
+ ],
+ "editorial": {
+  "label": "AN EVENING IN",
+  "body": "Low light, something sweet to share and Zafra poured chilled. Hosting, quietly done.",
+  "y": 0.94,
+  "stack": true,
+  "label_size": 34,
+  "body_size": 36,
+  "width": 0.42,
+  "x": 0.52
+ }
+}

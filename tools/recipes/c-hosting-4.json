@@ -1,0 +1,26 @@
+{
+ "piece": "content/drafts/carousel-hosting-with-zafra.md",
+ "size": [
+  1080,
+  1350
+ ],
+ "out": "content/drafts/media/carousel-hosting-with-zafra/slide-04.jpg",
+ "segments": [
+  {
+   "asset": "zaf-photo-186",
+   "use_master": true,
+   "crop": "2200:2750:1000:2400"
+  }
+ ],
+ "editorial": {
+  "label": "ON ITS OWN",
+  "body": "Served chilled or over ice.",
+  "x": 0.71,
+  "width": 0.26,
+  "y": 0.3,
+  "top": true,
+  "stack": true,
+  "label_size": 34,
+  "body_size": 36
+ }
+}

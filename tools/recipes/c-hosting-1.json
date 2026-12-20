@@ -1,0 +1,29 @@
+{
+ "piece": "content/drafts/carousel-hosting-with-zafra.md",
+ "size": [
+  1080,
+  1350
+ ],
+ "out": "content/drafts/media/carousel-hosting-with-zafra/slide-01.jpg",
+ "segments": [
+  {
+   "asset": "zaf-photo-291",
+   "use_master": true,
+   "crop": "1800:2250:1620:0"
+  }
+ ],
+ "texts": [
+  {
+   "lines": [
+    "HOSTING WITH ZAFRA"
+   ],
+   "weight": "Light",
+   "size": 64,
+   "tracking": 0.06,
+   "y": 0.07,
+   "align": "left",
+   "margin": 0.07,
+   "color": "#FFF9DA"
+  }
+ ]
+}
