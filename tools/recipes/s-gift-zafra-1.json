@@ -5,16 +5,21 @@
  ],
  "text": {
   "lines": [
-   "GIFT ZAFRA."
+   "GIFT"
   ],
   "weight": "Medium",
   "size": 76,
-  "y": 0.5,
+  "y": 0.455,
   "align": "center",
   "color": "#FFF9DA"
  },
  "scrim": null,
- "logo": null,
+ "logo": {
+  "file": "zafra-logo-cream.svg",
+  "width": 380,
+  "y": 0.53,
+  "on": "all"
+ },
  "piece": "content/drafts/story-gift-zafra.md",
  "out": "content/drafts/media/story-gift-zafra/frame-01.mp4",
  "segments": [
