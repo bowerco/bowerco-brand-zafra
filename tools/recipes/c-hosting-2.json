@@ -9,19 +9,10 @@
   {
    "asset": "zaf-video-057",
    "use_master": true,
+   "crop": "864:1080:380:0",
+   "adjust": "curves=all='0/0 0.5/0.48 0.8/0.72 1/0.86',colorbalance=rh=0.1:bh=-0.12:rm=0.03:bm=-0.04,vignette=angle=0.3",
    "in": 6.0,
-   "out": 12.0,
-   "crop": "864:1080:700:0"
+   "out": 12.0
   }
- ],
- "editorial": {
-  "label": "AN EVENING IN",
-  "body": "Low light, something sweet to share and Zafra poured chilled. Hosting, quietly done.",
-  "y": 0.94,
-  "stack": true,
-  "label_size": 34,
-  "body_size": 36,
-  "width": 0.42,
-  "x": 0.52
- }
+ ]
 }

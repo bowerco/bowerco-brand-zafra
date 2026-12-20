@@ -7,19 +7,10 @@
  "out": "content/drafts/media/carousel-hosting-with-zafra/slide-03.jpg",
  "segments": [
   {
-   "asset": "zaf-photo-273",
-   "crop": "1092:1365:220:330"
+   "asset": "zaf-photo-271",
+   "use_master": true,
+   "crop": "3100:3875:200:250",
+   "adjust": "colortemperature=temperature=4900:mix=0.55,eq=gamma=0.96:saturation=0.98,vignette=angle=0.3"
   }
- ],
- "editorial": {
-  "label": "FOR THE SWEET TABLE",
-  "body": "Lemon, saffron and a hint of rose: a pairing that recalls Middle Eastern sweets.",
-  "y": 0.12,
-  "stack": true,
-  "label_size": 34,
-  "body_size": 36,
-  "width": 0.44,
-  "top": true,
-  "x": 0.5
- }
+ ]
 }

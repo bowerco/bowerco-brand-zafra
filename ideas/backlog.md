@@ -21,4 +21,4 @@ Status: `new`, `planned`, `drafted`, `done`, or BLOCKED (waiting on a gap). Ever
 | I-015 | Iftar table: Zafra on its own at the majlis | ASSET NEEDED: majlis scene | P2 | Carousel, world reel | BLOCKED: shoot |
 | I-016 | Now in Qatar: Snoonu launch | zaf-ig-030, zaf-video-048, zaf-ig-032, zaf-logo-snoonu | P4 | Carousel (where to buy), story set | drafted (CTA, Snoonu link pending) |
 | I-017 | Gift Zafra: wrapped three ways, one retailer per frame | zaf-photo-201, 208, 241, 216 | P2 | Story set | drafted (CTA, Snoonu link, Christmas imagery pending) |
-| I-018 | Hosting with Zafra: the table, the evening, the sweet table, the serve, where to order | zaf-photo-291, zaf-video-057, zaf-photo-273, zaf-photo-186 | P2 | Carousel (Story) | drafted (CTA pending) |
+| I-018 | Hosting with Zafra: pictures only, the table, the evening, the sweet table, the serve | zaf-photo-291, zaf-video-057, zaf-photo-271, 243, 273, 186 | P2 | Carousel (Story) | drafted (CTA pending) |

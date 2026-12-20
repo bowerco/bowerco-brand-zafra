@@ -7,17 +7,10 @@
  "out": "content/drafts/media/carousel-hosting-with-zafra/slide-05.jpg",
  "segments": [
   {
-   "color": "#b50029"
+   "asset": "zaf-photo-273",
+   "use_master": true,
+   "crop": "2948:3685:700:1500",
+   "adjust": "colortemperature=temperature=4900:mix=0.55,eq=gamma=0.96:saturation=0.98,vignette=angle=0.3"
   }
- ],
- "editorial": {
-  "label": "BRING IT TO THE TABLE",
-  "body": "Order Zafra on Noon, Talabat or Careem Quick in the UAE, and on Snoonu in Qatar.",
-  "y": 0.56,
-  "stack": true,
-  "label_size": 34,
-  "body_size": 36,
-  "width": 0.7,
-  "x": 0.1
- }
+ ]
 }

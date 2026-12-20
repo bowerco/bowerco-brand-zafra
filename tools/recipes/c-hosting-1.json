@@ -9,21 +9,8 @@
   {
    "asset": "zaf-photo-291",
    "use_master": true,
-   "crop": "1800:2250:1620:0"
-  }
- ],
- "texts": [
-  {
-   "lines": [
-    "HOSTING WITH ZAFRA"
-   ],
-   "weight": "Light",
-   "size": 64,
-   "tracking": 0.06,
-   "y": 0.07,
-   "align": "left",
-   "margin": 0.07,
-   "color": "#FFF9DA"
+   "crop": "1600:2000:1850:0",
+   "adjust": "colortemperature=temperature=5000:mix=0.5,eq=gamma=1.02,vignette=angle=0.3"
   }
  ]
 }

@@ -7,20 +7,10 @@
  "out": "content/drafts/media/carousel-hosting-with-zafra/slide-04.jpg",
  "segments": [
   {
-   "asset": "zaf-photo-186",
+   "asset": "zaf-photo-243",
    "use_master": true,
-   "crop": "2200:2750:1000:2400"
+   "crop": "3000:3750:648:1100",
+   "adjust": "colortemperature=temperature=4900:mix=0.55,eq=gamma=0.96:saturation=0.98,vignette=angle=0.3"
   }
- ],
- "editorial": {
-  "label": "ON ITS OWN",
-  "body": "Served chilled or over ice.",
-  "x": 0.71,
-  "width": 0.26,
-  "y": 0.3,
-  "top": true,
-  "stack": true,
-  "label_size": 34,
-  "body_size": 36
- }
+ ]
 }
