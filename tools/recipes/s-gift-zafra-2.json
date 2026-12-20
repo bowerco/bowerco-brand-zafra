@@ -5,7 +5,7 @@
  ],
  "text": {
   "lines": [
-   "ON NOON, UAE."
+   "ON TALABAT, UAE."
   ],
   "weight": "Medium",
   "size": 76,
@@ -23,10 +23,10 @@
  "out": "content/drafts/media/story-gift-zafra/frame-02.jpg",
  "segments": [
   {
-   "asset": "zaf-photo-201",
+   "asset": "zaf-photo-241",
    "use_master": true,
-   "crop": "2560:4551:820:700",
-   "adjust": "colortemperature=temperature=4800:mix=0.6,eq=gamma=0.84:saturation=0.85,vignette=angle=0.45"
+   "crop": "2600:4622:560:450",
+   "adjust": "colortemperature=temperature=4600:mix=0.6,eq=gamma=1.06,vignette=angle=0.45"
   }
  ]
 }

@@ -9,7 +9,7 @@ date: 2026-12-18   # TBC: festive week, see notes
 source_idea: I-017
 assets_used: [zaf-video-074, zaf-photo-201, zaf-photo-241, zaf-photo-216]
 status: draft
-version: 5
+version: 6
 rules_check: "./check: see below. checks/rules.md: stockists from products/where-to-buy.yaml only (Noon and Talabat UAE, Snoonu Qatar); no claims, no prices; no stemmed glassware; licensed Euclid Flex, cream, one size, same position on every frame; scrim the same on every frame; no logo overlay (Emi, 2026-12-20): the carton wordmark is in every gift frame; crops from full-res masters (video 074, photo 201, 241, 216); frame 1 is a 680 px video crop of the tree upscaled 1.6x: the bokeh hides the softness; per-frame light and colour match (warm firelight look) in each recipe's adjust; text inside the 250 px safe zone; viewed at phone size. Open: Christmas imagery and four-pack availability (see notes)."
 media: content/drafts/media/story-gift-zafra/ frame-01.mp4 (6 s), frame-02.jpg to frame-04.jpg; overview-stories.jpg and overview-with-links.jpg are previews (demo stickers), not for posting
 recipe_files: tools/recipes/s-gift-zafra-1.json to -4.json
@@ -17,7 +17,7 @@ recipe_files: tools/recipes/s-gift-zafra-1.json to -4.json
 
 # Gift Zafra
 
-Four frames. The first is the tree with GIFT ZAFRA. in the centre, the next three are three different gifts, each with its own retailer link. Read in order: GIFT ZAFRA. ON NOON, UAE. ON TALABAT, UAE. ON SNOONU, QATAR.
+Four frames. The first is the tree with GIFT ZAFRA. in the centre, the next three are three different gifts, each with its own retailer link. Read in order: GIFT ZAFRA. ON TALABAT, UAE. ON NOON, UAE. ON SNOONU, QATAR. (Noon in the middle: Emi, 2026-12-20.)
 
 ## Frame 1 (the tree, video)
 Visual: zaf-video-074 (master), 00:02 to 00:08, crop 680:1209:200:0, held. Tree branches, gold and mirrored baubles, fairy lights twinkling. Locked camera. Cropped above the gifts (no cartoon-print gift).
@@ -25,15 +25,15 @@ Line: GIFT ZAFRA.
 Placement: line centred on screen (Emi, 2026-12-20), no scrim on this frame.
 Sticker: none (the message frame).
 
-## Frame 2 (red ribbon under the tree)
-Visual: zaf-photo-201 (master), crop 2560:4551:820:700. The carton with a big red ribbon on faux fur under the tree, label large.
-Line: ON NOON, UAE.
-Sticker: link "CTA: TODO" -> Noon (Noon Minutes) link in products/where-to-buy.yaml. Lower third, about y 1350 to 1450 px, same spot on frames 2 to 4.
-
-## Frame 3 (fairy lights on red)
+## Frame 2 (fairy lights on red)
 Visual: zaf-photo-241 (master), crop 2600:4622:560:450. Top-down: the carton through torn gift wrap, fairy lights over it, on deep red.
 Line: ON TALABAT, UAE.
-Sticker: link "CTA: TODO" -> Talabat (Talabat Mart) link in products/where-to-buy.yaml.
+Sticker: link "CTA: TODO" -> Talabat (Talabat Mart) link in products/where-to-buy.yaml. Lower third, centred, same spot on frames 2 to 4.
+
+## Frame 3 (red ribbon under the tree)
+Visual: zaf-photo-201 (master), crop 2560:4551:820:700. The carton with a big red ribbon on faux fur under the tree, label large.
+Line: ON NOON, UAE.
+Sticker: link "CTA: TODO" -> Noon (Noon Minutes) link in products/where-to-buy.yaml.
 
 ## Frame 4 (the reveal, payoff)
 Visual: zaf-photo-216 (master, rotated upright), crop 2600:4622:528:430. Top-down: the carton revealed through torn paper on a wooden floor.
