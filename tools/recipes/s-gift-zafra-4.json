@@ -18,12 +18,7 @@
   "opacity": 0.4,
   "reach": 0.38
  },
- "logo": {
-  "file": "zafra-logo-cream.svg",
-  "width": 300,
-  "y": 0.83,
-  "on": "all"
- },
+ "logo": null,
  "piece": "content/drafts/story-gift-zafra.md",
  "out": "content/drafts/media/story-gift-zafra/frame-04.jpg",
  "segments": [
