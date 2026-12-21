@@ -8633,6 +8633,7 @@ assets:
   tier: hero
   file: video/zaf-video-057.mp4
   master: video/masters/zaf-video-057-full.mp4
+  locked_versions: ['video/masters/zaf-video-057-locked-06-12.mp4 (00:06 to 00:12 locked to one frame with tools/lock_clip.py; keep crops 29 px inside top and bottom, 7 px inside the sides)']
   master_note: 'First 22 s of the camera original at high quality (CRF 14, no sound), for tight vertical crops.'
   type: video
   shoot: christmas-fireside
@@ -8755,6 +8756,7 @@ assets:
 - id: zaf-video-063
   tier: ready-to-use
   file: video/zaf-video-063.mp4
+  locked_versions: ['video/masters/zaf-video-063-locked-00-06.mp4 (00:00.5 to 00:06.5 locked to one frame with tools/lock_clip.py; keep crops 38 px inside top and bottom, 8 px inside the sides)']
   type: video
   shoot: christmas-fireside
   orientation: portrait

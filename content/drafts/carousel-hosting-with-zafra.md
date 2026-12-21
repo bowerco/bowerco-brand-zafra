@@ -9,8 +9,8 @@ date: 2026-12-23   # TBC: the Wed carousel slot holds I-010; swap or move, Emi t
 source_idea: I-018
 assets_used: [zaf-video-063, zaf-photo-248, zaf-photo-201, zaf-photo-271, zaf-video-057]
 status: draft
-version: 8
-rules_check: "./check: see below. checks/rules.md: a question on the cover and its answer on slide 5, no facts (Emi, 2026-12-21); text contrast 8.1:1 and 6.0:1; caption facts from brand/facts.md (taste, serve); no claims, no prices; served on its own, in a tumbler; every slide a held crop from a full-res master, matched warm grade (adjust in each recipe); viewed at phone size. Open: coupe rims and one berry-coupe stem (slides 1, 3, 5), Christmas imagery (_gaps.md 50)."
+version: 9
+rules_check: "./check: see below. checks/rules.md: a question on the cover and its answer on slide 5, no facts (Emi, 2026-12-21); text contrast 8.1:1 and 11.9:1; caption facts from brand/facts.md (taste, serve); no claims, no prices; served on its own, in a tumbler; every slide a held crop from a full-res master, matched warm grade (adjust in each recipe); viewed at phone size. Open: coupe rims and one berry-coupe stem (slides 1, 3, 5), Christmas imagery (_gaps.md 50)."
 media: content/drafts/media/carousel-hosting-with-zafra/ slide-01.mp4 (6 s), slide-02.jpg, slide-03.jpg, slide-04.jpg, slide-05.mp4 (6 s), overview.jpg
 recipe_files: tools/recipes/c-hosting-1.json to -5.json
 ---
@@ -20,7 +20,7 @@ recipe_files: tools/recipes/c-hosting-1.json to -5.json
 Story recipe, five slides. A video cover with one centred question, then pictures only (Emi, 2026-12-21): the tree, the whole table, a gift, the sweet table, the bottle by the fire. The cover asks, the last slide answers. Every slide is a held crop with the same warm grade.
 
 ## Slide 1 (cover, video 6 s)
-Visual: zaf-video-063, 00:00.5 to 00:06.5, crop 1080:1350:0:352. The tree with framed Zafra photo ornaments, fairy lights twinkling. Locked camera.
+Visual: zaf-video-063, 00:00.5 to 00:06.5 locked to one frame (assets/video/masters/zaf-video-063-locked-00-06.mp4, tools/lock_clip.py: the drift is gone), crop 1064:1330:8:362. The tree with framed Zafra photo ornaments, fairy lights twinkling. Locked camera.
 Title: HOSTING THIS YEAR?
 Placement: centred on the slide.
 
@@ -34,9 +34,9 @@ Visual: zaf-photo-201 (master, tape retouched out), crop 3648:4560:0:600. The ca
 Visual: zaf-photo-271 (master), crop 3100:3875:200:250. Top-down on the sweet table: berries, gummies, cookies and a bottle lying with its cap, pink moire cloth.
 
 ## Slide 5 (lifestyle moment, video 6 s)
-Visual: zaf-video-057 (master), 00:06 to 00:12, crop 864:1080:230:0. The bottle (label large, right) and a candy-cane glass with cookies on the brass tray, the fire moving behind. Locked camera.
+Visual: zaf-video-057, 00:06 to 00:12 locked to one frame (assets/video/masters/zaf-video-057-locked-06-12.mp4, made with tools/lock_clip.py: the camera shake is gone, jitter 0.02 px a frame), crop 818:1022:285:29. The bottle (label large, right) and a candy-cane glass with cookies on the brass tray, the fire moving behind. Locked camera.
 Title: HOST WITH ZAFRA.
-Placement: left, in the dark band of the fireplace above the glass, clear of the label (text contrast 6.0:1). Answers the cover and echoes GIFT ZAFRA. from the stories.
+Placement: left, in the dark band of the fireplace above the glass, clear of the label (text contrast 11.9:1). Answers the cover and echoes GIFT ZAFRA. from the stories.
 
 ## Caption
 Set the table, pour it chilled.

@@ -17,7 +17,7 @@ Recipe (JSON):
   "out": "content/drafts/media/<piece>/<name>.mp4",      # .mp4 for video, .jpg for a still
   "size": [1080, 1920],                                    # 9:16 reel/story, or [1080, 1350] feed
   "segments": [                                            # one = postcard, several = hard cuts
-    {"asset": "zaf-video-007", "use_master": true,         # or "file": "assets/..."
+    {"asset": "zaf-video-007", "use_master": true,         # or "file": "assets/..." (e.g. a clip locked with tools/lock_clip.py)
      "in": 1.0, "out": 9.5,                                # seconds (videos). For a still from video: "at": 3.7
      "crop": "900:1600:760:1130",                          # w:h:x:y in the source pixels, held
      "stabilize": false,                                   # only for small handheld drift: check the result
