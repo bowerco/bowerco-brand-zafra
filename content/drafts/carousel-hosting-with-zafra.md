@@ -35,7 +35,7 @@ Visual: zaf-photo-271 (master), crop 3100:3875:200:250. Top-down on the sweet ta
 
 ## Slide 5 (lifestyle moment, video 6 s)
 Visual: zaf-video-057 (master), 00:06 to 00:12, crop 864:1080:380:0. The bottle and a candy-cane glass on the brass tray, the fire moving behind. Locked camera.
-Title: TODO (closing line answering the cover, Emi choosing; see notes)
+Title: TODO
 
 ## Caption
 Set the table, pour it chilled.
@@ -47,7 +47,8 @@ CTA: TODO
 Alt text: 1 A Christmas tree hung with small framed Zafra photos, with the words Hosting this year? 2 A hosting table from above: a chocolate panettone in the middle, berries, sweets, cookies and bottles of Zafra around it. 3 A Zafra gift box tied with a red ribbon under the tree. 4 A table of berries, sweets and cookies with a bottle of Zafra, from above. 5 A bottle of Zafra beside a glass with a candy cane, a fire behind.
 
 ## Notes for review
-- **Text:** one question on the cover, nothing on slides 2 to 6 (Emi, 2026-12-21): the template's labels are left out on purpose.
+- **Closing line (slide 5):** TODO, Emi choosing a line that answers the cover.
+- **Text:** one question on the cover, nothing on slides 2 to 4 (Emi, 2026-12-21): the template's labels are left out on purpose.
 - **Stemmed glassware:** slides 2 and 4 show coupes with their stems (berries, wafers, sweets), most clearly on slide 2, the whole table. The brand book bans stemmed glassware (_gaps.md 50). Swap slide 3 for zaf-photo-298 (snacks on red) if Zafra says no.
 - **Christmas imagery:** the tree on the cover and slide 2, the candy cane and fire on slide 5; no Santa (_gaps.md 50).
 - **Gift:** slide 3 is the same photo as the Gift Zafra story (201), recropped to 4:5. It shows the four-pack carton (no size stated).
