@@ -4,13 +4,27 @@
   1080,
   1350
  ],
- "out": "content/drafts/media/carousel-hosting-with-zafra/slide-01.jpg",
+ "out": "content/drafts/media/carousel-hosting-with-zafra/slide-01.mp4",
  "segments": [
   {
-   "asset": "zaf-photo-291",
-   "use_master": true,
-   "crop": "1600:2000:1850:0",
-   "adjust": "colortemperature=temperature=5000:mix=0.5,eq=gamma=1.02,vignette=angle=0.3"
+   "asset": "zaf-video-063",
+   "in": 0.5,
+   "out": 6.5,
+   "crop": "1080:1350:0:150",
+   "adjust": "colortemperature=temperature=4300:mix=0.5,eq=gamma=1.0:saturation=0.9,vignette=angle=0.3"
+  }
+ ],
+ "texts": [
+  {
+   "lines": [
+    "HOSTING THIS YEAR?"
+   ],
+   "weight": "Light",
+   "size": 64,
+   "tracking": 0.06,
+   "y": 0.665,
+   "align": "center",
+   "color": "#FFF9DA"
   }
  ]
 }
