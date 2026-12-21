@@ -6792,6 +6792,7 @@ assets:
   tier: hero
   file: photos/zaf-photo-201.jpg
   master: photos/masters/zaf-photo-201-full.jpg
+  master_note: 'Clear tape on the ribbon knot retouched out (2026-12-21).'
   type: photo
   shoot: christmas-tree
   orientation: portrait
@@ -6920,6 +6921,7 @@ assets:
   tier: hero
   file: photos/zaf-photo-208.jpg
   master: photos/masters/zaf-photo-208-full.jpg
+  master_note: 'Clear tape on the ribbon knot retouched out (2026-12-21).'
   type: photo
   shoot: christmas-tree
   orientation: portrait

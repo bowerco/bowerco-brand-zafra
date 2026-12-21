@@ -9,7 +9,7 @@ date: 2026-12-18   # TBC: festive week, see notes
 source_idea: I-017
 assets_used: [zaf-video-074, zaf-photo-241, zaf-photo-201, zaf-photo-208]
 status: draft
-version: 7
+version: 8
 rules_check: "./check: see below. checks/rules.md: stockists from products/where-to-buy.yaml only (Noon and Talabat UAE, Snoonu Qatar); no claims, no prices; no stemmed glassware; licensed Euclid Flex, cream, one size, same position on every frame; scrim the same on every frame; no logo overlay (Emi, 2026-12-20): the carton wordmark is in every gift frame; crops from full-res masters (video 074, photo 241, 201, 208); frame 1 is a 680 px video crop of the tree upscaled 1.6x: the bokeh hides the softness; per-frame light and colour match (warm firelight look) in each recipe's adjust; text inside the 250 px safe zone; viewed at phone size. Open: Christmas imagery and four-pack availability (see notes)."
 media: content/drafts/media/story-gift-zafra/ frame-01.mp4 (6 s), frame-02.jpg to frame-04.jpg; overview-stories.jpg and overview-with-links.jpg are previews (demo stickers), not for posting
 recipe_files: tools/recipes/s-gift-zafra-1.json to -4.json
@@ -31,12 +31,12 @@ Line: ON TALABAT, UAE.
 Sticker: link "CTA: TODO" -> Talabat (Talabat Mart) link in products/where-to-buy.yaml. Lower third, centred, same spot on frames 2 to 4.
 
 ## Frame 3 (red ribbon under the tree)
-Visual: zaf-photo-201 (master), crop 2560:4551:820:700. The carton with a big red ribbon on faux fur under the tree, label large.
+Visual: zaf-photo-201 (master, clear tape on the ribbon knot retouched out), crop 2560:4551:820:700. The carton with a big red ribbon on faux fur under the tree, label large.
 Line: ON NOON, UAE.
 Sticker: link "CTA: TODO" -> Noon (Noon Minutes) link in products/where-to-buy.yaml.
 
 ## Frame 4 (ribbon on the presents)
-Visual: zaf-photo-208 (master), crop 2160:3840:420:200. The carton tied with a red ribbon on top of wrapped presents, tree lights and baubles behind. Replaces the floor reveal (Emi, 2026-12-20).
+Visual: zaf-photo-208 (master), crop 2160:3840:420:200. The carton tied with a red ribbon on top of wrapped presents, tree lights and baubles behind (tape on the knot retouched out). Replaces the floor reveal (Emi, 2026-12-20).
 Line: ON SNOONU, QATAR.
 Sticker: link "CTA: TODO" -> Snoonu product link (TODO in products/where-to-buy.yaml).
 
@@ -47,6 +47,8 @@ Sticker: link "CTA: TODO" -> Snoonu product link (TODO in products/where-to-buy.
 - **Christmas imagery** (tree, lights) is open in _gaps.md 50. The lines stay season-neutral, so the set works for any gifting moment.
 - **No logo overlay** (Emi, 2026-12-20): the carton's own wordmark carries frames 2 to 4.
 - **Line position:** frame 1 is centred, frames 2 to 4 sit at the top so they don't cover the carton.
-- **Look:** every frame is matched to the same warm light (warmer, deeper shadows, soft vignette) with `adjust` in its recipe, so the set reads as one evening.
+- **Look (2026-12-21):** all four frames measured and matched: same brightness (L about 25), warmth and saturation, so the set reads as one evening. Values in each recipe's adjust.
+- **Tape:** the tape-free alternatives (carton and bottles in fairy lights, photo 229 to 231) all have the Dalmatian-print gift right behind the carton where the line sits, so the ribbon frames stay, retouched.
+- **Look (earlier):** every frame is matched to the same warm light (warmer, deeper shadows, soft vignette) with `adjust` in its recipe, so the set reads as one evening.
 - No frame uses the cartoon-print gift or stemmed glassware.
 - Waiting on: approved sticker wording (suggested: "Shop on Noon", "Shop on Talabat", "Order on Snoonu"), the Snoonu link, Zafra's OK on Christmas imagery.
