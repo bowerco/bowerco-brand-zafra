@@ -7,9 +7,9 @@
  "out": "content/drafts/media/carousel-hosting-with-zafra/slide-04.jpg",
  "segments": [
   {
-   "asset": "zaf-photo-243",
+   "asset": "zaf-photo-273",
    "use_master": true,
-   "crop": "3000:3750:648:1100",
+   "crop": "2948:3685:700:1500",
    "adjust": "colortemperature=temperature=4900:mix=0.55,eq=gamma=0.96:saturation=0.98,vignette=angle=0.3"
   }
  ]

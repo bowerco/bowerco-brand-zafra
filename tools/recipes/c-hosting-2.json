@@ -4,13 +4,13 @@
   1080,
   1350
  ],
- "out": "content/drafts/media/carousel-hosting-with-zafra/slide-02.jpg",
  "segments": [
   {
-   "asset": "zaf-photo-291",
+   "asset": "zaf-photo-201",
    "use_master": true,
-   "crop": "1600:2000:1850:0",
-   "adjust": "colortemperature=temperature=5000:mix=0.5,eq=gamma=1.02,vignette=angle=0.3"
+   "crop": "3648:4560:0:600",
+   "adjust": "colortemperature=temperature=4300:mix=0.6,eq=gamma=0.74:brightness=-0.015:saturation=0.74,vignette=angle=0.4"
   }
- ]
+ ],
+ "out": "content/drafts/media/carousel-hosting-with-zafra/slide-02.jpg"
 }

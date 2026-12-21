@@ -10,7 +10,7 @@
    "asset": "zaf-video-063",
    "in": 0.5,
    "out": 6.5,
-   "crop": "1080:1350:0:150",
+   "crop": "1080:1350:0:352",
    "adjust": "colortemperature=temperature=4300:mix=0.5,eq=gamma=1.0:saturation=0.9,vignette=angle=0.3"
   }
  ],
@@ -22,7 +22,7 @@
    "weight": "Light",
    "size": 64,
    "tracking": 0.06,
-   "y": 0.665,
+   "y": 0.5,
    "align": "center",
    "color": "#FFF9DA"
   }
