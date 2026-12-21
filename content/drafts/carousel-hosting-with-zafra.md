@@ -9,8 +9,8 @@ date: 2026-12-23   # TBC: the Wed carousel slot holds I-010; swap or move, Emi t
 source_idea: I-018
 assets_used: [zaf-video-063, zaf-photo-248, zaf-photo-201, zaf-photo-271, zaf-video-057]
 status: draft
-version: 7
-rules_check: "./check: see below. checks/rules.md: one line on the cover only, a question, no facts (Emi, 2026-12-21); text contrast 8.2:1; caption facts from brand/facts.md (taste, serve); no claims, no prices; served on its own, in a tumbler; every slide a held crop from a full-res master, matched warm grade (adjust in each recipe); viewed at phone size. Open: coupe rims and one berry-coupe stem (slides 1, 3, 5), Christmas imagery (_gaps.md 50)."
+version: 8
+rules_check: "./check: see below. checks/rules.md: a question on the cover and its answer on slide 5, no facts (Emi, 2026-12-21); text contrast 8.1:1 and 6.0:1; caption facts from brand/facts.md (taste, serve); no claims, no prices; served on its own, in a tumbler; every slide a held crop from a full-res master, matched warm grade (adjust in each recipe); viewed at phone size. Open: coupe rims and one berry-coupe stem (slides 1, 3, 5), Christmas imagery (_gaps.md 50)."
 media: content/drafts/media/carousel-hosting-with-zafra/ slide-01.mp4 (6 s), slide-02.jpg, slide-03.jpg, slide-04.jpg, slide-05.mp4 (6 s), overview.jpg
 recipe_files: tools/recipes/c-hosting-1.json to -5.json
 ---
@@ -34,8 +34,9 @@ Visual: zaf-photo-201 (master, tape retouched out), crop 3648:4560:0:600. The ca
 Visual: zaf-photo-271 (master), crop 3100:3875:200:250. Top-down on the sweet table: berries, gummies, cookies and a bottle lying with its cap, pink moire cloth.
 
 ## Slide 5 (lifestyle moment, video 6 s)
-Visual: zaf-video-057 (master), 00:06 to 00:12, crop 864:1080:380:0. The bottle and a candy-cane glass on the brass tray, the fire moving behind. Locked camera.
-Title: TODO
+Visual: zaf-video-057 (master), 00:06 to 00:12, crop 864:1080:230:0. The bottle (label large, right) and a candy-cane glass with cookies on the brass tray, the fire moving behind. Locked camera.
+Title: HOST WITH ZAFRA.
+Placement: left, in the dark band of the fireplace above the glass, clear of the label (text contrast 6.0:1). Answers the cover and echoes GIFT ZAFRA. from the stories.
 
 ## Caption
 Set the table, pour it chilled.
@@ -44,11 +45,11 @@ Order on Noon, Talabat or Careem Quick in the UAE, and on Snoonu in Qatar.
 CTA: TODO
 #Zafra #Hosting
 
-Alt text: 1 A Christmas tree hung with small framed Zafra photos, with the words Hosting this year? 2 A hosting table from above: a chocolate panettone in the middle, berries, sweets, cookies and bottles of Zafra around it. 3 A Zafra gift box tied with a red ribbon under the tree. 4 A table of berries, sweets and cookies with a bottle of Zafra, from above. 5 A bottle of Zafra beside a glass with a candy cane, a fire behind.
+Alt text: 1 A Christmas tree hung with small framed Zafra photos, with the words Hosting this year? 2 A hosting table from above: a chocolate panettone in the middle, berries, sweets, cookies and bottles of Zafra around it. 3 A Zafra gift box tied with a red ribbon under the tree. 4 A table of berries, sweets and cookies with a bottle of Zafra, from above. 5 A bottle of Zafra beside a glass with a candy cane and cookies, a fire behind, with the words Host with Zafra.
 
 ## Notes for review
-- **Closing line (slide 5):** TODO, Emi choosing a line that answers the cover.
-- **Text:** one question on the cover, nothing on slides 2 to 4 (Emi, 2026-12-21): the template's labels are left out on purpose.
+- **Closing line (slide 5):** HOST WITH ZAFRA. (Emi, 2026-12-21), on the fire video as she chose.
+- **Text:** the question on the cover, the answer on slide 5, nothing on slides 2 to 4 (Emi, 2026-12-21): the template's labels are left out on purpose.
 - **Stemmed glassware:** slides 2 and 4 show coupes with their stems (berries, wafers, sweets), most clearly on slide 2, the whole table. The brand book bans stemmed glassware (_gaps.md 50). Swap slide 3 for zaf-photo-298 (snacks on red) if Zafra says no.
 - **Christmas imagery:** the tree on the cover and slide 2, the candy cane and fire on slide 5; no Santa (_gaps.md 50).
 - **Gift:** slide 3 is the same photo as the Gift Zafra story (201), recropped to 4:5. It shows the four-pack carton (no size stated).
