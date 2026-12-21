@@ -8648,9 +8648,10 @@ assets:
   tags: [christmas, fireside, postcard, label, cookies, camera-locked]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-hosting-with-zafra.md
+  times_used: 1
+  last_used: "2026-12-21"
 - id: zaf-video-058
   tier: supporting
   file: video/zaf-video-058.mp4
