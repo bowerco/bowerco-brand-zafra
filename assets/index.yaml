@@ -7536,8 +7536,7 @@ assets:
   pillar: modern-ritual
   used_in:
   - content/drafts/story-gift-zafra.md
-  - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 2
+  times_used: 1
   last_used: "2026-12-21"
 - id: zaf-photo-242
   tier: hero
@@ -7651,6 +7650,7 @@ assets:
 - id: zaf-photo-248
   tier: check-before-use
   file: photos/zaf-photo-248.jpg
+  master: photos/masters/zaf-photo-248-full.jpg
   type: photo
   shoot: christmas-hosting
   orientation: portrait
@@ -7663,9 +7663,10 @@ assets:
   tags: [christmas, hosting, spread, panettone, coupe, high-angle]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/carousel-hosting-with-zafra.md
+  times_used: 1
+  last_used: "2026-12-21"
 - id: zaf-photo-249
   tier: check-before-use
   file: photos/zaf-photo-249.jpg
@@ -8116,10 +8117,9 @@ assets:
   tags: [christmas, hosting, bottle, label, panettone]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in:
-  - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 1
-  last_used: "2026-12-20"
+  used_in: []
+  times_used: 0
+  last_used: null
 - id: zaf-photo-274
   tier: check-before-use
   file: photos/zaf-photo-274.jpg
