@@ -7142,6 +7142,7 @@ assets:
 - id: zaf-photo-220
   tier: check-before-use
   file: photos/zaf-photo-220.jpg
+  master: photos/masters/zaf-photo-220-full.jpg
   type: photo
   shoot: christmas-tree
   orientation: portrait
@@ -7545,6 +7546,7 @@ assets:
 - id: zaf-photo-242
   tier: hero
   file: photos/zaf-photo-242.jpg
+  master: photos/masters/zaf-photo-242-full.jpg
   type: photo
   shoot: christmas-tree
   orientation: portrait

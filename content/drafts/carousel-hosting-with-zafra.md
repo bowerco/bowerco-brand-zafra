@@ -31,7 +31,7 @@ Visual: zaf-photo-248 (master), crop 3648:4560:0:700. High angle on the whole ta
 Visual: zaf-photo-228 (master, cartoon-dog print retouched out), crop 3200:4000:250:1150. The carton between two bottles lying on faux fur, fairy lights draped over them, under the tree, in natural light. Same photo as the Gift Zafra stories, frame 4 (Emi, 2026-12-22: a better gift picture).
 
 ## Slide 4 (lifestyle moment, photo)
-Visual: zaf-photo-271 (master), crop 3100:3875:200:250. Top-down on the sweet table: berries, gummies, cookies and a bottle lying with its cap, pink moire cloth.
+Visual: zaf-photo-271 (master), crop 3400:4250:220:115 (centred, Emi 2026-12-22). Top-down on the sweet table: berries, gummies, cookies and a bottle lying with its cap, pink moire cloth.
 
 ## Slide 5 (lifestyle moment, video 6 s)
 Visual: zaf-video-057, 00:06 to 00:12 locked to one frame (assets/video/masters/zaf-video-057-locked-06-12.mp4, made with tools/lock_clip.py: the camera shake is gone, jitter 0.02 px a frame), crop 818:1022:285:29. The bottle (label large, right) and a candy-cane glass with cookies on the brass tray, the fire moving behind. Locked camera.

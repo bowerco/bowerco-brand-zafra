@@ -9,7 +9,7 @@
   {
    "asset": "zaf-photo-271",
    "use_master": true,
-   "crop": "3100:3875:200:250",
+   "crop": "3400:4250:220:115",
    "adjust": "colortemperature=temperature=4900:mix=0.55,eq=gamma=0.96:saturation=0.98,vignette=angle=0.3"
   }
  ]
