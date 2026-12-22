@@ -9,14 +9,15 @@
   ],
   "weight": "Medium",
   "size": 76,
-  "y": 0.84,
+  "y": 0.5,
   "align": "center",
   "color": "#FFF9DA"
  },
  "scrim": {
-  "edge": "bottom",
-  "opacity": 0.45,
-  "reach": 0.35
+  "edge": "center",
+  "y": 0.5,
+  "opacity": 0.38,
+  "reach": 0.26
  },
  "logo": null,
  "piece": "content/drafts/story-gift-zafra.md",
@@ -27,7 +28,7 @@
    "file": "assets/video/masters/zaf-video-082-locked-00-07.mp4",
    "in": 0.3,
    "out": 6.3,
-   "crop": "880:1564:100:330",
+   "crop": "840:1494:120:400",
    "adjust": "colortemperature=temperature=5400:mix=0.35,eq=gamma=1.15:saturation=0.95,vignette=angle=0.25"
   }
  ]

@@ -7,10 +7,10 @@
  "out": "content/drafts/media/story-sweet-or-salty/frame-03.jpg",
  "segments": [
   {
-   "asset": "zaf-photo-243",
+   "asset": "zaf-photo-186",
    "use_master": true,
-   "crop": "2700:4800:600:500",
-   "adjust": "colortemperature=temperature=5400:mix=0.3,eq=gamma=1.05:saturation=0.95,vignette=angle=0.25"
+   "crop": "3078:5472:285:0",
+   "adjust": "curves=all='0/0 0.5/0.48 0.8/0.72 1/0.86',colorbalance=rh=0.08:bh=-0.1,eq=gamma=1.1,vignette=angle=0.25"
   }
  ],
  "text": {
@@ -20,14 +20,15 @@
   ],
   "weight": "Medium",
   "size": 76,
-  "y": 0.17,
+  "y": 0.5,
   "align": "center",
   "color": "#FFF9DA"
  },
  "scrim": {
-  "edge": "top",
-  "opacity": 0.45,
-  "reach": 0.38
+  "edge": "center",
+  "y": 0.5,
+  "opacity": 0.38,
+  "reach": 0.26
  },
  "logo": null
 }

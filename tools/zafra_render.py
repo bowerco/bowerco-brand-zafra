@@ -309,17 +309,25 @@ def render(recipe_path, log=False):
 
     overlays = []
     if r.get('scrim'):
-        # Soft dark fade behind story lines (story sets only): {"scrim": {"edge": "top", "opacity": 0.45, "reach": 0.4}}
+        # Soft dark fade behind story lines: {"scrim": {"edge": "top" | "bottom" | "center", "opacity": 0.45, "reach": 0.4}}
         sc = r['scrim']
         g = Image.new('RGBA', tuple(size), (0, 0, 0, 0))
         reach = int(size[1] * sc.get('reach', 0.4))
         op = sc.get('opacity', 0.45)
         px = g.load()
-        for yy in range(reach):
-            a = int(255 * op * (1 - yy / reach) ** 1.6)
-            row = yy if sc.get('edge', 'top') == 'top' else size[1] - 1 - yy
-            for xx in range(size[0]):
-                px[xx, row] = (0, 0, 0, a)
+        if sc.get('edge') == 'center':
+            # soft band behind a centred line: {"edge": "center", "y": 0.5, "opacity": 0.35, "reach": 0.3}
+            cy, half = int(size[1] * sc.get('y', 0.5)), max(1, reach // 2)
+            for yy in range(max(0, cy - half), min(size[1], cy + half)):
+                a = int(255 * op * (1 - abs(yy - cy) / half) ** 1.6)
+                for xx in range(size[0]):
+                    px[xx, yy] = (0, 0, 0, a)
+        else:
+            for yy in range(reach):
+                a = int(255 * op * (1 - yy / reach) ** 1.6)
+                row = yy if sc.get('edge', 'top') == 'top' else size[1] - 1 - yy
+                for xx in range(size[0]):
+                    px[xx, row] = (0, 0, 0, a)
         sp = os.path.join(tmp, 'scrim.png')
         g.save(sp)
         overlays.append((sp, '0:0', 0))

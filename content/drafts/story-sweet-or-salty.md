@@ -7,10 +7,10 @@ template: S1 Story set
 set_type: lifestyle
 date: 2026-12-23   # TBC, hosting week
 source_idea: I-019
-assets_used: [zaf-photo-266, zaf-photo-298, zaf-photo-243]
+assets_used: [zaf-photo-266, zaf-photo-298, zaf-photo-186]
 status: draft
-version: 1
-rules_check: "./check: see below. checks/rules.md: no facts beyond the drink itself; pairing is a taste opinion, no claims; served on its own (the bottle, never mixed); licensed Euclid Flex, cream, same size and position, same top scrim on every frame; crops from full-res masters (266, 298, 243), bright grade matched to the Gift Zafra set; viewed at phone size. Open: stemmed coupes in frames 1 and 2 (_gaps.md 50)."
+version: 2
+rules_check: "./check: see below. checks/rules.md: no facts beyond the drink itself; pairing is a taste opinion, no claims; served on its own (the bottle, never mixed); licensed Euclid Flex, cream, same size and position, every line centred on screen over the same soft centre band (Emi, 2026-12-22); crops from full-res masters (266, 298, 186), bright grade matched to the Gift Zafra set; viewed at phone size. Open: stemmed coupes in frames 1 and 2 (_gaps.md 50)."
 media: content/drafts/media/story-sweet-or-salty/ frame-01.jpg to frame-03.jpg
 recipe_files: tools/recipes/s-sweet-salty-1.json to -3.json
 ---
@@ -28,7 +28,7 @@ Visual: zaf-photo-298 (master), crop 2700:4800:474:300. Top-down on red: a bottl
 Line: OR SALTY?
 
 ## Frame 3 (the bottle)
-Visual: zaf-photo-243 (master), crop 2700:4800:600:500. Two bottles close, labels large, the panettone soft behind.
+Visual: zaf-photo-186 (master), crop 3078:5472:285:0. The bottle, label large, and a poured glass with cookies on the brass tray, the fire glowing behind (Emi, 2026-12-22: a much better picture for the payoff line).
 Line: YOU CAN'T GO WRONG WITH ZAFRA.
 
 ## Notes for review

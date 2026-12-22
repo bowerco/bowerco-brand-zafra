@@ -19,14 +19,15 @@
   ],
   "weight": "Medium",
   "size": 76,
-  "y": 0.17,
+  "y": 0.5,
   "align": "center",
   "color": "#FFF9DA"
  },
  "scrim": {
-  "edge": "top",
-  "opacity": 0.45,
-  "reach": 0.38
+  "edge": "center",
+  "y": 0.5,
+  "opacity": 0.38,
+  "reach": 0.26
  },
  "logo": null
 }

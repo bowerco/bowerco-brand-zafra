@@ -9,14 +9,15 @@
   ],
   "weight": "Medium",
   "size": 76,
-  "y": 0.84,
+  "y": 0.5,
   "align": "center",
   "color": "#FFF9DA"
  },
  "scrim": {
-  "edge": "bottom",
-  "opacity": 0.45,
-  "reach": 0.35
+  "edge": "center",
+  "y": 0.5,
+  "opacity": 0.38,
+  "reach": 0.26
  },
  "logo": null,
  "piece": "content/drafts/story-gift-zafra.md",
@@ -25,7 +26,7 @@
   {
    "asset": "zaf-photo-201",
    "use_master": true,
-   "crop": "2700:4800:948:672",
+   "crop": "2700:4800:948:150",
    "adjust": "colortemperature=temperature=5400:mix=0.35,eq=gamma=1.08:saturation=0.95,vignette=angle=0.25"
   }
  ]
