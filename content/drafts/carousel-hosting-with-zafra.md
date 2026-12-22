@@ -7,11 +7,11 @@ template: C1 Carousel
 recipe: story
 date: 2026-12-23   # TBC: the Wed carousel slot holds I-010; swap or move, Emi to confirm
 source_idea: I-018
-assets_used: [zaf-video-063, zaf-photo-248, zaf-video-082, zaf-photo-271, zaf-video-057]
+assets_used: [zaf-video-063, zaf-photo-248, zaf-photo-228, zaf-photo-271, zaf-video-057]
 status: draft
-version: 11
+version: 12
 rules_check: "./check: see below. checks/rules.md: a question on the cover and its answer on slide 5, no facts (Emi, 2026-12-21); text contrast 8.1:1 and 13.5:1; caption facts from brand/facts.md (taste, serve); no claims, no prices; served on its own, in a tumbler; every slide a held crop from a full-res master, matched warm grade (adjust in each recipe); viewed at phone size. Open: coupe rims and one berry-coupe stem (slides 1, 3, 5), Christmas imagery (_gaps.md 50)."
-media: content/drafts/media/carousel-hosting-with-zafra/ slide-01.mp4 (6 s), slide-02.jpg, slide-03.mp4 (6 s), slide-04.jpg, slide-05.mp4 (6 s), overview.jpg
+media: content/drafts/media/carousel-hosting-with-zafra/ slide-01.mp4 (6 s), slide-02.jpg, slide-03.jpg, slide-04.jpg, slide-05.mp4 (6 s), overview.jpg
 recipe_files: tools/recipes/c-hosting-1.json to -5.json
 ---
 
@@ -28,7 +28,7 @@ Placement: centred on the slide.
 Visual: zaf-photo-248 (master), crop 3648:4560:0:700. High angle on the whole table: the chocolate panettone on its gold board in the middle, berries, wafers and sweets around it, bottles standing and lying, cookies, pink moire cloth.
 
 ## Slide 3 (product still, video 6 s)
-Visual: zaf-video-082, locked (assets/video/masters/zaf-video-082-locked-00-07.mp4), 00:00.3 to 00:06.3, crop 948:1185:66:400. The carton between two bottles on faux fur, fairy lights twinkling. Same clip as the Gift Zafra stories, frame 4 (Sofia, 2026-12-22: reuse the brighter gift shots in the post).
+Visual: zaf-photo-228 (master, cartoon-dog print retouched out), crop 3200:4000:250:1150. The carton between two bottles lying on faux fur, fairy lights draped over them, under the tree, in natural light. Same photo as the Gift Zafra stories, frame 4 (Emi, 2026-12-22: a better gift picture).
 
 ## Slide 4 (lifestyle moment, photo)
 Visual: zaf-photo-271 (master), crop 3100:3875:200:250. Top-down on the sweet table: berries, gummies, cookies and a bottle lying with its cap, pink moire cloth.
@@ -52,5 +52,5 @@ Alt text: 1 A Christmas tree hung with small framed Zafra photos, with the words
 - **Text:** the question on the cover, the answer on slide 5, nothing on slides 2 to 4 (Emi, 2026-12-21): the template's labels are left out on purpose.
 - **Stemmed glassware:** slides 2 and 4 show coupes with their stems (berries, wafers, sweets), most clearly on slide 2, the whole table. The brand book bans stemmed glassware (_gaps.md 50). Swap slide 3 for zaf-photo-298 (snacks on red) if Zafra says no.
 - **Christmas imagery:** the tree on the cover and slide 2, the candy cane and fire on slide 5; no Santa (_gaps.md 50).
-- **Gift:** slide 3 is the same video as Gift Zafra frame 4 (082, locked), recropped to 4:5, brighter grade per Sofia. It shows the four-pack carton (no size stated).
+- **Gift:** slide 3 is the same photo as Gift Zafra frame 4 (228), recropped to 4:5, natural light per Sofia. It shows the four-pack carton (no size stated).
 - CTA waits on Zafra's approved lines (`_gaps.md` 15).
