@@ -1,0 +1,32 @@
+{
+ "piece": "content/drafts/story-sweet-or-salty.md",
+ "size": [
+  1080,
+  1920
+ ],
+ "out": "content/drafts/media/story-sweet-or-salty/frame-02.jpg",
+ "segments": [
+  {
+   "asset": "zaf-photo-298",
+   "use_master": true,
+   "crop": "2700:4800:474:300",
+   "adjust": "colortemperature=temperature=5400:mix=0.3,eq=gamma=1.05:saturation=0.95,vignette=angle=0.25"
+  }
+ ],
+ "text": {
+  "lines": [
+   "OR SALTY?"
+  ],
+  "weight": "Medium",
+  "size": 76,
+  "y": 0.17,
+  "align": "center",
+  "color": "#FFF9DA"
+ },
+ "scrim": {
+  "edge": "top",
+  "opacity": 0.45,
+  "reach": 0.38
+ },
+ "logo": null
+}
