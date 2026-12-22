@@ -3,6 +3,6 @@
  "size": [1080, 1350],
  "out": "content/drafts/media/carousel-hosting-with-zafra/slide-03.jpg",
  "segments": [
-  {"asset": "zaf-photo-228", "use_master": true, "crop": "3200:4000:250:1150"}
+  {"asset": "zaf-photo-203", "use_master": true, "crop": "3200:4000:100:1210"}
  ]
 }
