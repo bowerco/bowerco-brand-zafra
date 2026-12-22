@@ -1,8 +1,16 @@
 {
  "piece": "content/drafts/carousel-hosting-with-zafra.md",
- "size": [1080, 1350],
+ "size": [
+  1080,
+  1350
+ ],
  "out": "content/drafts/media/carousel-hosting-with-zafra/slide-03.jpg",
  "segments": [
-  {"asset": "zaf-photo-203", "use_master": true, "crop": "3200:4000:100:1210"}
+  {
+   "asset": "zaf-photo-203",
+   "use_master": true,
+   "crop": "3200:4000:100:1210",
+   "adjust": "curves=all='0/0 0.5/0.57 0.85/0.95 1/1',eq=saturation=1.14"
+  }
  ]
 }

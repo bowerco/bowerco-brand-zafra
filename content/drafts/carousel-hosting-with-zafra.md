@@ -9,7 +9,7 @@ date: 2026-12-23   # TBC: the Wed carousel slot holds I-010; swap or move, Emi t
 source_idea: I-018
 assets_used: [zaf-video-063, zaf-photo-248, zaf-photo-203, zaf-photo-298, zaf-video-057]
 status: draft
-version: 14
+version: 15
 rules_check: "./check: see below. checks/rules.md: a question on the cover and its answer on slide 5, no facts (Emi, 2026-12-21); text contrast 8.1:1 and 13.5:1; caption facts from brand/facts.md (taste, serve); no claims, no prices; served on its own, in a tumbler; every slide a held crop from a full-res master, natural camera light, house grade only; viewed at phone size. Open: coupe rims and one berry-coupe stem (slides 1, 3, 5), Christmas imagery (_gaps.md 50)."
 media: content/drafts/media/carousel-hosting-with-zafra/ slide-01.mp4 (6 s), slide-02.jpg, slide-03.jpg, slide-04.jpg, slide-05.mp4 (6 s), overview.jpg
 recipe_files: tools/recipes/c-hosting-1.json to -5.json
@@ -55,3 +55,4 @@ Alt text: 1 A Christmas tree hung with small framed Zafra photos, with the words
 - **Gift:** slide 3 is the same photo as Gift Zafra frame 2 (203), recropped to 4:5, natural light per Sofia. It shows the four-pack carton (no size stated).
 - CTA waits on Zafra's approved lines (`_gaps.md` 15).
 - **Light (Emi, 2026-12-22):** the extra warm grades and vignettes made everything dark. Every frame now runs in the camera's natural light, house grade only (no per-recipe adjust).
+- **Brightness (Emi, 2026-12-22):** each slide gets a gentle per-slide lift (curves on the mids and highlights, a little extra saturation, no colour shift, no vignette) so it reads bright and colourful but still natural. Settings in each recipe's adjust.
