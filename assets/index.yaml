@@ -6807,8 +6807,7 @@ assets:
   pillar: modern-ritual
   used_in:
   - content/drafts/story-gift-zafra.md
-  - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 2
+  times_used: 1
   last_used: "2026-12-21"
 - id: zaf-photo-202
   tier: ready-to-use
@@ -9161,7 +9160,8 @@ assets:
   pillar: modern-ritual
   used_in:
   - content/drafts/story-gift-zafra.md
-  times_used: 1
+  - content/drafts/carousel-hosting-with-zafra.md
+  times_used: 2
   last_used: "2026-12-22"
 - id: zaf-video-083
   tier: check-before-use
