@@ -36,3 +36,4 @@ Line: YOU CAN'T GO WRONG WITH ZAFRA.
 - **Stemmed glassware:** the gummies and the crisps sit in stemmed coupes (frames 1 and 2), open in _gaps.md 50.
 - Option for later: a poll sticker on frame 2 (SWEET / SALTY) would make it interactive.
 - **Light (Emi, 2026-12-22):** the extra warm grades and vignettes made everything dark. Every frame now runs in the camera's natural light, house grade only (no per-recipe adjust).
+- **Brightness (Emi, 2026-12-22):** the same gentle per-frame lift as the hosting carousel (curves on mids and highlights, a little extra saturation, no tint, no vignette). Settings in each recipe's adjust.

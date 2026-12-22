@@ -55,3 +55,4 @@ Sticker: link "CTA: TODO" -> Snoonu product link (TODO in products/where-to-buy.
 - Waiting on: approved sticker wording (suggested: "Shop on Noon", "Shop on Talabat", "Order on Snoonu"), the Snoonu link, Zafra's OK on Christmas imagery.
 - **Sofia's picks (2026-12-22, second note):** frames 2 to 4 rebuilt from the exact photos she sent (203, 222, 228), framed like her screenshots, in their natural light (no warm firelight grade). The cartoon-dog print on the cream gift behind is retouched out of each master.
 - **Light (Emi, 2026-12-22):** the extra warm grades and vignettes made everything dark. Every frame now runs in the camera's natural light, house grade only (no per-recipe adjust).
+- **Brightness (Emi, 2026-12-22):** the same gentle per-frame lift as the hosting carousel (curves on mids and highlights, a little extra saturation, no tint, no vignette). Settings in each recipe's adjust.
