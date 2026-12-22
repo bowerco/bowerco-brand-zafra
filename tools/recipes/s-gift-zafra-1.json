@@ -23,8 +23,7 @@
    "use_master": true,
    "in": 2.0,
    "out": 8.0,
-   "crop": "680:1209:200:0",
-   "adjust": "colortemperature=temperature=5400:mix=0.35,eq=gamma=1.3:saturation=0.95,vignette=angle=0.25"
+   "crop": "680:1209:200:0"
   }
  ]
 }

@@ -9,8 +9,7 @@
   {
    "asset": "zaf-photo-298",
    "use_master": true,
-   "crop": "2700:4800:474:300",
-   "adjust": "colortemperature=temperature=5400:mix=0.3,eq=gamma=1.05:saturation=0.95,vignette=angle=0.25"
+   "crop": "2700:4800:474:0"
   }
  ],
  "text": {

@@ -11,7 +11,6 @@
    "in": 0.0,
    "out": 6.0,
    "crop": "1064:1330:8:362",
-   "adjust": "colortemperature=temperature=4300:mix=0.5,eq=gamma=1.15:saturation=0.9,vignette=angle=0.3",
    "file": "assets/video/masters/zaf-video-063-locked-00-06.mp4"
   }
  ],
