@@ -1,0 +1,9 @@
+{
+ "size": [1080, 1920],
+ "piece": "content/drafts/reel-leave-a-zafra-for-santa.md",
+ "out": "content/drafts/media/reel-leave-a-zafra-for-santa/reel-cookies.mp4",
+ "logo": null,
+ "segments": [
+  {"asset": "zaf-video-060", "file": "assets/video/masters/zaf-video-060-locked-12-16.mp4", "in": 0.0, "out": 3.8, "crop": "940:1671:140:200"}
+ ]
+}

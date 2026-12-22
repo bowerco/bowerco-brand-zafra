@@ -8717,9 +8717,12 @@ assets:
   tags: [christmas, fireside, poured, vertical, rotated, camera-moving]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/reel-leave-a-zafra-for-santa.md
+  times_used: 1
+  last_used: "2026-12-22"
+  locked_versions:
+  - 'video/masters/zaf-video-060-locked-12-16.mp4 (00:12.0 to 00:15.8, the settled end, locked to one frame with tools/lock_clip.py, jitter 0.06 px a frame; keep crops 73 px inside top and bottom, 69 px inside the sides where possible)'
 - id: zaf-video-061
   tier: supporting
   file: video/zaf-video-061.mp4

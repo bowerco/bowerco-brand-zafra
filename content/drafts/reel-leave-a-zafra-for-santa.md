@@ -6,7 +6,7 @@ format: world reel
 template: R2 World reel
 date: 2026-12-24
 source_idea: I-020
-assets_used: [zaf-video-057]
+assets_used: [zaf-video-057, zaf-video-060]
 status: draft
 version: 1
 duration_s: 6
@@ -33,3 +33,4 @@ Alt text: A bottle of Zafra beside a glass with a candy cane on a brass tray, a 
 ## Notes for review
 - **Caption options from Sofia:** (1) "Leave a Zafra for Santa and you'll definitely be on the nice list" (used, trimmed). (2) "Santa has a long night ahead, leave a moodboost for him": "moodboost" is a functional claim and can't run (brand rule: "naturally uplifting" is the strongest benefit line). Safe version: "Santa has a long night ahead. Leave him something naturally uplifting."
 - Christmas imagery is still open in _gaps.md 50; this is the most explicitly Christmas piece of the set.
+- **Cookie version (Emi, 2026-12-22):** media/reel-cookies.mp4, recipe tools/recipes/r-santa-cookies.json. zaf-video-060, the settled last 3.8 s locked to one frame, crop 940:1671:140:200: the poured glass with the candy cane, the open bottle (label large, right), the cap and two cookie stacks, fire behind. Same scene as photo 186. Only 3.8 s (R2 asks 6 to 12 s): the camera swings before that, so nothing longer holds. Instagram loops it.
