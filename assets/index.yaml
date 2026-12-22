@@ -6806,9 +6806,8 @@ assets:
   tags: [christmas, tree, carton, ribbon, gift, label]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in:
-  - content/drafts/story-gift-zafra.md
-  times_used: 1
+  used_in: []
+  times_used: 0
   last_used: "2026-12-21"
 - id: zaf-photo-202
   tier: ready-to-use
@@ -6831,6 +6830,7 @@ assets:
 - id: zaf-photo-203
   tier: ready-to-use
   file: photos/zaf-photo-203.jpg
+  master: photos/masters/zaf-photo-203-full.jpg
   type: photo
   shoot: christmas-tree
   orientation: portrait
@@ -6839,13 +6839,14 @@ assets:
   original: 'Emi''s computer, Desktop/christmas content 2/IMG_6655.JPG (raw .CR3 alongside)'
   brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
   description: 'Carton with a red ribbon under the tree on faux fur, branches and baubles above.'
-  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50).'
+  usage_rule: 'Gifting. State no size over the carton (_gaps.md 18). December festive content only (Christmas imagery: see _gaps.md 50). Master: cartoon-dog print on the cream gift retouched out of the master (2026-12-22).'
   tags: [christmas, tree, carton, ribbon, gift, faux-fur]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/story-gift-zafra.md
+  times_used: 1
+  last_used: "2026-12-22"
 - id: zaf-photo-204
   tier: ready-to-use
   file: photos/zaf-photo-204.jpg
@@ -7177,6 +7178,7 @@ assets:
 - id: zaf-photo-222
   tier: check-before-use
   file: photos/zaf-photo-222.jpg
+  master: photos/masters/zaf-photo-222-full.jpg
   type: photo
   shoot: christmas-tree
   orientation: portrait
@@ -7185,13 +7187,14 @@ assets:
   original: 'Emi''s computer, Desktop/christmas content 2/IMG_6678.JPG (raw .CR3 alongside)'
   brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
   description: 'Half-unwrapped gift showing the Zafra carton through torn paper on faux fur under the tree, a cream gift with a cartoon-dog print behind.'
-  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50).'
+  usage_rule: 'The cream gift behind has a cartoon-dog print that may be a licensed design: crop it out or check with Zafra. December festive content only (Christmas imagery: see _gaps.md 50). Master: cartoon-dog print retouched out of the master (2026-12-22); faint building outlines left.'
   tags: [christmas, tree, unwrapping, carton, third-party-print]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/story-gift-zafra.md
+  times_used: 1
+  last_used: "2026-12-22"
 - id: zaf-photo-223
   tier: check-before-use
   file: photos/zaf-photo-223.jpg
@@ -7285,6 +7288,7 @@ assets:
 - id: zaf-photo-228
   tier: ready-to-use
   file: photos/zaf-photo-228.jpg
+  master: photos/masters/zaf-photo-228-full.jpg
   type: photo
   shoot: christmas-tree
   orientation: portrait
@@ -7293,13 +7297,14 @@ assets:
   original: 'Emi''s computer, Desktop/christmas content 2/IMG_6695.JPG (raw .CR3 alongside)'
   brand_book_fit: 'Good: warm fairy light, cream faux fur, red ribbon on the Zafra carton. Camera JPG, no grade.'
   description: 'Carton with two bottles lying on cream faux fur, fairy lights draped over them, under the tree.'
-  usage_rule: 'Gifting. The cartoon-print gift is soft behind: keep it out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50).'
+  usage_rule: 'Gifting. The cartoon-print gift is soft behind: keep it out of tight crops. State no size over the carton. December festive content only (Christmas imagery: see _gaps.md 50). Master: cartoon-dog print retouched out of the master (2026-12-22).'
   tags: [christmas, tree, carton, bottles, fairy-lights, faux-fur]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
-  last_used: null
+  used_in:
+  - content/drafts/story-gift-zafra.md
+  times_used: 1
+  last_used: "2026-12-22"
 - id: zaf-photo-229
   tier: hero
   file: photos/zaf-photo-229.jpg
@@ -7533,9 +7538,8 @@ assets:
   tags: [christmas, tree, top-down, unwrapping, carton, red, fairy-lights]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in:
-  - content/drafts/story-gift-zafra.md
-  times_used: 1
+  used_in: []
+  times_used: 0
   last_used: "2026-12-21"
 - id: zaf-photo-242
   tier: hero
@@ -9158,9 +9162,8 @@ assets:
   product: zafra-saffron
   pillar: modern-ritual
   used_in:
-  - content/drafts/story-gift-zafra.md
   - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 2
+  times_used: 1
   last_used: "2026-12-22"
 - id: zaf-video-083
   tier: check-before-use

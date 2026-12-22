@@ -7,11 +7,11 @@ template: S1 Story set
 set_type: retailer
 date: 2026-12-18   # TBC: festive week, see notes
 source_idea: I-017
-assets_used: [zaf-video-074, zaf-photo-201, zaf-photo-241, zaf-video-082]
+assets_used: [zaf-video-074, zaf-photo-203, zaf-photo-222, zaf-photo-228]
 status: draft
-version: 11
-rules_check: "./check: see below. checks/rules.md: stockists from products/where-to-buy.yaml only (Noon and Talabat UAE, Snoonu Qatar); no claims, no prices; no stemmed glassware; licensed Euclid Flex, cream, one size, same position on every frame; every line centred on screen (Emi, 2026-12-22) over the same soft centre band (frames 2 to 4); no logo overlay (Emi, 2026-12-20): the carton wordmark is in every gift frame; crops from full-res masters (video 074, photo 241, 201, 208); frame 1 is a 680 px video crop of the tree upscaled 1.6x: the bokeh hides the softness; per-frame light and colour match (warm firelight look) in each recipe's adjust; text inside the 250 px safe zone; viewed at phone size. Open: Christmas imagery and four-pack availability (see notes)."
-media: content/drafts/media/story-gift-zafra/ frame-01.mp4 (6 s), frame-02.jpg, frame-03.jpg, frame-04.mp4 (6 s); overview-stories.jpg and overview-with-links.jpg are previews (demo stickers), not for posting
+version: 12
+rules_check: "./check: see below. checks/rules.md: stockists from products/where-to-buy.yaml only (Noon and Talabat UAE, Snoonu Qatar); no claims, no prices; no stemmed glassware; licensed Euclid Flex, cream, one size, same position on every frame; every line centred on screen (Emi, 2026-12-22) over the same soft centre band (frames 2 to 4); no logo overlay (Emi, 2026-12-20): the carton wordmark is in every gift frame; crops from full-res masters (video 074, photos 203, 222, 228: Sofia's picks, cartoon-dog print retouched out of each); frame 1 is a 680 px video crop of the tree upscaled 1.6x: the bokeh hides the softness; frames 2 to 4 keep the camera's natural light (Sofia, 2026-12-22), house grade only; text inside the 250 px safe zone; viewed at phone size. Open: Christmas imagery and four-pack availability (see notes)."
+media: content/drafts/media/story-gift-zafra/ frame-01.mp4 (6 s), frame-02.jpg, frame-03.jpg, frame-04.jpg; overview-stories.jpg and overview-with-links.jpg are previews (demo stickers), not for posting
 recipe_files: tools/recipes/s-gift-zafra-1.json to -4.json
 ---
 
@@ -26,17 +26,17 @@ Placement: line centred on screen (Emi, 2026-12-20), no scrim on this frame.
 Sticker: none (the message frame).
 
 ## Frame 2 (red ribbon under the tree)
-Visual: zaf-photo-201 (master, tape retouched out), crop 2700:4800:948:150. The carton with a big red ribbon on faux fur under the tree, label large.
+Visual: zaf-photo-203 (master, print retouched out), crop 3078:5472:340:0. The carton with a red ribbon on faux fur under the tree, branches and baubles above.
 Line: ON TALABAT, UAE.
 Sticker: link "CTA: TODO" -> Talabat (Talabat Mart) link in products/where-to-buy.yaml. Centred, about y 0.75, same spot on frames 2 to 4.
 
 ## Frame 3 (fairy lights on red)
-Visual: zaf-photo-241 (master), crop 2250:4000:700:1062 (closer). Top-down: the carton through torn gift wrap, fairy lights over it, on deep red.
+Visual: zaf-photo-222 (master, print retouched out), crop 3078:5472:570:0. The carton through torn gift paper on faux fur under the tree, a plain cream gift behind.
 Line: ON NOON, UAE.
 Sticker: link "CTA: TODO" -> Noon (Noon Minutes) link in products/where-to-buy.yaml.
 
 ## Frame 4 (carton and bottles in fairy lights, video)
-Visual: zaf-video-082, 00:00.8 to 00:06.8 locked to one frame (assets/video/masters/zaf-video-082-locked-00-07.mp4), crop 840:1494:120:400. The carton between two bottles on faux fur, fairy lights twinkling over them. Cropped below the cartoon-print gift.
+Visual: zaf-photo-228 (master, print retouched out), crop 3078:5472:311:0. The carton between two bottles lying on faux fur, fairy lights draped over them, under the tree.
 Line: ON SNOONU, QATAR.
 Sticker: link "CTA: TODO" -> Snoonu product link (TODO in products/where-to-buy.yaml).
 
@@ -53,3 +53,4 @@ Sticker: link "CTA: TODO" -> Snoonu product link (TODO in products/where-to-buy.
 - **Look (earlier):** every frame is matched to the same warm light (warmer, deeper shadows, soft vignette) with `adjust` in its recipe, so the set reads as one evening.
 - No frame uses the cartoon-print gift or stemmed glassware.
 - Waiting on: approved sticker wording (suggested: "Shop on Noon", "Shop on Talabat", "Order on Snoonu"), the Snoonu link, Zafra's OK on Christmas imagery.
+- **Sofia's picks (2026-12-22, second note):** frames 2 to 4 rebuilt from the exact photos she sent (203, 222, 228), framed like her screenshots, in their natural light (no warm firelight grade). The cartoon-dog print on the cream gift behind is retouched out of each master.

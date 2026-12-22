@@ -24,10 +24,9 @@
  "out": "content/drafts/media/story-gift-zafra/frame-03.jpg",
  "segments": [
   {
-   "asset": "zaf-photo-241",
+   "asset": "zaf-photo-222",
    "use_master": true,
-   "crop": "2250:4000:700:1062",
-   "adjust": "colortemperature=temperature=5400:mix=0.35,eq=gamma=1.35:saturation=0.9,vignette=angle=0.25"
+   "crop": "3078:5472:570:0"
   }
  ]
 }
