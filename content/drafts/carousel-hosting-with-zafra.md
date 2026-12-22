@@ -28,7 +28,7 @@ Placement: centred on the slide.
 Visual: zaf-photo-248 (master), crop 3000:3750:356:1050 (zoomed in on the panettone, Emi 2026-12-22). High angle on the whole table: the chocolate panettone on its gold board in the middle, berries, wafers and sweets around it, bottles standing and lying, cookies, pink moire cloth.
 
 ## Slide 3 (product still, video 6 s)
-Visual: zaf-photo-203 (master, print retouched out), crop 3200:4000:100:1210, the carton centred (Emi, 2026-12-22). The carton with a red ribbon on faux fur under the tree, branches above, natural light. Same photo as the Gift Zafra stories, frame 2.
+Visual: zaf-photo-203 (master, print retouched out), crop 2240:2800:660:1850, zoomed in, the carton centred (Emi, 2026-12-22). The carton with a red ribbon on faux fur under the tree, branches above, natural light. Same photo as the Gift Zafra stories, frame 2.
 
 ## Slide 4 (lifestyle moment, photo)
 Visual: zaf-photo-298 (master), crop 3500:4375:0:780, the bottle centred (Emi, 2026-12-22: the sweet table didn't read well). Top-down on brand red: the bottle standing upright, label large, two caps beside it, crisps, olives, cheese and crackers around it.

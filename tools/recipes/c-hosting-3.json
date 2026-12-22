@@ -9,7 +9,7 @@
   {
    "asset": "zaf-photo-203",
    "use_master": true,
-   "crop": "3200:4000:100:1210",
+   "crop": "2240:2800:660:1850",
    "adjust": "curves=all='0/0 0.5/0.57 0.85/0.95 1/1',eq=saturation=1.14"
   }
  ]
