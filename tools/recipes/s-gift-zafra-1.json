@@ -24,7 +24,7 @@
    "in": 2.0,
    "out": 8.0,
    "crop": "680:1209:200:0",
-   "adjust": "colortemperature=temperature=4300:mix=0.5,eq=gamma=1.02:saturation=0.9,vignette=angle=0.4"
+   "adjust": "colortemperature=temperature=5400:mix=0.35,eq=gamma=1.3:saturation=0.95,vignette=angle=0.25"
   }
  ]
 }

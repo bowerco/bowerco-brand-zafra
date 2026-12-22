@@ -9,24 +9,26 @@
   ],
   "weight": "Medium",
   "size": 76,
-  "y": 0.17,
+  "y": 0.84,
   "align": "center",
   "color": "#FFF9DA"
  },
  "scrim": {
-  "edge": "top",
-  "opacity": 0.4,
-  "reach": 0.38
+  "edge": "bottom",
+  "opacity": 0.45,
+  "reach": 0.35
  },
  "logo": null,
  "piece": "content/drafts/story-gift-zafra.md",
- "out": "content/drafts/media/story-gift-zafra/frame-04.jpg",
+ "out": "content/drafts/media/story-gift-zafra/frame-04.mp4",
  "segments": [
   {
-   "asset": "zaf-photo-208",
-   "use_master": true,
-   "crop": "2160:3840:420:200",
-   "adjust": "colortemperature=temperature=4300:mix=0.55,eq=gamma=0.9:saturation=0.66,vignette=angle=0.4"
+   "asset": "zaf-video-082",
+   "file": "assets/video/masters/zaf-video-082-locked-00-07.mp4",
+   "in": 0.3,
+   "out": 6.3,
+   "crop": "880:1564:100:330",
+   "adjust": "colortemperature=temperature=5400:mix=0.35,eq=gamma=1.15:saturation=0.95,vignette=angle=0.25"
   }
  ]
 }

@@ -7,11 +7,11 @@ template: S1 Story set
 set_type: retailer
 date: 2026-12-18   # TBC: festive week, see notes
 source_idea: I-017
-assets_used: [zaf-video-074, zaf-photo-201, zaf-photo-241, zaf-photo-208]
+assets_used: [zaf-video-074, zaf-photo-201, zaf-photo-241, zaf-video-082]
 status: draft
-version: 9
+version: 10
 rules_check: "./check: see below. checks/rules.md: stockists from products/where-to-buy.yaml only (Noon and Talabat UAE, Snoonu Qatar); no claims, no prices; no stemmed glassware; licensed Euclid Flex, cream, one size, same position on every frame; scrim the same on every frame; no logo overlay (Emi, 2026-12-20): the carton wordmark is in every gift frame; crops from full-res masters (video 074, photo 241, 201, 208); frame 1 is a 680 px video crop of the tree upscaled 1.6x: the bokeh hides the softness; per-frame light and colour match (warm firelight look) in each recipe's adjust; text inside the 250 px safe zone; viewed at phone size. Open: Christmas imagery and four-pack availability (see notes)."
-media: content/drafts/media/story-gift-zafra/ frame-01.mp4 (6 s), frame-02.jpg to frame-04.jpg; overview-stories.jpg and overview-with-links.jpg are previews (demo stickers), not for posting
+media: content/drafts/media/story-gift-zafra/ frame-01.mp4 (6 s), frame-02.jpg, frame-03.jpg, frame-04.mp4 (6 s); overview-stories.jpg and overview-with-links.jpg are previews (demo stickers), not for posting
 recipe_files: tools/recipes/s-gift-zafra-1.json to -4.json
 ---
 
@@ -26,17 +26,17 @@ Placement: line centred on screen (Emi, 2026-12-20), no scrim on this frame.
 Sticker: none (the message frame).
 
 ## Frame 2 (red ribbon under the tree)
-Visual: zaf-photo-201 (master, clear tape on the ribbon knot retouched out), crop 2560:4551:820:700. The carton with a big red ribbon on faux fur under the tree, label large.
+Visual: zaf-photo-201 (master, tape retouched out), crop 2700:4800:948:672. The carton with a big red ribbon on faux fur under the tree, label large.
 Line: ON TALABAT, UAE.
-Sticker: link "CTA: TODO" -> Talabat (Talabat Mart) link in products/where-to-buy.yaml. Lower third, centred, same spot on frames 2 to 4.
+Sticker: link "CTA: TODO" -> Talabat (Talabat Mart) link in products/where-to-buy.yaml. Centred, about y 0.75, same spot on frames 2 to 4.
 
 ## Frame 3 (fairy lights on red)
-Visual: zaf-photo-241 (master), crop 2600:4622:560:450. Top-down: the carton through torn gift wrap, fairy lights over it, on deep red.
+Visual: zaf-photo-241 (master), crop 3078:5472:285:0. Top-down: the carton through torn gift wrap, fairy lights over it, on deep red.
 Line: ON NOON, UAE.
 Sticker: link "CTA: TODO" -> Noon (Noon Minutes) link in products/where-to-buy.yaml.
 
-## Frame 4 (ribbon on the presents)
-Visual: zaf-photo-208 (master), crop 2160:3840:420:200. The carton tied with a red ribbon on top of wrapped presents, tree lights and baubles behind (tape on the knot retouched out). Replaces the floor reveal (Emi, 2026-12-20).
+## Frame 4 (carton and bottles in fairy lights, video)
+Visual: zaf-video-082, 00:00.8 to 00:06.8 locked to one frame (assets/video/masters/zaf-video-082-locked-00-07.mp4), crop 880:1564:100:330. The carton between two bottles on faux fur, fairy lights twinkling over them. Cropped below the cartoon-print gift.
 Line: ON SNOONU, QATAR.
 Sticker: link "CTA: TODO" -> Snoonu product link (TODO in products/where-to-buy.yaml).
 
@@ -47,7 +47,8 @@ Sticker: link "CTA: TODO" -> Snoonu product link (TODO in products/where-to-buy.
 - **Christmas imagery** (tree, lights) is open in _gaps.md 50. The lines stay season-neutral, so the set works for any gifting moment.
 - **No logo overlay** (Emi, 2026-12-20): the carton's own wordmark carries frames 2 to 4.
 - **Line position:** frame 1 is centred, frames 2 to 4 sit at the top so they don't cover the carton.
-- **Look (2026-12-21):** all four frames measured and matched: same brightness (L about 25), warmth and saturation, so the set reads as one evening. Values in each recipe's adjust.
+- **Sofia's notes (2026-12-22):** the gift photos read too dark. Rebuilt brighter (L about 35 to 45, light vignette), with her picks: ribbon on fur, torn wrap on red, carton and bottles in fairy lights (video). Retailer lines moved to the bottom over a soft scrim (frames 2 to 4) so the top of frame 4 can be cropped below the cartoon-print gift.
+- **Look (2026-12-21, superseded):** all four frames measured and matched: same brightness (L about 25), warmth and saturation, so the set reads as one evening. Values in each recipe's adjust.
 - **Tape:** the tape-free alternatives (carton and bottles in fairy lights, photo 229 to 231) all have the Dalmatian-print gift right behind the carton where the line sits, so the ribbon frames stay, retouched.
 - **Look (earlier):** every frame is matched to the same warm light (warmer, deeper shadows, soft vignette) with `adjust` in its recipe, so the set reads as one evening.
 - No frame uses the cartoon-print gift or stemmed glassware.
