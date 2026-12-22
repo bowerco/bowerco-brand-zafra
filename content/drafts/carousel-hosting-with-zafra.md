@@ -25,7 +25,7 @@ Title: HOSTING THIS YEAR?
 Placement: centred on the slide.
 
 ## Slide 2 (lifestyle moment, photo)
-Visual: zaf-photo-248 (master), crop 3648:4560:0:700. High angle on the whole table: the chocolate panettone on its gold board in the middle, berries, wafers and sweets around it, bottles standing and lying, cookies, pink moire cloth.
+Visual: zaf-photo-248 (master), crop 3000:3750:356:1050 (zoomed in on the panettone, Emi 2026-12-22). High angle on the whole table: the chocolate panettone on its gold board in the middle, berries, wafers and sweets around it, bottles standing and lying, cookies, pink moire cloth.
 
 ## Slide 3 (product still, video 6 s)
 Visual: zaf-photo-203 (master, print retouched out), crop 3200:4000:100:1210, the carton centred (Emi, 2026-12-22). The carton with a red ribbon on faux fur under the tree, branches above, natural light. Same photo as the Gift Zafra stories, frame 2.

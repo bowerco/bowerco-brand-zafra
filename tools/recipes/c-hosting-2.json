@@ -8,7 +8,7 @@
   {
    "asset": "zaf-photo-248",
    "use_master": true,
-   "crop": "3648:4560:0:700"
+   "crop": "3000:3750:356:1050"
   }
  ],
  "out": "content/drafts/media/carousel-hosting-with-zafra/slide-02.jpg"
