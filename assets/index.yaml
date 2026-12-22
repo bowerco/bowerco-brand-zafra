@@ -7578,8 +7578,9 @@ assets:
   tags: [christmas, hosting, bottles, label, gingerbread-glass]
   product: zafra-saffron
   pillar: modern-ritual
-  used_in: []
-  times_used: 0
+  used_in:
+  - content/drafts/carousel-hosting-with-zafra.md
+  times_used: 1
 - id: zaf-photo-244
   tier: check-before-use
   file: photos/zaf-photo-244.jpg
@@ -8659,9 +8660,8 @@ assets:
   product: zafra-saffron
   pillar: modern-ritual
   used_in:
-  - content/drafts/carousel-hosting-with-zafra.md
   - content/drafts/reel-leave-a-zafra-for-santa.md
-  times_used: 2
+  times_used: 1
   last_used: "2026-12-22"
 - id: zaf-video-058
   tier: supporting

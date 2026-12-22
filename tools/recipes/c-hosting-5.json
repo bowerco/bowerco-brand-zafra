@@ -1,31 +1,8 @@
 {
  "piece": "content/drafts/carousel-hosting-with-zafra.md",
- "size": [
-  1080,
-  1350
- ],
- "segments": [
-  {
-   "asset": "zaf-video-057",
-   "in": 0.0,
-   "out": 6.0,
-   "crop": "818:1022:285:29",
-   "file": "assets/video/masters/zaf-video-057-locked-06-12.mp4",
-   "adjust": "curves=all='0/0 0.2/0.25 0.5/0.57 1/1',eq=saturation=1.02"
-  }
- ],
- "out": "content/drafts/media/carousel-hosting-with-zafra/slide-05.mp4",
- "texts": [
-  {
-   "lines": [
-    "HOST WITH ZAFRA."
-   ],
-   "weight": "Light",
-   "size": 60,
-   "tracking": 0.06,
-   "y": 0.5,
-   "align": "center",
-   "color": "#FFF9DA"
-  }
- ]
+ "size": [1080, 1350],
+ "out": "content/drafts/media/carousel-hosting-with-zafra/slide-05.jpg",
+ "scrim": {"edge": "center", "y": 0.5, "opacity": 0.38, "reach": 0.22},
+ "texts": [{"lines": ["HOST WITH ZAFRA."], "weight": "Light", "size": 60, "tracking": 0.06, "y": 0.5, "align": "center", "color": "#FFF9DA"}],
+ "segments": [{"asset": "zaf-photo-243", "use_master": true, "crop": "3648:4560:0:400", "adjust": "curves=all='0/0 0.5/0.57 0.85/0.95 1/1',eq=saturation=1.1"}]
 }
