@@ -8,7 +8,7 @@ date: 2026-12-24
 source_idea: I-020
 assets_used: [zaf-video-057, zaf-video-060]
 status: draft
-version: 1
+version: 2
 duration_s: 6
 rules_check: "./check: see below. checks/rules.md: one held shot (locked to one frame with tools/lock_clip.py, jitter 0.02 px a frame), only the flames move; no text, no logo overlay (the bottle is in frame, the label is the logo); no health or functional claims (Sofia's 'moodboost' line swapped, see notes); served on its own; crop 575 px wide upscaled 1.9x (the camera original is 1080p landscape): soft up close, holds at phone size; viewed at phone size."
 media: content/drafts/media/reel-leave-a-zafra-for-santa/reel.mp4
@@ -33,4 +33,4 @@ Alt text: A bottle of Zafra beside a glass with a candy cane on a brass tray, a 
 ## Notes for review
 - **Caption options from Sofia:** (1) "Leave a Zafra for Santa and you'll definitely be on the nice list" (used, trimmed). (2) "Santa has a long night ahead, leave a moodboost for him": "moodboost" is a functional claim and can't run (brand rule: "naturally uplifting" is the strongest benefit line). Safe version: "Santa has a long night ahead. Leave him something naturally uplifting."
 - Christmas imagery is still open in _gaps.md 50; this is the most explicitly Christmas piece of the set.
-- **Cookie version (Emi, 2026-12-22):** media/reel-cookies.mp4, recipe tools/recipes/r-santa-cookies.json. zaf-video-060, the settled last 3.8 s locked to one frame, crop 940:1671:140:200: the poured glass with the candy cane, the open bottle (label large, right), the cap and two cookie stacks, fire behind. Same scene as photo 186. Only 3.8 s (R2 asks 6 to 12 s): the camera swings before that, so nothing longer holds. Instagram loops it.
+- **Cookie version (Emi, 2026-12-22):** media/reel-cookies.mp4, recipe tools/recipes/r-santa-cookies.json. zaf-video-060, the settled last 3.8 s locked to one frame, crop 940:1671:140:200: the poured glass with the candy cane, the open bottle (label large, right), the cap and two cookie stacks, fire behind. Same scene as photo 186. Slowed to 1.6x slow motion (Emi, 2026-12-22), frames blended to 25 fps (assets/video/masters/zaf-video-060-locked-12-16-slow.mp4): 6 s, inside R2's 6 to 12 s. The frame stays held; flames and bubbles move slower.
