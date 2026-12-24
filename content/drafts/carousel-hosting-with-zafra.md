@@ -21,7 +21,7 @@ Story recipe, five slides. A video cover with one centred question, then picture
 
 ## Slide 1 (cover, video 6 s)
 Visual: zaf-video-063, 00:00.5 to 00:06.5 locked to one frame (assets/video/masters/zaf-video-063-locked-00-06.mp4, tools/lock_clip.py: the drift is gone), crop 1064:1330:8:362. The tree with framed Zafra photo ornaments, fairy lights twinkling. Locked camera.
-Title: HOSTING TONIGHT? (Emi, 2026-12-24; was HOSTING THIS YEAR?)
+Title: HOSTING TONIGHT?
 Placement: centred on the slide.
 
 ## Slide 2 (lifestyle moment, photo)
@@ -57,3 +57,4 @@ Alt text: 1 A Christmas tree hung with small framed Zafra photos, with the words
 - **Light (Emi, 2026-12-22):** the extra warm grades and vignettes made everything dark. Every frame now runs in the camera's natural light, house grade only (no per-recipe adjust).
 - **Brightness (Emi, 2026-12-22):** each slide gets a gentle per-slide lift (curves on the mids and highlights, a little extra saturation, no colour shift, no vignette) so it reads bright and colourful but still natural. Settings in each recipe's adjust.
 - **Slide 5 option (Emi, 2026-12-22):** slide-05-option-panettone.jpg (recipe c-hosting-5-alt.json): zaf-photo-273, two bottles with the panettone behind, same line and centre band. Both options are in Drive for the client to choose.
+- **Cover line (Emi, 2026-12-24):** HOSTING TONIGHT? replaces HOSTING THIS YEAR? for the Christmas Eve post.
