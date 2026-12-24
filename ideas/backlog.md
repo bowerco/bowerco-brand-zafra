@@ -21,6 +21,6 @@ Status: `new`, `planned`, `drafted`, `done`, or BLOCKED (waiting on a gap). Ever
 | I-015 | Iftar table: Zafra on its own at the majlis | ASSET NEEDED: majlis scene | P2 | Carousel, world reel | BLOCKED: shoot |
 | I-016 | Now in Qatar: Snoonu launch | zaf-ig-030, zaf-video-048, zaf-ig-032, zaf-logo-snoonu | P4 | Carousel (where to buy), story set | drafted (CTA, Snoonu link pending) |
 | I-017 | Gift Zafra: wrapped three ways, one retailer per frame | zaf-photo-201, 208, 241, 216 | P2 | Story set | drafted (CTA, Snoonu link, Christmas imagery pending) |
-| I-018 | Hosting with Zafra: HOSTING THIS YEAR? on the tree, then gifts and the table, pictures only | zaf-video-063, zaf-photo-201, 271, 248, 186 | P2 | Carousel (Story) | drafted (CTA pending) |
+| I-018 | Hosting with Zafra: HOSTING TONIGHT? on the tree, then the table, the gift and HOST WITH ZAFRA. | zaf-video-063, zaf-photo-248, 203, 298, 243 (or 273) | P2 | Carousel (Story) | drafted (CTA pending) |
 | I-019 | Sweet or salty? You can't go wrong with Zafra (Sofia, 2026-12-22) | zaf-photo-266, 298, 243 | P2 | Story set (lifestyle) | drafted |
 | I-020 | Leave a Zafra for Santa: fireplace reel for Dec 24 (Sofia, 2026-12-22) | zaf-video-057 | P2 | World reel | drafted |

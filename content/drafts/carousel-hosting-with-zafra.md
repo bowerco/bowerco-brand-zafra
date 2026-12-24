@@ -21,7 +21,7 @@ Story recipe, five slides. A video cover with one centred question, then picture
 
 ## Slide 1 (cover, video 6 s)
 Visual: zaf-video-063, 00:00.5 to 00:06.5 locked to one frame (assets/video/masters/zaf-video-063-locked-00-06.mp4, tools/lock_clip.py: the drift is gone), crop 1064:1330:8:362. The tree with framed Zafra photo ornaments, fairy lights twinkling. Locked camera.
-Title: HOSTING THIS YEAR?
+Title: HOSTING TONIGHT? (Emi, 2026-12-24; was HOSTING THIS YEAR?)
 Placement: centred on the slide.
 
 ## Slide 2 (lifestyle moment, photo)
@@ -45,7 +45,7 @@ Order on Noon, Talabat or Careem Quick in the UAE, and on Snoonu in Qatar.
 CTA: TODO
 #Zafra #Hosting
 
-Alt text: 1 A Christmas tree hung with small framed Zafra photos, with the words Hosting this year? 2 A chocolate panettone on a gold board, a bottle of Zafra and a bowl of cookies beside it. 3 A Zafra gift box tied with a red ribbon on faux fur under the tree. 4 A bottle of Zafra among crisps, olives, cheese and crackers on a red cloth, from above. 5 Two bottles of Zafra beside a glass with a gingerbread man, a panettone behind, with the words Host with Zafra.
+Alt text: 1 A Christmas tree hung with small framed Zafra photos, with the words Hosting tonight? 2 A chocolate panettone on a gold board, a bottle of Zafra and a bowl of cookies beside it. 3 A Zafra gift box tied with a red ribbon on faux fur under the tree. 4 A bottle of Zafra among crisps, olives, cheese and crackers on a red cloth, from above. 5 Two bottles of Zafra beside a glass with a gingerbread man, a panettone behind, with the words Host with Zafra.
 
 ## Notes for review
 - **Closing line (slide 5):** HOST WITH ZAFRA. (Emi, 2026-12-21), now on two bottles by the panettone (Emi, 2026-12-22: no fireplace).
