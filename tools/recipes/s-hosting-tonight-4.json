@@ -1,0 +1,18 @@
+{
+ "size": [
+  1080,
+  1920
+ ],
+ "piece": "content/drafts/story-hosting-tonight.md",
+ "logo": null,
+ "segments": [
+  {
+   "asset": "zaf-photo-298",
+   "use_master": true,
+   "crop": "2700:4800:330:560",
+   "adjust": "curves=all='0/0 0.5/0.55 0.9/0.97 1/1',eq=saturation=1.05"
+  }
+ ],
+ "out": "content/drafts/media/story-hosting-tonight/frame-04.jpg",
+ "scrim": null
+}

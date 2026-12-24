@@ -6846,8 +6846,9 @@ assets:
   used_in:
   - content/drafts/story-gift-zafra.md
   - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 2
-  last_used: "2026-12-22"
+  - content/drafts/story-hosting-tonight.md
+  times_used: 3
+  last_used: "2026-12-24"
 - id: zaf-photo-204
   tier: ready-to-use
   file: photos/zaf-photo-204.jpg
@@ -7580,7 +7581,8 @@ assets:
   pillar: modern-ritual
   used_in:
   - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 1
+  - content/drafts/story-hosting-tonight.md
+  times_used: 2
 - id: zaf-photo-244
   tier: check-before-use
   file: photos/zaf-photo-244.jpg
@@ -7671,8 +7673,9 @@ assets:
   pillar: modern-ritual
   used_in:
   - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 1
-  last_used: "2026-12-21"
+  - content/drafts/story-hosting-tonight.md
+  times_used: 2
+  last_used: "2026-12-24"
 - id: zaf-photo-249
   tier: check-before-use
   file: photos/zaf-photo-249.jpg
@@ -8126,8 +8129,9 @@ assets:
   pillar: modern-ritual
   used_in:
   - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 1
-  last_used: "2026-12-22"
+  - content/drafts/story-hosting-tonight.md
+  times_used: 2
+  last_used: "2026-12-24"
 - id: zaf-photo-274
   tier: check-before-use
   file: photos/zaf-photo-274.jpg
@@ -8580,8 +8584,9 @@ assets:
   used_in:
   - content/drafts/story-sweet-or-salty.md
   - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 2
-  last_used: "2026-12-22"
+  - content/drafts/story-hosting-tonight.md
+  times_used: 3
+  last_used: "2026-12-24"
 - id: zaf-photo-299
   tier: ready-to-use
   file: photos/zaf-photo-299.jpg
@@ -8787,8 +8792,9 @@ assets:
   pillar: modern-ritual
   used_in:
   - content/drafts/carousel-hosting-with-zafra.md
-  times_used: 1
-  last_used: "2026-12-21"
+  - content/drafts/story-hosting-tonight.md
+  times_used: 2
+  last_used: "2026-12-24"
 - id: zaf-video-064
   tier: ready-to-use
   file: video/zaf-video-064.mp4

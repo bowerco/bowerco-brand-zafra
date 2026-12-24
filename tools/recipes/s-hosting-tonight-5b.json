@@ -1,0 +1,33 @@
+{
+ "size": [
+  1080,
+  1920
+ ],
+ "piece": "content/drafts/story-hosting-tonight.md",
+ "logo": null,
+ "text": {
+  "lines": [
+   "HOST WITH ZAFRA."
+  ],
+  "weight": "Medium",
+  "size": 76,
+  "y": 0.5,
+  "align": "center",
+  "color": "#FFF9DA"
+ },
+ "scrim": {
+  "edge": "center",
+  "y": 0.5,
+  "opacity": 0.38,
+  "reach": 0.16
+ },
+ "segments": [
+  {
+   "asset": "zaf-photo-273",
+   "use_master": true,
+   "crop": "2700:4800:0:450",
+   "adjust": "curves=all='0/0 0.5/0.58 0.85/0.95 1/1',eq=saturation=1.1"
+  }
+ ],
+ "out": "content/drafts/media/story-hosting-tonight/frame-05-option-panettone.jpg"
+}

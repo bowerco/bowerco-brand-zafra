@@ -1,0 +1,30 @@
+{
+ "size": [
+  1080,
+  1920
+ ],
+ "piece": "content/drafts/story-hosting-tonight.md",
+ "logo": null,
+ "text": {
+  "lines": [
+   "HOSTING TONIGHT?"
+  ],
+  "weight": "Medium",
+  "size": 76,
+  "y": 0.5,
+  "align": "center",
+  "color": "#FFF9DA"
+ },
+ "segments": [
+  {
+   "asset": "zaf-video-063",
+   "file": "assets/video/masters/zaf-video-063-locked-00-06.mp4",
+   "in": 0.0,
+   "out": 6.0,
+   "crop": "1000:1778:40:100",
+   "adjust": "curves=all='0/0 0.25/0.31 0.5/0.59 0.85/0.93 1/1',eq=saturation=1.1"
+  }
+ ],
+ "out": "content/drafts/media/story-hosting-tonight/frame-01.mp4",
+ "scrim": null
+}
